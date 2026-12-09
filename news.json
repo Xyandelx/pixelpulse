@@ -1,29 +1,598 @@
 {
- "updated": "2026-12-09T01:35:22.546900+00:00",
+ "updated": "2026-12-09T14:03:06.396300+00:00",
  "items": [
+  {
+   "title": "Forget Animal Crossing, Nickelodeon Cozy Adventures Is Coming To Xbox",
+   "link": "https://www.purexbox.com/news/2026/12/forget-animal-crossing-nickelodeon-cozy-adventures-is-coming-to-xbox",
+   "summary": "Who wants to feed lasagne to the cat? It's safe to assume Nintendo's Animal Crossing won't be landing on the Xbox Store, which is fine, because Nickelodeon Cozy Adventures is looking to scratch that wholesome itch after…",
+   "image": "https://images.purexbox.com/0139a2d77273b/small.jpg",
+   "source": "Pure Xbox",
+   "lang": "en",
+   "cats": [
+    "xbox",
+    "nintendo"
+   ],
+   "date": "2026-12-09T14:00:00+00:00"
+  },
+  {
+   "title": "Pocos conocen este precioso juego de plataformas donde la música lo es todo: ahora cuesta menos de 5 euros en PS Store",
+   "link": "https://areajugones.sport.es/videojuegos/pocos-conocen-este-precioso-juego-de-plataformas-donde-la-musica-lo-es-todo-ahora-cuesta-menos-de-5-euros-en-ps-store/",
+   "summary": "Estamos acostumbrados a encontrarnos con videojuegos en los que la música es uno de sus aspectos más importantes. Al fin y al cabo, una buena banda sonora puede conseguir que una aventura pase de ser simplemente…",
+   "image": "https://www.youtube.com/embed/T5JOJiEVnFA",
+   "source": "Areajugones",
+   "lang": "es",
+   "cats": [],
+   "date": "2026-12-09T13:34:20+00:00"
+  },
+  {
+   "title": "Injustice 3 seemingly leaked by screens of Batman, Batwoman and Superman having a dust-up",
+   "link": "https://www.rockpapershotgun.com/injustice-3-seemingly-leaked-by-screens-of-batman-batwoman-and-superman-having-a-dust-up",
+   "summary": "Do you think Geoff Keighley gives himself a lashing anytime something gets leaked ahead of The Game Awards. Depending on how much he cares about fighting games, he'll have to tonight, as some screenshots for the long…",
+   "image": "https://assetsio.gnwcdn.com/injustice-free.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Rock Paper Shotgun",
+   "lang": "en",
+   "cats": [
+    "pc"
+   ],
+   "date": "2026-12-09T13:30:00+00:00"
+  },
+  {
+   "title": "Mortal Kombat Dev NetherRealm's Next Game Leaked Ahead of The Game Awards",
+   "link": "https://www.pushsquare.com/news/2026/12/mortal-kombat-dev-netherrealms-next-game-leaked-ahead-of-the-game-awards",
+   "summary": "First artwork and images removed by copyright owner. The next game from Mortal Kombat dev NetherRealm has leaked online, days ahead of The Game Awards . Notorious leaker Intercelluar posted artwork and screenshots from…",
+   "image": "https://images.pushsquare.com/2432ba997ce66/small.jpg",
+   "source": "Push Square",
+   "lang": "en",
+   "cats": [
+    "playstation"
+   ],
+   "date": "2026-12-09T13:30:00+00:00"
+  },
+  {
+   "title": "PlayStation Wrap-Up 2026 Is Here To Judge Your Questionable Gaming Habits",
+   "link": "https://www.gamespot.com/articles/playstation-wrap-up-2026-is-here-to-judge-your-questionable-gaming-habits/",
+   "summary": "It's that time of year once again, as you can look back on 2026 and do a double take when you see just how many hours you devoted to gaming. Following Microsoft's Xbox recap, Sony has announced that the PlayStation 2026…",
+   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/PS-Wrap-Up.jpg?w=300",
+   "source": "GameSpot",
+   "lang": "en",
+   "cats": [
+    "playstation",
+    "xbox"
+   ],
+   "date": "2026-12-09T13:25:05+00:00"
+  },
+  {
+   "title": "Por solo 4,99 euros y con hasta un 88 en Metacritic: PS Store tumba el precio de una brutal trilogía con decenas de horas de épicas aventuras",
+   "link": "https://areajugones.sport.es/videojuegos/por-solo-499-euros-y-con-hasta-un-88-en-metacritic-ps-store-tumba-el-precio-de-una-brutal-trilogia-con-decenas-de-horas-de-epicas-aventuras/",
+   "summary": "Hay ofertas que están mejor o peor, al final es algo que va a cuestión de gustos, pero luego aparecen otras que son completamente irrechazables. PS Store tiene ahora mismo múltiples promociones de descuentos activas y…",
+   "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/ps-store-oferta-trilogia-1-1024x576.jpg",
+   "source": "Areajugones",
+   "lang": "es",
+   "cats": [],
+   "date": "2026-12-09T13:22:19+00:00"
+  },
+  {
+   "title": "Injustice 3 May Have Leaked Early, And It Looks Very Different",
+   "link": "https://www.gamespot.com/articles/injustice-3-may-have-leaked-early-and-it-looks-very-different/",
+   "summary": "With The Game Awards around the corner, it looks like yet another game has been leaked ahead of schedule. Earlier today, images for a rumored Injustice 3 game were shared online by Intercellular , who had previously…",
+   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Injustice-2.jpg?w=300",
+   "source": "GameSpot",
+   "lang": "en",
+   "cats": [],
+   "date": "2026-12-09T13:22:13+00:00"
+  },
+  {
+   "title": "$55bn later, Saudi Arabia's sovereign Public Investment Fund reportedly is closing on a deal to merge EA with its Savvy Games Group",
+   "link": "https://www.eurogamer.net/saudi-arabia-pif-savvy-games-group-ea-merger-report",
+   "summary": "Saudi Arabia's Public Investment Fund (PIF), the country's sovereign wealth fund, is looking to combine its Savvy Games Group with EA under one company. The deal could be announced in the coming weeks. Read more",
+   "image": "https://assetsio.gnwcdn.com/hrw.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "lang": "en",
+   "cats": [],
+   "date": "2026-12-09T13:15:30+00:00"
+  },
+  {
+   "title": "Anthropic shuts AI cybersecurity barn door, horses still missing",
+   "link": "https://www.pcgamer.com/software/ai/anthropic-shuts-ai-cybersecurity-barn-door-horses-still-missing/",
+   "summary": "Anthropic has announced new safeguards and an updated usage policy for its Claude Opus 5.5, Fable 5.2, and Mythos 5.2 AI models, which the company says will prohibit using Claude to develop \"novel or improved methods to…",
+   "image": "https://cdn.mos.cms.futurecdn.net/cXze4y7LVSGXDpoFEpENJD-1920-80.jpg",
+   "source": "PC Gamer",
+   "lang": "en",
+   "cats": [
+    "pc"
+   ],
+   "date": "2026-12-09T13:11:03+00:00"
+  },
+  {
+   "title": "Forza Horizon 6 gets some competition, as Assetto Corsa Evo finally debuts its free roam mode that'll let you blast through sleepy German villages",
+   "link": "https://www.rockpapershotgun.com/forza-horizon-6-gets-some-competition-as-assetto-corsa-evo-finally-debuts-its-free-roam-mode-thatll-let-you-blast-through-sleepy-german-villages",
+   "summary": "It's been a while since I wrote about early access sim racer Assetto Corsa Evo, younger early access sibling to the uber popular and highly moddable Steam mainstay which pretty much allows you to race any car on any…",
+   "image": "https://assetsio.gnwcdn.com/assetto-corsa-evo-free-roam-mode-debut-01.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Rock Paper Shotgun",
+   "lang": "en",
+   "cats": [
+    "pc"
+   ],
+   "date": "2026-12-09T13:00:00+00:00"
+  },
+  {
+   "title": "Yakuza Dev's Ambitious Stranger Than Heaven Goes Gold Ahead of Next Month's PS5 Release",
+   "link": "https://www.pushsquare.com/news/2026/12/yakuza-devs-ambitious-stranger-than-heaven-goes-gold-ahead-of-next-months-ps5-release",
+   "summary": "Heaven on the horizon. Stranger Than Heaven has officially gone gold, meaning that the game's ready to ship. RGG Studio's latest is one of January's heavy hitters, launching on the 15th — but as I keep saying, next…",
+   "image": "https://images.pushsquare.com/cc7c2336e43e7/small.jpg",
+   "source": "Push Square",
+   "lang": "en",
+   "cats": [
+    "playstation",
+    "releases"
+   ],
+   "date": "2026-12-09T13:00:00+00:00"
+  },
+  {
+   "title": "Former Xbox First-Party Game Getting TV Series From Obama's Production Studio",
+   "link": "https://www.purexbox.com/news/2026/12/former-xbox-first-party-game-getting-tv-series-from-obamas-production-studio",
+   "summary": "South of Midnight is going down a new path. It was back in the summer of this year that Xbox decided to party ways with a number of studios, and one of them was Compulsion Games - the talented team behind the likes of…",
+   "image": "https://images.purexbox.com/0d94da814618d/small.jpg",
+   "source": "Pure Xbox",
+   "lang": "en",
+   "cats": [
+    "xbox"
+   ],
+   "date": "2026-12-09T13:00:00+00:00"
+  },
+  {
+   "title": "Las cartas oficiales de GTA VI han subido 100 dólares antes de salir a la venta: así está ahora la caja de Panini",
+   "link": "https://areajugones.sport.es/videojuegos/las-cartas-oficiales-de-gta-vi-han-subido-100-dolares-antes-de-salir-a-la-venta-asi-esta-ahora-la-caja-de-panini/",
+   "summary": "Cuando Rockstar y Panini anunciaron a finales de noviembre que las cartas coleccionables que se encuentran por el mapa de Leónida iban a existir de verdad, quedaban tres preguntas en el aire: cuánto costaban, cuántas…",
+   "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/gtavi-panini-1024x576.jpg",
+   "source": "Areajugones",
+   "lang": "es",
+   "cats": [],
+   "date": "2026-12-09T12:43:32+00:00"
+  },
+  {
+   "title": "After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year",
+   "link": "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year",
+   "summary": "Valve sure have been in the news a lot for reasons I'm sure they're not entirely happy about, huh? And here they are once again, this time over a lawsuit. You may remember that back in 2021, Overgrowth developer Wolfire…",
+   "image": "https://assetsio.gnwcdn.com/steam_ROoZJs3.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Rock Paper Shotgun",
+   "lang": "en",
+   "cats": [
+    "pc"
+   ],
+   "date": "2026-12-09T12:30:00+00:00"
+  },
+  {
+   "title": "Sony Puts 128GB of Storage into New Japanese PS Portal",
+   "link": "https://www.pushsquare.com/news/2026/12/sony-puts-128gb-of-storage-into-new-japanese-ps-portal",
+   "summary": "But what's it for? Sony is launching a new version of its handheld PS Portal device exclusively in Japan tomorrow, 10th December, and it's got one new feature: major internal storage. The streaming system has always had…",
+   "image": "https://images.pushsquare.com/c40239b5b2a19/small.jpg",
+   "source": "Push Square",
+   "lang": "en",
+   "cats": [
+    "playstation",
+    "releases"
+   ],
+   "date": "2026-12-09T12:15:00+00:00"
+  },
+  {
+   "title": "IGN Game Awards 2026 Live Blog: All the Winners As They Happen",
+   "link": "https://www.ign.com/articles/ign-game-awards-2026-live-blog",
+   "summary": "Join us live for IGN's Game Awards 2026, celebrating the best of the year's video games and the reveal of our GOTY.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/09/ign-game-awards-live-blog-1796817204138.jpg",
+   "source": "IGN",
+   "lang": "en",
+   "cats": [],
+   "date": "2026-12-09T12:10:44+00:00"
+  },
+  {
+   "title": "'Those People Sent Me Death Threats' — Jesse Eisenberg Refuses to Talk About Playing Lex Luthor",
+   "link": "https://www.ign.com/articles/jesse-eisenberg-death-threats-lex-luthor",
+   "summary": "Jesse Eisenberg refused to talk about his role as Lex Luthor in Batman v Superman: Dawn of Justice (2016), citing death threats from DC fans as the reason. The comment came from an episode of Variety & CNN’s Actors on…",
+   "image": "https://assets-prd.ignimgs.com/2026/10/18/jesse-eisenberg-lex-luthor-1792362539309.png",
+   "source": "IGN",
+   "lang": "en",
+   "cats": [],
+   "date": "2026-12-09T12:05:24+00:00"
+  },
+  {
+   "title": "The Witcher 4 reaparece con una nueva imagen de Ciri y todas las miradas apuntan a The Game Awards 2026",
+   "link": "https://areajugones.sport.es/videojuegos/the-witcher-4-reaparece-con-una-nueva-imagen-de-ciri-y-todas-las-miradas-apuntan-a-the-game-awards-2026/",
+   "summary": "CD Projekt RED no ha dicho 'sí, vais a ver novedades de The Witcher 4 en The Game Awards 2026'. Pero la realidad es que aunque no lo haya mencionado explícitamente como tal, está haciendo de todo para que así lo…",
+   "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/the-witcher-4-en-tga-1024x576.jpg",
+   "source": "Areajugones",
+   "lang": "es",
+   "cats": [],
+   "date": "2026-12-09T12:04:24+00:00"
+  },
+  {
+   "title": "The big GTA 6 interview: how Rockstar Games made a modern classic",
+   "link": "https://www.eurogamer.net/big-gta-6-interview-rockstar-games-rob-nelson",
+   "summary": "If you want an idea of what kind of developer Rockstar Games might be, consider the backflip. Amongst all the breathless hype following GTA 6 's big Netflix gameplay debut in August of this year, there was one, frankly…",
+   "image": "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261209104111_-cropped.png?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "lang": "en",
+   "cats": [],
+   "date": "2026-12-09T12:02:10+00:00"
+  },
+  {
+   "title": "The horrible tension at the heart of Whiskerwood makes it one of the best city builders of 2026",
+   "link": "https://www.rockpapershotgun.com/the-horrible-tension-at-the-heart-of-whiskerwood-makes-it-one-of-the-best-city-builders-of-2026",
+   "summary": "'Twas the night before Christmas, when all through the house, not a creature was stirring, not even a... wait, hold your horses, Clement Clarke Moore, there might not be a mouse in your house but I'm dealing with a…",
+   "image": "https://assetsio.gnwcdn.com/Whiskerwood-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Rock Paper Shotgun",
+   "lang": "en",
+   "cats": [
+    "pc"
+   ],
+   "date": "2026-12-09T12:00:30+00:00"
+  },
+  {
+   "title": "Guide: The Full List Of 95 Songs Included In Stage Tour At Launch",
+   "link": "https://www.purexbox.com/guides/the-full-list-of-95-songs-included-in-stage-tour-at-launch",
+   "summary": "Releasing for Xbox Series X and Xbox Series S this Thursday. As you may have seen already, we've been playing Stage Tour quite a lot here at Pure Xbox over the past few days, resulting in a review of both the game…",
+   "image": "https://images.purexbox.com/79ce89d629fd1/small.jpg",
+   "source": "Pure Xbox",
+   "lang": "en",
+   "cats": [
+    "xbox",
+    "releases"
+   ],
+   "date": "2026-12-09T12:00:00+00:00"
+  },
+  {
+   "title": "CD Projekt Interested in Acquiring Existing Intellectual Property and Franchises, So Fans Are Sharing Their Wishlists",
+   "link": "https://www.ign.com/articles/cd-projekt-red-wants-to-buy-new-ip",
+   "summary": "The Witcher and Cyberpunk developer CD Projekt Red has revealed it is interested in acquiring existing intellectual property and franchises, so fans are sharing their wishlists.",
+   "image": "https://assets-prd.ignimgs.com/2026/09/29/witcher-3-biggestchanges-br-1790713036337.jpg",
+   "source": "IGN",
+   "lang": "en",
+   "cats": [],
+   "date": "2026-12-09T11:52:40+00:00"
+  },
+  {
+   "title": "It's now possible to play GTA 6 on Samsung TVs without owning a console",
+   "link": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming",
+   "summary": "Up until this point, owning a gaming console was the only way to play Grand Theft Auto 6 . While you could stream the game through the cloud on Xbox consoles - including last-gen console Xbox One - there was no way to…",
+   "image": "https://assetsio.gnwcdn.com/ULTIMATE_EDITION_STOCK_305_01.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "lang": "en",
+   "cats": [
+    "xbox"
+   ],
+   "date": "2026-12-09T11:33:50+00:00"
+  },
+  {
+   "title": "Warhammer Survivors' First Free Content Update Is Now Live, Here Are All The Details",
+   "link": "https://www.nintendolife.com/news/2026/12/warhammer-survivors-first-free-content-update-is-now-live-here-are-all-the-details",
+   "summary": "New characters & weapons, with more inbound. Thought you had unlocked everything Warhammer Survivors has to offer? Think again! Auroch Digital has today released the game's first free content update, and there are a…",
+   "image": "https://images.nintendolife.com/43bffb5016f77/small.jpg",
+   "source": "Nintendo Life",
+   "lang": "en",
+   "cats": [
+    "nintendo"
+   ],
+   "date": "2026-12-09T11:30:00+00:00"
+  },
+  {
+   "title": "WoW: Forever makes one of its new systems actually worthwhile in its latest hotfix",
+   "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-makes-one-of-its-new-systems-actually-worthwhile-in-its-latest-hotfix/",
+   "summary": "One of the only real disappointments I've had with World of Warcraft: Forever is in its Azeroth Commerce Authority system—designed to go hand-in-hand with its revamped professions, this was a reputation grind that gave…",
+   "image": "https://cdn.mos.cms.futurecdn.net/X3sGbSyKzBsWnDpLiW576C-1920-80.png",
+   "source": "PC Gamer",
+   "lang": "en",
+   "cats": [
+    "pc"
+   ],
+   "date": "2026-12-09T11:28:40+00:00"
+  },
+  {
+   "title": "GameStop Dumps Bitcoin Investments at a 20% Loss Amid Growing Cybersecurity Concerns",
+   "link": "https://www.ign.com/articles/gamestop-dumps-bitcoin-investments",
+   "summary": "Video game retailer GameStop has sold its bitcoin for $328.7 million, after unanimously approving the purchase of $500 million Bitcoin in 2025 alongside the closures of more stores. The purchase was part of a new…",
+   "image": "https://assets-prd.ignimgs.com/2026/12/09/gamestop-1796815665920.jpg",
+   "source": "IGN",
+   "lang": "en",
+   "cats": [],
+   "date": "2026-12-09T11:28:15+00:00"
+  },
+  {
+   "title": "'You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose",
+   "link": "https://www.pcgamer.com/software/windows/you-thought-you-were-just-playing-solitaire-ex-microsoft-engineer-dave-plummer-explains-how-windows-games-werent-just-for-fun-but-had-real-purpose/",
+   "summary": "Odd fact: Every Windows game had a PURPOSE.You thought you were just playing solitaire, while actually we were teaching you drag-drop.You thought you were just marking mines, while actually we were teaching your mom how…",
+   "image": "https://cdn.mos.cms.futurecdn.net/jTBLUxf7yTcezSALaCPxBa-1920-80.jpg",
+   "source": "PC Gamer",
+   "lang": "en",
+   "cats": [
+    "pc"
+   ],
+   "date": "2026-12-09T11:13:59+00:00"
+  },
+  {
+   "title": "Seven New Xbox Games Are Launching Today, Including A 'First Class' Mail Room Simulator (December 9)",
+   "link": "https://www.purexbox.com/news/2026/12/seven-new-xbox-games-are-launching-today-including-a-first-class-mail-room-simulator-december-9",
+   "summary": "Plus a new PC Game Pass title! Happy hump day folks, and welcome back to your daily roundup of all games Xbox. Launching on PC Game Pass today is a supernatural renovation game, There Are No Ghosts At The Grand , where…",
+   "image": "https://images.purexbox.com/ec33ad7022e9a/small.jpg",
+   "source": "Pure Xbox",
+   "lang": "en",
+   "cats": [
+    "xbox",
+    "pc",
+    "releases"
+   ],
+   "date": "2026-12-09T11:00:00+00:00"
+  },
+  {
+   "title": "Rockstar vuelve a poner fin a las travesuras de los jugadores de GTA VI con la ropa de Lucía",
+   "link": "https://areajugones.sport.es/videojuegos/rockstar-vuelve-a-poner-fin-a-las-travesuras-de-los-jugadores-de-gta-vi-con-la-ropa-de-lucia/",
+   "summary": "Si algo me ha quedado claro durante todos los años que llevo jugando a Grand Theft Auto y siguiendo de cerca a su comunidad es que hay jugadores que dedican más tiempo a buscar la forma de romper el juego que a…",
+   "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/lucia-censurada-gta-vi-1024x576.jpg",
+   "source": "Areajugones",
+   "lang": "es",
+   "cats": [],
+   "date": "2026-12-09T10:57:34+00:00"
+  },
+  {
+   "title": "My insatiable lust for windmill flirtation will have to stay contained until 2027, as Building Relationships has just been delayed again",
+   "link": "https://www.rockpapershotgun.com/my-insatiable-lust-for-windmill-flirtation-will-have-to-stay-contained-until-2027-as-building-relationships-has-just-been-delayed-again",
+   "summary": "Building Relationships , the funky little game in which you play a house in search of a romantic connection with another building, has had its full release delayed again. This time, it's slipped from 2026 to 2027,…",
+   "image": "https://assetsio.gnwcdn.com/building-relationships-delayed-again-2027-01.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Rock Paper Shotgun",
+   "lang": "en",
+   "cats": [
+    "pc"
+   ],
+   "date": "2026-12-09T10:57:30+00:00"
+  },
+  {
+   "title": "De Sekiro a The One Piece: los 6 nuevos animes de invierno 2027 que mejor pinta tienen",
+   "link": "https://areajugones.sport.es/anime/de-sekiro-a-the-one-piece-los-6-nuevos-animes-de-invierno-2027-que-mejor-pinta-tienen/",
+   "summary": "Dicen que \"año nuevo, vida nueva\". Eso en el mundo del anime se traduce en que con el inicio de 2027 nos van a llegar un montón de series nuevas a las distintas plataformas. Algunas llevan nombres tan importantes como…",
+   "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/sekiro-the-one-piece-animes-nuevos-invierno-2027-1024x576.png",
+   "source": "Areajugones",
+   "lang": "es",
+   "cats": [],
+   "date": "2026-12-09T10:54:37+00:00"
+  },
+  {
+   "title": "New report seemingly reveals Nintendo has been using \"NDSR\" on the Switch 2, revealing the secret behind why its games look so good",
+   "link": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
+   "summary": "It looks like the Nintendo Switch 2 has been using some dedicated upscaling tech to make the games you play look and feel better. According to a new report from software developer and Nintendo dataminer 'OatmealDome',…",
+   "image": "https://assetsio.gnwcdn.com/Sheik-ocarina-switch-2.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "lang": "en",
+   "cats": [
+    "nintendo"
+   ],
+   "date": "2026-12-09T10:54:00+00:00"
+  },
+  {
+   "title": "Months after separating from Xbox, Compulsion announces a South of Midnight TV show, made by the Obama's production company",
+   "link": "https://www.eurogamer.net/south-of-midnight-tv-show-obama-compulsion",
+   "summary": "Compulsion Games' music-infused Deep South action adventure game, South of Midnight , is being made into a TV show. Read more",
+   "image": "https://assetsio.gnwcdn.com/hazel-south-of-midnight.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "lang": "en",
+   "cats": [
+    "xbox"
+   ],
+   "date": "2026-12-09T10:52:00+00:00"
+  },
+  {
+   "title": "Ardenfall, with its Morrowind-like world full of judgy NPCs and clever baddies, makes its way into early access in January 2027",
+   "link": "https://www.rockpapershotgun.com/ardenfall-with-its-morrowind-like-world-full-of-judgy-npcs-and-clever-baddies-makes-its-way-into-early-access-in-january-2027",
+   "summary": "In this economy, who knows if and when Elder Scrolls 6 is ever going to come out (a game you should be staying well clear of anyway considering the ongoing boycott against Microsoft and Xbox as called for by BDS ). You…",
+   "image": "https://assetsio.gnwcdn.com/ardenfall.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Rock Paper Shotgun",
+   "lang": "en",
+   "cats": [
+    "pc",
+    "xbox"
+   ],
+   "date": "2026-12-09T10:30:10+00:00"
+  },
+  {
+   "title": "Comic Book Legend Greg Rucka Is Officially Working On the Mass Effect Show",
+   "link": "https://www.ign.com/articles/mass-effect-show-greg-rucka-confirmed-writer",
+   "summary": "Greg Rucka, who has worked across Marvel and DC, will work on the Mass Effect show for two seasons.",
+   "image": "https://assets-prd.ignimgs.com/2026/10/22/me-1792674182792.jpg",
+   "source": "IGN",
+   "lang": "en",
+   "cats": [],
+   "date": "2026-12-09T10:28:22+00:00"
+  },
+  {
+   "title": "Injustice 3 Screenshots Reportedly Leak on Eve of The Game Awards 2026",
+   "link": "https://www.ign.com/articles/injustice-3-screenshots-reportedly-leak-on-eve-of-the-game-awards-2026",
+   "summary": "Injustice 3 has reportedly suffered a leak ahead of The Game Awards 2026.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/09/batman-1796811605731.jpg",
+   "source": "IGN",
+   "lang": "en",
+   "cats": [],
+   "date": "2026-12-09T10:22:17+00:00"
+  },
+  {
+   "title": "Guide: How To Get The Item-Search Upgrade In Pokémon Pokopia",
+   "link": "https://www.nintendolife.com/guides/pokemon-pokopia-item-search-upgrade-feature-unlock",
+   "summary": "Finders keepers. The Item-Search Upgrade arrived alongside the Dazzling Decorations DLC update for Pokémon Pokopia in December 2026. Available for all players who have downloaded the 3.0.0 patch, it allows you to search…",
+   "image": "https://images.nintendolife.com/5d93b7a6fef48/small.jpg",
+   "source": "Nintendo Life",
+   "lang": "en",
+   "cats": [
+    "nintendo"
+   ],
+   "date": "2026-12-09T10:15:00+00:00"
+  },
+  {
+   "title": "Guide: How To Start The Dazzling Decorations DLC In Pokémon Pokopia",
+   "link": "https://www.nintendolife.com/guides/pokemon-pokopia-dazzling-decorations-dlc-how-to-start-begin",
+   "summary": "Style it out. Dazzling Decorations is the second major DLC update for Pokémon Pokopia. Available for those with the Pokémon Pokopia Expansion Pass from December 2026, it introduces accessories for Pokémon to wear, as…",
+   "image": "https://images.nintendolife.com/e21d5043bb20d/small.jpg",
+   "source": "Nintendo Life",
+   "lang": "en",
+   "cats": [
+    "nintendo"
+   ],
+   "date": "2026-12-09T10:14:58+00:00"
+  },
+  {
+   "title": "Hay motivos para sospechar que OD aparecerá en The Game Awards 2026: esta actriz de lo nuevo de Kojima estará presente",
+   "link": "https://areajugones.sport.es/videojuegos/hay-motivos-para-sospechar-que-od-aparecera-en-the-game-awards-2026-esta-actriz-de-lo-nuevo-de-kojima-estara-presente/",
+   "summary": "Con la gala de The Game Awards a la vuelta de la esquina, podemos esperar un evento lleno de premios, tráilers y muchas sorpresas acerca de las entregas que vendrán en el futuro. Si bien ya conocemos varios anuncios que…",
+   "image": "https://www.youtube.com/embed/eHCqxLtwy5g",
+   "source": "Areajugones",
+   "lang": "es",
+   "cats": [
+    "releases"
+   ],
+   "date": "2026-12-09T10:01:28+00:00"
+  },
+  {
+   "title": "Algo está pasando con Rockstar en Steam y los jugadores de GTA VI para PC ya se están haciendo ilusiones",
+   "link": "https://areajugones.sport.es/videojuegos/algo-esta-pasando-con-rockstar-en-steam-y-los-jugadores-de-gta-vi-para-pc-ya-se-estan-haciendo-ilusiones/",
+   "summary": "Los que estamos jugando a GTA VI desde el pasado 19 de noviembre somos unos auténticos privilegiados si tenemos en cuenta que hay una enorme cantidad de jugadores que llevan esperando tantos años como nosotros el…",
+   "image": "https://areajugones.sport.es/wp-content/uploads/2024/05/gta-vi-pc-1024x576.jpg",
+   "source": "Areajugones",
+   "lang": "es",
+   "cats": [
+    "pc"
+   ],
+   "date": "2026-12-09T09:56:34+00:00"
+  },
+  {
+   "title": "Collectibles Now Make Up More Than Half Of GameStop’s Retail Sales",
+   "link": "https://www.gamespot.com/articles/collectibles-now-make-up-more-than-half-of-gamestop-retail-sales/",
+   "summary": "GameStop has just released its third-quarter earnings results, posting higher-than-expected sales thanks to a huge surge in collectible sales. The category, which includes trading cards, increased 47% since last year…",
+   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/3757478-gamestop-2545014737.jpg?w=300",
+   "source": "GameSpot",
+   "lang": "en",
+   "cats": [],
+   "date": "2026-12-09T09:49:11+00:00"
+  },
+  {
+   "title": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
+   "link": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away",
+   "summary": "Sony has reportedly given publishers and developers until 1st December 2027 to order discs for new PlayStation games, after which, games are expected to be available digitally only. Read more",
+   "image": "https://assetsio.gnwcdn.com/sony-ps5-discs.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "lang": "en",
+   "cats": [
+    "playstation"
+   ],
+   "date": "2026-12-09T09:31:00+00:00"
+  },
+  {
+   "title": "Dragon Ball Super: Beerus está arrasando, y las cifras de su opening en YouTube lo demuestran",
+   "link": "https://areajugones.sport.es/anime/dragon-ball-super-beerus-esta-arrasando-y-las-cifras-de-su-opening-en-youtube-lo-demuestran/",
+   "summary": "Que 'Dragon Ball Super: Beerus' está siendo todo un éxito no lo cuestiona nadie. Puede que nos gusten más o menos algunas de las decisiones que ha tomado la serie, pero no se puede negar que hay muchísima gente…",
+   "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/dragon-ball-super-beerus-exito-opening-youtube-1024x576.png",
+   "source": "Areajugones",
+   "lang": "es",
+   "cats": [],
+   "date": "2026-12-09T09:22:39+00:00"
+  },
+  {
+   "title": "Se filtran las primeras imágenes de Injustice 3: los desarrolladores de Mortal Kombat preparan su regreso al universo DC",
+   "link": "https://areajugones.sport.es/videojuegos/se-filtran-las-primeras-imagenes-de-injustice-3-los-desarrolladores-de-mortal-kombat-preparan-su-regreso-al-universo-dc/",
+   "summary": "Llevamos meses de rumores sobre la presentación de Injustice 3, y como bien dice el dicho: cuando el río suena, agua lleva. Solo que esta vez nos hemos empapado de arriba abajo antes de lo que seguramente era el…",
+   "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/injustice-3-filtracion-1024x576.jpg",
+   "source": "Areajugones",
+   "lang": "es",
+   "cats": [],
+   "date": "2026-12-09T07:54:05+00:00"
+  },
+  {
+   "title": "¿En qué libro está basada ‘Dune Parte Tres’? La novela de Frank Herbert que continúa la historia de Paul Atreides",
+   "link": "https://areajugones.sport.es/cine/en-que-libro-esta-basada-dune-parte-tres-la-novela-de-frank-herbert-que-continua-la-historia-de-paul-atreides/",
+   "summary": "Con la saga ‘Dune’ es fácil perderse entre novelas, películas y precuelas. Y el título de la próxima entrega tampoco ayuda demasiado, ‘Dune Parte Tres’ adapta el segundo libro de Frank Herbert, no el tercero. Las dos…",
+   "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/dune-libros-destacado-1024x576.png",
+   "source": "Areajugones",
+   "lang": "es",
+   "cats": [],
+   "date": "2026-12-09T07:34:26+00:00"
+  },
+  {
+   "title": "Minecraft's 'Deep Freeze' Content Drop Adds Two Welcome Updates On Switch 2",
+   "link": "https://www.nintendolife.com/news/2026/12/minecrafts-deep-freeze-content-drop-adds-two-welcome-updates-on-switch-2",
+   "summary": "Mouse Mode and increased storage for world data. As the holiday season gets underway, the team behind the survival-crafting title Minecraft has this week released the new ' Deep Freeze ' content drop. It adds a new…",
+   "image": "https://images.nintendolife.com/a806a76cd33ee/small.jpg",
+   "source": "Nintendo Life",
+   "lang": "en",
+   "cats": [
+    "nintendo"
+   ],
+   "date": "2026-12-09T06:55:00+00:00"
+  },
+  {
+   "title": "Guía de capítulos de ‘Maxton Hall’ temporada 3, cuántos hay y cuándo se estrenan en Prime Video",
+   "link": "https://areajugones.sport.es/series/guia-de-capitulos-de-maxton-hall-temporada-3-cuantos-hay-y-cuando-se-estrenan-en-prime-video/",
+   "summary": "Da un poco de pena pensar que esta será la última vez que volvamos a Maxton Hall. Para mí, es la mejor serie juvenil de Prime Video y una de las más adictivas de su catálogo. Tiene sus excesos y más de una decisión de…",
+   "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/maxton-hall-temporada-3-destacado-1024x576.jpg",
+   "source": "Areajugones",
+   "lang": "es",
+   "cats": [],
+   "date": "2026-12-09T06:14:24+00:00"
+  },
+  {
+   "title": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop",
+   "link": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop",
+   "summary": "Update: It will now be delisted later this week. : After more than seven years of battles, the fighting game Power Rangers: Battle for the Grid is getting delisted from the Switch eShop and every other digital…",
+   "image": "https://images.nintendolife.com/9de88e194254e/small.jpg",
+   "source": "Nintendo Life",
+   "lang": "en",
+   "cats": [
+    "nintendo"
+   ],
+   "date": "2026-12-09T05:30:00+00:00"
+  },
+  {
+   "title": "Report Sheds Light On Nintendo's 'NDSR' Upscaler For Switch 2",
+   "link": "https://www.nintendolife.com/news/2026/12/report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
+   "summary": "Here are the games utilising it. A new report by software developer and Nintendo dataminer 'OatmealDome' has seemingly shed light on Nintendo's in-house upscaling technology for Switch 2. Read the full article on…",
+   "image": "https://images.nintendolife.com/afd301ead0237/small.jpg",
+   "source": "Nintendo Life",
+   "lang": "en",
+   "cats": [
+    "nintendo"
+   ],
+   "date": "2026-12-09T03:55:00+00:00"
+  },
+  {
+   "title": "Frank Miller, creator of Batman: The Dark Knight Returns, has died",
+   "link": "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died/",
+   "summary": "Frank Miller died in hospital on Sunday of atherosclerotic cardiovascular disease, the New York Times reports. He was 69. Miller is best known for his work in comics as writer and artist of influential runs of Daredevil…",
+   "image": "https://cdn.mos.cms.futurecdn.net/G7MsBeTFv5BfuivrZGPBv6-1920-80.jpg",
+   "source": "PC Gamer",
+   "lang": "en",
+   "cats": [
+    "pc"
+   ],
+   "date": "2026-12-09T02:23:59+00:00"
+  },
   {
    "title": "Pokémon Pokopia Updated To Version 3.0.0, Here Are The Full Patch Notes",
    "link": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-updated-to-version-3-0-0-here-are-the-full-patch-notes",
-   "summary": "Download it now. Following some news last week about the second Expansion Pass update, Pokemon Pokopia has today been updated to Version 3.0.0. Here are all the new features added (note, this includes a free update),…",
+   "summary": "Free update, graphics quality options, DLC and much more. Following the news last week about the ' Dazzling Decoration ' DLC and free update for Pokémon Pokopia , the relaxing life sim has officially been updated to…",
    "image": "https://images.nintendolife.com/163b51c8d97de/small.jpg",
    "source": "Nintendo Life",
    "lang": "en",
    "cats": [
     "nintendo"
    ],
-   "date": "2026-12-09T01:15:00+00:00"
+   "date": "2026-12-09T02:00:00+00:00"
   },
   {
-   "title": "Zelda: Tears Of The Kingdom Update Now Live (Version 1.5.0), Here Are The Patch Notes",
-   "link": "https://www.nintendolife.com/news/2026/12/zelda-tears-of-the-kingdom-update-now-live-version-1-5-0-here-are-the-patch-notes",
-   "summary": "A small but welcome patch. Nintendo has released a new update for The Legend of Zelda: Tears of the Kingdom on the Switch 2 this week. It adds Thai as a supported language in text. Keep in mind, this doesn't include…",
-   "image": "https://images.nintendolife.com/02a5248bb3cf6/small.jpg",
-   "source": "Nintendo Life",
+   "title": "Save 25% Off SCUF's Valor Pro Wireless TMR Pro-Grade Gaming Controller for PC and Xbox",
+   "link": "https://www.ign.com/articles/scuf-valor-pro-gaming-controller-deal-december-2026",
+   "summary": "There aren't many better gifts for the hardcore gamer than an endgame controller.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/09/scufvalortmr-1796777783306.jpg",
+   "source": "IGN",
    "lang": "en",
    "cats": [
-    "nintendo"
+    "pc",
+    "xbox"
    ],
-   "date": "2026-12-09T01:05:00+00:00"
+   "date": "2026-12-09T01:50:00+00:00"
   },
   {
    "title": "GTA 6 Missions App Lets You Make Quests for Your Real-Life Partner",
@@ -36,6 +605,38 @@
     "playstation"
    ],
    "date": "2026-12-09T01:00:00+00:00"
+  },
+  {
+   "title": "Zelda: Tears Of The Kingdom Update Now Live (Version 1.5.0), Here Are The Patch Notes",
+   "link": "https://www.nintendolife.com/news/2026/12/zelda-tears-of-the-kingdom-update-now-live-version-1-5-0-here-are-the-patch-notes",
+   "summary": "A small but welcome patch. This week, Nintendo has released what's likely the final update for The Legend of Zelda: Tears of the Kingdom in 2026. This patch bumps the game up to Version 1.5.0 and adds \"Thai\" as a…",
+   "image": "https://images.nintendolife.com/02a5248bb3cf6/small.jpg",
+   "source": "Nintendo Life",
+   "lang": "en",
+   "cats": [
+    "nintendo"
+   ],
+   "date": "2026-12-09T00:55:00+00:00"
+  },
+  {
+   "title": "Ex-DC Studios Boss James Gunn Reportedly Attempted to Merge Robert Pattinson's Batman into His DC Universe, Upsetting Matt Reeves",
+   "link": "https://www.ign.com/articles/ex-dc-studios-boss-james-gunn-reportedly-attempted-to-merge-robert-pattinsons-batman-into-his-dc-universe-upsetting-matt-reeves",
+   "summary": "The Batman director Matt Reeves reportedly had tensions with ex-DC Studios boss James Gunn and Peter Safran over using Robert Pattinson in the DCU.",
+   "image": "https://assets-prd.ignimgs.com/2024/11/26/batman-on-sale-for-black-friday-ign-2024-1732627993461.png",
+   "source": "IGN",
+   "lang": "en",
+   "cats": [],
+   "date": "2026-12-09T00:43:45+00:00"
+  },
+  {
+   "title": "Proton’s Holiday Deal Brings Our Favorite VPN Down to Its Lowest Price Yet",
+   "link": "https://www.ign.com/articles/proton-black-friday-deal-brings-our-favorite-vpn-down-to-its-lowest-price-yet",
+   "summary": "Get two years for 70% off.",
+   "image": "https://assets-prd.ignimgs.com/2026/11/20/protonvpn-1795148779192.jpg",
+   "source": "IGN",
+   "lang": "en",
+   "cats": [],
+   "date": "2026-12-09T00:35:00+00:00"
   },
   {
    "title": "The Batman Director Matt Reeves Signs New Deal With Warner Bros. Following DC Studios Tensions",
@@ -409,7 +1010,7 @@
    "date": "2026-12-08T19:18:50+00:00"
   },
   {
-   "title": "Following Crusader King 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it",
+   "title": "Following Crusader Kings 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it",
    "link": "https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it",
    "summary": "Last week, the director of Crusader Kings 3 admitted to using AI to help write the game's latest DLC . His response was frustrating, mostly because of the focus on the writing being bad as opposed to acknowledging why…",
    "image": "https://assetsio.gnwcdn.com/afterworld-cult.jpg?width=690&quality=85&format=jpg&auto=webp",
@@ -1380,7 +1981,7 @@
   {
    "title": "Marvel's Iron Man Steam page reportedly sees EA disclosure that \"generative AI may have been used\" fly in, out, and back again like Tony Stark with a broken sat-nav",
    "link": "https://www.rockpapershotgun.com/marvels-iron-man-steam-page-reportedly-sees-ea-disclosure-that-generative-ai-may-have-been-used-fly-in-out-and-back-again-like-tony-stark-with-a-broken-sat-nav",
-   "summary": "A boilerplate disclosure that \"generative AI may have been used\" in the making of Motive Studio's Iron Man game has reportedly flown off its Steam page only to return unchanged. The disclosure, which is vague to the…",
+   "summary": "Update: An EA spokesperson issued the following statement to RPS about the genAI disclosure for Marvel's Iron Man: \"It’s our standard AI disclosure statement for Steam and it is now back up.\" Original story follows: A…",
    "image": "https://assetsio.gnwcdn.com/marvel-iron-man-steam-genai-disclosure-briefly-gone-01.jpg?width=690&quality=85&format=jpg&auto=webp",
    "source": "Rock Paper Shotgun",
    "lang": "en",
@@ -1705,605 +2306,6 @@
    "lang": "en",
    "cats": [],
    "date": "2026-12-08T00:05:00+00:00"
-  },
-  {
-   "title": "Netflix Co-CEO Says 'Most of the People Who Debate' About AI 'Can't Identify Where It Is' Following Cliff Booth Backlash",
-   "link": "https://www.ign.com/articles/netflix-ceo-says-most-of-the-people-who-debate-about-ai-cant-identify-where-it-is-following-cliff-booth-backlash",
-   "summary": "Netflix Co-CEO Ted Sarandos has defended the decision to use AI in The Further Mis-Adventures of Cliff Booth, saying that \"most of the people who debate about [the use of AI] can't identify where it is.\"",
-   "image": "https://assets-prd.ignimgs.com/2026/12/07/cliff-booth-ai-1796687586622.png",
-   "source": "IGN",
-   "lang": "en",
-   "cats": [],
-   "date": "2026-12-08T00:02:05+00:00"
-  },
-  {
-   "title": "How to get the Buckingham Windsor Drop in GTA 6",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-windsor-drop-location/",
-   "summary": "Looking to strike another set of wheels off Randy's wishlist in GTA 6 ? Since he won't give you a location for the stately Buckingham Windsor Drop, we've got a hot tip on where to find one—though it's not the easiest…",
-   "image": "https://cdn.mos.cms.futurecdn.net/rhuWMCZiWhUCDEv3HKeu7a-1920-80.jpg",
-   "source": "PC Gamer",
-   "lang": "en",
-   "cats": [
-    "pc"
-   ],
-   "date": "2026-12-07T23:37:10+00:00"
-  },
-  {
-   "title": "GTA 6 Is a Big Success, But Some Fans Have a Wishlist of Quality of Life Improvements",
-   "link": "https://www.ign.com/articles/gta-6-is-a-big-success-but-some-fans-have-a-wishlist-of-quality-of-life-improvements",
-   "summary": "Despite receiving no shortage of praise since launch, some GTA 6 fans have a wishlist for how the game could be improved via post-launch updates.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/07/gta-6-jason-field-1796683395829.jpg",
-   "source": "IGN",
-   "lang": "en",
-   "cats": [
-    "releases"
-   ],
-   "date": "2026-12-07T23:18:46+00:00"
-  },
-  {
-   "title": "The Lord of the Rings Smart Ring Will Be Getting Its Own Exclusive App Theme This Month",
-   "link": "https://www.ign.com/articles/the-lord-of-the-rings-smart-ring-where-to-buy",
-   "summary": "",
-   "image": "https://assets-prd.ignimgs.com/2026/12/07/download-1796684156546.jpg",
-   "source": "IGN",
-   "lang": "en",
-   "cats": [],
-   "date": "2026-12-07T23:02:01+00:00"
-  },
-  {
-   "title": "'Without Devs, There Are No Games': Rayman Legends Remake Includes Anti-AI Message",
-   "link": "https://www.pushsquare.com/news/2026/12/without-devs-there-are-no-games-rayman-legends-remake-includes-anti-ai-message",
-   "summary": "Secret speech discovered. Rayman Legends Retold includes a secret, impassioned anti-generative AI message buried in its code. A verified speech, which takes advantage of the title’s text-to-voice narration, says you’ll…",
-   "image": "https://images.pushsquare.com/fd146958c804a/small.jpg",
-   "source": "Push Square",
-   "lang": "en",
-   "cats": [
-    "playstation"
-   ],
-   "date": "2026-12-07T23:00:00+00:00"
-  },
-  {
-   "title": "Save 50% Off a 1-Year Paramount+ Premium (Ad-Free) Subscription With This Limited Time Coupon Code",
-   "link": "https://www.ign.com/articles/paramount-plus-subscription-deal-december-2026",
-   "summary": "Catch up on the complete first season of Avatar: Seven Havens.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/01/paramountfall-1796157162087.jpg",
-   "source": "IGN",
-   "lang": "en",
-   "cats": [],
-   "date": "2026-12-07T22:55:00+00:00"
-  },
-  {
-   "title": "How to get the Pfister Growler in GTA 6",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pfister-growler-location/",
-   "summary": "Randy wants you to collect his entire list of cars, but here's one he won't give you the precise location of. Luckily, the Pfister Growler can always be found in an easily accessible spot, and best of all, it won't have…",
-   "image": "https://cdn.mos.cms.futurecdn.net/jMvgaCisx4HdNiZTjsuRFE-1920-80.jpg",
-   "source": "PC Gamer",
-   "lang": "en",
-   "cats": [
-    "pc"
-   ],
-   "date": "2026-12-07T22:47:19+00:00"
-  },
-  {
-   "title": "The ASUS TUF RTX 5060 Ti Prebuilt Gaming PC Drops to $1,249 at Walmart",
-   "link": "https://www.ign.com/articles/asus-tuf-rtx-5060-ti-prebuilt-gaming-pc-deal-december-2026",
-   "summary": "Much more powerful (and upgradeable) than the Steam Machine.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/07/asustuft700-1796679176502.jpg",
-   "source": "IGN",
-   "lang": "en",
-   "cats": [
-    "pc"
-   ],
-   "date": "2026-12-07T22:45:00+00:00"
-  },
-  {
-   "title": "Pragmata Star David Menkin Literally Fell Off His Chair Hearing Grace Saif's Diana Voice for the First Time",
-   "link": "https://www.ign.com/articles/pragmata-star-david-menkin-literally-fell-off-his-chair-hearing-grace-saifs-diana-voice-for-the-first-time",
-   "summary": "David Menkin, the voice of Pragmata’s Hugh Williams, said he literally fell out of his chair after hearing Grace Saif’s Diana voice for the first time.",
-   "image": "https://assets-prd.ignimgs.com/2026/05/07/ss-9699288b90d0aad320e998f107b59edd27e9ea61-1920x1080-1778147420246.jpg",
-   "source": "IGN",
-   "lang": "en",
-   "cats": [],
-   "date": "2026-12-07T22:43:12+00:00"
-  },
-  {
-   "title": "Marvel Releases Full Clip Showing Steve Rogers and Thor Reuniting in Avengers: Doomsday",
-   "link": "https://www.ign.com/articles/marvel-releases-full-clip-showing-steve-rogers-and-thor-reuniting-in-avengers-doomsday",
-   "summary": "Marvel Studios has released a clip showing an extended look at the Avengers: Doomsday scene where Steve Rogers and Thor reunite.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/07/avengers-doomsday-steve-rogers-and-thor-1796682130375.png",
-   "source": "IGN",
-   "lang": "en",
-   "cats": [],
-   "date": "2026-12-07T22:29:13+00:00"
-  },
-  {
-   "title": "BlizzCon won't be back until November 2028",
-   "link": "https://www.pcgamer.com/games/blizzcon-wont-be-back-until-november-2028/",
-   "summary": "BlizzCon made its long-awaited return in 2026, the first big Blizzard showcase since 2023, but there's going to be another lengthy wait before we see it again. Blizzard said in its end-of-the-year post for 2026 that…",
-   "image": "https://cdn.mos.cms.futurecdn.net/V4dbD2CVJCEfJHYFtbSBPn-1920-80.jpg",
-   "source": "PC Gamer",
-   "lang": "en",
-   "cats": [
-    "pc"
-   ],
-   "date": "2026-12-07T22:20:34+00:00"
-  },
-  {
-   "title": "The War Thunder forum, home to so many fun, informative leaks of classified military intelligence, is closing at the end of the year",
-   "link": "https://www.pcgamer.com/games/sim/the-war-thunder-forum-home-to-so-many-fun-informative-leaks-of-classified-military-intelligence-is-closing-at-the-end-of-the-year/",
-   "summary": "Gaijin Entertainment has announced that the official War Thunder forums will be switched to read-only mode on December 28, and \"removed entirely\" on February 8, 2027. \"We appreciate that this will be disappointing news…",
-   "image": "https://cdn.mos.cms.futurecdn.net/w3d8GJS8Wirn6dLZaPz3GS-1920-80.jpg",
-   "source": "PC Gamer",
-   "lang": "en",
-   "cats": [
-    "pc"
-   ],
-   "date": "2026-12-07T22:07:11+00:00"
-  },
-  {
-   "title": "GTA 6 Fans Discover Eerie Cryptic Message Hidden Inside of a New Song",
-   "link": "https://www.ign.com/articles/gta-6-hidden-message-easter-egg-radio-circoloco-records-rhythm-of-the-night",
-   "summary": "GTA 6 fans have discovered a new song that includes a creepy hidden message, which may lead to a larger mystery in Leonida.",
-   "image": "https://assets-prd.ignimgs.com/2026/11/17/gta-6-spekulationen-beziehungssystem-1794933650291.jpg",
-   "source": "IGN",
-   "lang": "en",
-   "cats": [],
-   "date": "2026-12-07T21:58:00+00:00"
-  },
-  {
-   "title": "Save 65% Off One of the Coolest Desktop Charging Stations for Black Friday",
-   "link": "https://www.ign.com/articles/talix-fluxo-desktop-charging-station-december-2026",
-   "summary": "Features three AC outlets and four USB-C ports with up to 150W of maximum power output.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/07/talixfluxo-1796675939730.jpg",
-   "source": "IGN",
-   "lang": "en",
-   "cats": [],
-   "date": "2026-12-07T21:25:00+00:00"
-  },
-  {
-   "title": "Obsession Star Inde Navarrette Played GTA 6 To “Calm Down” Ahead Of Golden Globe Nominations",
-   "link": "https://www.gamespot.com/articles/obsession-star-inde-navarrette-played-gta-6-to-calm-down-ahead-of-golden-globe-nominations/",
-   "summary": "Actor Inde Navarrette received her first-ever Golden Globe nomination for her starring role in the indie horror hit Obsession, and the night before the nominations were revealed, she turned to video games to calm her…",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Inde-Large.jpeg?w=300",
-   "source": "GameSpot",
-   "lang": "en",
-   "cats": [],
-   "date": "2026-12-07T21:07:37+00:00"
-  },
-  {
-   "title": "Avengers: Doomsday Director Kills Cillian Murphy Theories by Confirming Robert Downey Jr. Is the 'Only Victor Von Doom in the Film'",
-   "link": "https://www.ign.com/articles/avengers-doomsday-director-kills-cillian-murphy-theories-by-confirming-robert-downey-jr-is-the-only-victor-von-doom-in-the-film",
-   "summary": "Avengers: Doomsday director Joe Russo has said the one thing Cillian Murphy theorists didn't want to hear: \"Robert Downey is the only Victor von Doom in the film.\"",
-   "image": "https://assets-prd.ignimgs.com/2026/08/15/doomthumb-1786767136045.png",
-   "source": "IGN",
-   "lang": "en",
-   "cats": [],
-   "date": "2026-12-07T21:07:21+00:00"
-  },
-  {
-   "title": "Get a 36V 500W Peak Adult Electric Bike for $212 Shipped With Pre-Christmas Delivery",
-   "link": "https://www.ign.com/articles/5th-wheel-electric-bike-deal-december-2026",
-   "summary": "This electric assisted bike can go up to 23mph with a range of up to 45 miles.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/07/5thwheel-1796671322007.jpg",
-   "source": "IGN",
-   "lang": "en",
-   "cats": [],
-   "date": "2026-12-07T20:45:00+00:00"
-  },
-  {
-   "title": "Why Fans Think Spider-Man: Beyond the Spider-Verse Is Teasing an MCU Crossover",
-   "link": "https://www.ign.com/articles/why-fans-think-spider-man-beyond-the-spider-verse-is-teasing-an-mcu-crossover",
-   "summary": "Will Shameik Moore's animated Miles Morales appear in the MCU? Here's why Marvel fans think that twist is likely to happen in 2027.",
-   "image": "https://assets-prd.ignimgs.com/2023/05/25/feat-spider-verse-5-things-thumb-oo-1685053732568.jpg",
-   "source": "IGN",
-   "lang": "en",
-   "cats": [],
-   "date": "2026-12-07T20:34:39+00:00"
-  },
-  {
-   "title": "Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero",
-   "link": "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
-   "summary": "Overwatch is continuing its hot streak of unexpected collaborations, this time with an upcoming Fallout crossover that should be landing during the shooter's Season 6: Chasing Shadows. Read more",
-   "image": "https://assetsio.gnwcdn.com/Overwatch-Hudson.png?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "lang": "en",
-   "cats": [],
-   "date": "2026-12-07T20:18:10+00:00"
-  },
-  {
-   "title": "Marvel Boss Kevin Feige Says AI Wasn't Used in Avengers: Doomsday, but It Could Be Used in the Future",
-   "link": "https://www.ign.com/articles/marvel-boss-kevin-feige-says-ai-wasnt-used-in-avengers-doomsday-but-it-could-be-used-in-the-future",
-   "summary": "Marvel Studios boss Kevin Feige says AI wasn't used on Avengers: Doomsday, but they're not totally ruling it out for future projects if they find the right use for it.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/01/aichczs1hky7slfsff2cftiuv0pl8jlk3uniheorw6u-1796150607441.jpeg",
-   "source": "IGN",
-   "lang": "en",
-   "cats": [],
-   "date": "2026-12-07T20:18:03+00:00"
-  },
-  {
-   "title": "Save Up to 71% on Nike, New Balance, Saucony, and More in Snipes' Massive Sneaker Sale",
-   "link": "https://www.ign.com/articles/snipes-shoes-cyber-monday-deals",
-   "summary": "Save up to 71% in Snipes' massive sneaker sale, with Saucony Ride Millennium for $39.99, New Balance 1906R for $69.99, and Jordans for under $100.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/01/snipes-shoes-cyber-monday-deals-1796149242668.jpg",
-   "source": "IGN",
-   "lang": "en",
-   "cats": [],
-   "date": "2026-12-07T20:17:15+00:00"
-  },
-  {
-   "title": "You’ll Be Sitting In This Expensive Halo Chair For A Few Years Until The Next Game Arrives",
-   "link": "https://www.gamespot.com/articles/youll-be-sitting-in-this-expensive-halo-chair-for-a-few-years-until-the-next-game-arrives/",
-   "summary": "The future of Halo is coming into focus, as Microsoft has shifted the series to Activision and assigned a new team, Methodical Games , to make the next entry in the sci-fi series. It's going to be a while until that…",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/HaloChair-Large.jpeg?w=300",
-   "source": "GameSpot",
-   "lang": "en",
-   "cats": [],
-   "date": "2026-12-07T20:13:35+00:00"
-  },
-  {
-   "title": "Ocarina Of Time Makes Final Round Of The Game Awards: Players' Voice",
-   "link": "https://www.nintendolife.com/news/2026/12/ocarina-of-time-makes-final-round-of-the-game-awards-players-voice",
-   "summary": "Update 2: Voting ends 9th December. The Game Awards airs next week, and apart from the critic awards, there's also the Players' Voice award, which takes place across three rounds and gives the fans three chances to…",
-   "image": "https://images.nintendolife.com/c31a1996aa7cc/small.jpg",
-   "source": "Nintendo Life",
-   "lang": "en",
-   "cats": [
-    "nintendo"
-   ],
-   "date": "2026-12-07T19:45:00+00:00"
-  },
-  {
-   "title": "Halo co-creator and 'Father of Master Chief' Marcus Lehto is interested in talking to Activision's new studio",
-   "link": "https://www.eurogamer.net/halo-creator-master-chief-activision-new-studio",
-   "summary": "Original Halo co-creator and art director Marcus Lehto - often cited as the father of Master Chief thanks to his work designing and re-designing the sci-fi mascot - is down to chat with the series' new stewards. Read…",
-   "image": "https://assetsio.gnwcdn.com/digitalfoundry-2021-halo-combat-evolved-season-7-master-chief-collection-1622735120728.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "lang": "en",
-   "cats": [],
-   "date": "2026-12-07T19:31:30+00:00"
-  },
-  {
-   "title": "Rockstar Dominates PS5, PS4 Download Charts with GTA 6 and Red Dead Redemption 2",
-   "link": "https://www.pushsquare.com/news/2026/12/rockstar-dominates-ps5-ps4-download-charts-with-gta-6-and-red-dead-redemption-2",
-   "summary": "Double-barrelled. Well, it's safe to say that November was a very profitable month for Rockstar Games. It comes as no surprise whatsoever to learn that GTA 6 topped the PS5 download charts in both North America and…",
-   "image": "https://images.pushsquare.com/8c7ed78d91a66/small.jpg",
-   "source": "Push Square",
-   "lang": "en",
-   "cats": [
-    "playstation"
-   ],
-   "date": "2026-12-07T19:30:00+00:00"
-  },
-  {
-   "title": "Iron Man AI disclosure returns to Steam after a mysterious disappearance, still says only that it 'may have' used generative AI",
-   "link": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
-   "summary": "We got our first look at EA's Iron Man game last week, four years after its 2022 announcement , and despite that four year wait I can't say it really knocked my socks off. Neither does this: The Iron Man listing on…",
-   "image": "https://cdn.mos.cms.futurecdn.net/GdZTPY9ZxzKRuzdFDDjSX-1920-80.jpg",
-   "source": "PC Gamer",
-   "lang": "en",
-   "cats": [
-    "pc"
-   ],
-   "date": "2026-12-07T19:04:57+00:00"
-  },
-  {
-   "title": "'You want to show off maps that even NewDark struggles with': Thief: The Tarnished Mirror almost went old-school, but the devs wanted to show what the remaster could do",
-   "link": "https://www.pcgamer.com/games/sim/you-want-to-show-off-maps-that-even-newdark-struggles-with-thief-the-tarnished-mirror-almost-went-old-school-but-the-devs-wanted-to-show-what-the-remaster-could-do/",
-   "summary": "When you're appraising a game that's old and crusty (or finely aged, depending on your point of view) it can be hard to pick out what's there solely because of technological limitations and what's there because of…",
-   "image": "https://cdn.mos.cms.futurecdn.net/eZ69WpBNhLFmTUtDaEafA3-1920-80.jpg",
-   "source": "PC Gamer",
-   "lang": "en",
-   "cats": [
-    "pc"
-   ],
-   "date": "2026-12-07T19:01:15+00:00"
-  },
-  {
-   "title": "Gallery: Fangamer's Christmas Decs Are Guaranteed To Spread Some Indie Festive Cheer",
-   "link": "https://www.nintendolife.com/news/2026/12/gallery-fangamers-christmas-decs-are-guaranteed-to-spread-some-indie-festive-cheer",
-   "summary": "Mina the Ho-ho-hollower. We love a bit of gaming merch here at Nintendo Life. Our shelves are positively packed with figures, boxes, and other paraphernalia to showcase our passions, and now, thanks to the good folk…",
-   "image": "https://images.nintendolife.com/7a778226dd4a0/small.jpg",
-   "source": "Nintendo Life",
-   "lang": "en",
-   "cats": [
-    "nintendo"
-   ],
-   "date": "2026-12-07T19:00:00+00:00"
-  },
-  {
-   "title": "2 PS Plus Extra, Premium Games for December 2026 Already Confirmed",
-   "link": "https://www.pushsquare.com/news/2026/12/2-ps-plus-extra-premium-games-for-december-2026-already-confirmed",
-   "summary": "Get some of your lineup early. Sony is due to announce the final lineup of PS Plus Extra and Premium games for 2026 this week, on Wednesday, 9th December, but if you've been paying attention to the firm's communications…",
-   "image": "https://images.pushsquare.com/113ff1b1b6519/small.jpg",
-   "source": "Push Square",
-   "lang": "en",
-   "cats": [
-    "playstation"
-   ],
-   "date": "2026-12-07T19:00:00+00:00"
-  },
-  {
-   "title": "Fable Developer Elaborates On How Long It'll Take To Complete The Game",
-   "link": "https://www.purexbox.com/news/2026/12/fable-developer-elaborates-on-how-long-itll-take-to-complete-the-game",
-   "summary": "The main story is just one part of it. We're just over two months away from the launch of Xbox first-party title Fable in February of 2027, and if you've been wondering how much content is packed into the Playground…",
-   "image": "https://images.purexbox.com/367df323a1c58/small.jpg",
-   "source": "Pure Xbox",
-   "lang": "en",
-   "cats": [
-    "xbox",
-    "releases"
-   ],
-   "date": "2026-12-07T19:00:00+00:00"
-  },
-  {
-   "title": "Inside accessory creep: How hardware makers' dreams of \"owning the desk\" produced heaps of peculiar PC kit",
-   "link": "https://www.rockpapershotgun.com/inside-accessory-creep-how-hardware-makers-dreams-of-owning-the-desk-produced-heaps-of-peculiar-pc-kit",
-   "summary": "PC peripherals that give you a pile of extra accessories are bad, actually. Read more",
-   "image": "https://assetsio.gnwcdn.com/PC-accessory-creep-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Rock Paper Shotgun",
-   "lang": "en",
-   "cats": [
-    "pc"
-   ],
-   "date": "2026-12-07T18:30:00+00:00"
-  },
-  {
-   "title": "Order Invites For Zelda Playable & Electric Ocarinas Will Be Going Out Tomorrow (Europe)",
-   "link": "https://www.nintendolife.com/news/2026/12/order-invites-for-zelda-playable-and-electric-ocarinas-will-be-going-out-tomorrow-europe",
-   "summary": "Update: It's almost time. We've been keeping an eye out for news of Nintendo's playable and electric ocarinas going on sale in Europe for a good while now. It looks like sales are just around the corner, but you're…",
-   "image": "https://images.nintendolife.com/eaad7a33a6355/small.jpg",
-   "source": "Nintendo Life",
-   "lang": "en",
-   "cats": [
-    "nintendo"
-   ],
-   "date": "2026-12-07T18:30:00+00:00"
-  },
-  {
-   "title": "Stranger Than Heaven PS5 Demo Seemingly Incoming, 'Major Announcement' Planned for 17th December",
-   "link": "https://www.pushsquare.com/news/2026/12/stranger-than-heaven-ps5-demo-seemingly-incoming-major-announcement-planned-for-17th-december",
-   "summary": "SEGA confirms special livestream. It looks like RGG Studio plans to publish a demo for Stranger Than Heaven in the lead-up to its January 2027 launch. Spotted by a Reddit user, who posted a snap to the Yakuza Games…",
-   "image": "https://images.pushsquare.com/d9016b42150e7/small.jpg",
-   "source": "Push Square",
-   "lang": "en",
-   "cats": [
-    "playstation",
-    "releases"
-   ],
-   "date": "2026-12-07T18:15:00+00:00"
-  },
-  {
-   "title": "BlizzCon Will Skip 2027, But Franchise Showcases Will Return",
-   "link": "https://www.gamespot.com/articles/blizzcon-will-skip-2027-but-franchise-showcases-will-return/",
-   "summary": "Developer Blizzard's fan convention BlizzCon will take 2027 off, but fans of its games will still get updates on what's next for World of Warcraft, Diablo, and Overwatch via dedicated showcases next year. Blizzard…",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/BlizzCon-Skips-2027.jpg?w=300",
-   "source": "GameSpot",
-   "lang": "en",
-   "cats": [],
-   "date": "2026-12-07T18:00:00+00:00"
-  },
-  {
-   "title": "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCraft and everything else this year",
-   "link": "https://www.eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard",
-   "summary": "There'll be no BlizzCon event in 2027, Blizzard has revealed. The next Blizzard fan convention will skip a year and return in 2028 on the weekend of 18th-19th November. Read more",
-   "image": "https://assetsio.gnwcdn.com/blizzcon2026-hearthstone-blizzard.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "lang": "en",
-   "cats": [],
-   "date": "2026-12-07T18:00:00+00:00"
-  },
-  {
-   "title": "Duskfade, The Beautiful Kingdom Hearts-Esque 3D Platformer, Is Getting Free DLC",
-   "link": "https://www.nintendolife.com/news/2026/12/duskfade-the-beautiful-kingdom-hearts-esque-3d-platformer-is-getting-free-dlc",
-   "summary": "Coming \"very soon\" to Switch 2. Developer Weird Beluga has announced free DLC for its lovely 3D platformer, Duskfade . Coliseum is out now on PC: as for Switch 2, it's coming... sometime soon! But it looks pretty…",
-   "image": "https://images.nintendolife.com/e148f9ad7dea8/small.jpg",
-   "source": "Nintendo Life",
-   "lang": "en",
-   "cats": [
-    "nintendo",
-    "pc",
-    "releases"
-   ],
-   "date": "2026-12-07T18:00:00+00:00"
-  },
-  {
-   "title": "Bethesda Grants Ill Fan An Early Playtest Of The Elder Scrolls 6",
-   "link": "https://www.purexbox.com/news/2026/12/bethesda-grants-ill-fan-an-early-playtest-of-the-elder-scrolls-6",
-   "summary": "\"It worked out guys, I went to Bethesda\". We're still a long way off the release of The Elder Scrolls VI: Sentinel , and with that in mind, a fan of the series recently took to Reddit to share how they were \"scared\"…",
-   "image": "https://images.purexbox.com/9ea9b6c0b30ac/small.jpg",
-   "source": "Pure Xbox",
-   "lang": "en",
-   "cats": [
-    "xbox"
-   ],
-   "date": "2026-12-07T18:00:00+00:00"
-  },
-  {
-   "title": "GTA 6 Is Bigger Than Christmas (Music)",
-   "link": "https://www.gamespot.com/articles/gta-6-is-bigger-than-christmas-music/",
-   "summary": "The latest Billboard charts have landed, and Grand Theft Auto 6' s official album remained No. 1 on the Billboard 200 chart. In its first week, it was also No. 1 , and that was notable because no other game soundtrack…",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_09.jpg?w=300",
-   "source": "GameSpot",
-   "lang": "en",
-   "cats": [],
-   "date": "2026-12-07T17:59:30+00:00"
-  },
-  {
-   "title": "EA’s Iron Man “May Have” Used Generative AI",
-   "link": "https://www.gamespot.com/articles/eas-iron-man-may-have-used-generative-ai/",
-   "summary": "EA's upcoming Iron Man game from Motive Studio \"may have\" been developed in part using generative AI technologies. A disclosure on the game's Steam page states, \"Generative AI may have been used in creating pre-rendered…",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/ironmangame.png?w=300",
-   "source": "GameSpot",
-   "lang": "en",
-   "cats": [
-    "pc"
-   ],
-   "date": "2026-12-07T17:58:53+00:00"
-  },
-  {
-   "title": "Xbox Now Lets You Sign In The Way Most Platforms Do",
-   "link": "https://www.gamespot.com/articles/xbox-now-lets-you-sign-in-the-way-most-platforms-do/",
-   "summary": "Microsoft is rolling out changes to the Xbox account system with the aim of making it faster and easier to create an account, sign in, and start playing. How? According to an Xbox blog post , people can now create a new…",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Xboxreset.png?w=300",
-   "source": "GameSpot",
-   "lang": "en",
-   "cats": [
-    "xbox"
-   ],
-   "date": "2026-12-07T17:58:09+00:00"
-  },
-  {
-   "title": "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
-   "link": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man",
-   "summary": "UPDATE 07/12/2026 18:40pm: EA has seemingly scrubbed any mention of generative AI from Iron Man's Steam page. Original Story: EA appears to be uncertain about whether generative AI was involved in the making of Marvel's…",
-   "image": "https://assetsio.gnwcdn.com/Iron-man-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "lang": "en",
-   "cats": [
-    "pc"
-   ],
-   "date": "2026-12-07T17:57:40+00:00"
-  },
-  {
-   "title": "GTA 6’s Bulletproof Car Hype Is A Little Overblown",
-   "link": "https://www.gamespot.com/articles/gta-6-bulletproof-car-hype-is-a-little-overblown/",
-   "summary": "The best car in GTA 6 comes down to personal taste--unless you prefer motorcycles because you're cool --but in terms of durability, don't expect even the burliest muscle car to withstand a barrage of bullets for long.…",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Lucia-bullet-resistant-car.jpg?w=300",
-   "source": "GameSpot",
-   "lang": "en",
-   "cats": [],
-   "date": "2026-12-07T17:50:36+00:00"
-  },
-  {
-   "title": "Windows will finally point the finger at which app's getting in the way of your dead folder deleting frenzy",
-   "link": "https://www.pcgamer.com/hardware/windows-will-finally-point-the-finger-at-which-apps-getting-in-the-way-of-your-dead-folder-deleting-frenzy/",
-   "summary": "Anyone who has ever spent time in the Windows world will recognise the pain of File Explorer just responding with a digital shrug as you try and delete a file or folder. 'Eh, it's open in another program,' it'll say,…",
-   "image": "https://cdn.mos.cms.futurecdn.net/Re9eSiM6o8LrTf8ANCQQ47-1920-80.jpg",
-   "source": "PC Gamer",
-   "lang": "en",
-   "cats": [
-    "pc"
-   ],
-   "date": "2026-12-07T17:31:37+00:00"
-  },
-  {
-   "title": "UK government ask for input on how they \"can best support\" game devs, \"including small and independent studios\", as part of freshly launched inquiry",
-   "link": "https://www.rockpapershotgun.com/uk-government-ask-for-input-on-how-they-can-best-support-game-devs-including-small-and-independent-studios-as-part-of-freshly-launched-inquiry",
-   "summary": "The UK government's Digital, Culture, Media and Sport Committee have decided to see what's up with them there video games. Specifically, they've set up an inquiry looking into how they \"can best support video game…",
-   "image": "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-swamp-love-01.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Rock Paper Shotgun",
-   "lang": "en",
-   "cats": [
-    "pc",
-    "releases"
-   ],
-   "date": "2026-12-07T17:30:00+00:00"
-  },
-  {
-   "title": "UK Charts: Rayman Makes An Honest Start, But It's Not Enough To Trouble The Big Boys",
-   "link": "https://www.nintendolife.com/news/2026/12/uk-charts-rayman-makes-an-honest-start-but-its-not-enough-to-trouble-the-big-boys",
-   "summary": "The Legend of Rayman. After a week away, the latest look at the UK charts is in, and it's a familiar picture at the top of the table. Naturally, Grand Theft Auto 6 is still the fairest of them all, followed by EA Sports…",
-   "image": "https://images.nintendolife.com/d89dc87ae87ed/small.jpg",
-   "source": "Nintendo Life",
-   "lang": "en",
-   "cats": [
-    "nintendo"
-   ],
-   "date": "2026-12-07T17:30:00+00:00"
-  },
-  {
-   "title": "Sony's New Spider-Man Movie Looks Absolutely Spectacular",
-   "link": "https://www.pushsquare.com/news/2026/12/sonys-new-spider-man-movie-looks-absolutely-spectacular",
-   "summary": "New trailer is mesmerising. It’s been a long wait for Spider-Man: Beyond the Spider-Verse , but after the $2.5 billion success of this year’s Spider-Man: Brand New Day , it looks like Sony has another gargantuan hit on…",
-   "image": "https://images.pushsquare.com/f63dc87d229be/small.jpg",
-   "source": "Push Square",
-   "lang": "en",
-   "cats": [
-    "playstation",
-    "releases"
-   ],
-   "date": "2026-12-07T17:30:00+00:00"
-  },
-  {
-   "title": "Intel 13th Gen and 14th Gen CPUs confirmed to have yet more issues, this time thankfully not of the chip-killing variety",
-   "link": "https://www.pcgamer.com/hardware/processors/intel-13th-gen-and-14th-gen-cpus-confirmed-to-have-yet-more-issues-this-time-thankfully-not-of-the-chip-killing-variety/",
-   "summary": "Previous Intel generations haven't had the best track record for stability, but for the past year or so, things have seemed relatively stable. However, Intel has recently listed a Hyper-Threading bug for a bunch of…",
-   "image": "https://cdn.mos.cms.futurecdn.net/koFPCFMAMYLcReZ7iyTkgA-1920-80.jpg",
-   "source": "PC Gamer",
-   "lang": "en",
-   "cats": [
-    "pc"
-   ],
-   "date": "2026-12-07T17:16:56+00:00"
-  },
-  {
-   "title": "Maratón de los Globos de Oro 2027, qué películas y series nominadas puedes ver en streaming en España",
-   "link": "https://areajugones.sport.es/cine/maraton-de-los-globos-de-oro-2027-que-peliculas-y-series-nominadas-puedes-ver-en-streaming-en-espana/",
-   "summary": "Las nominaciones a los Globos de Oro 2027 tienen un efecto inmediato, la lista de pendientes vuelve a crecer. La ceremonia se celebrará el 10 de enero de 2027, así que todavía tenemos unas semanas para descubrir…",
-   "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/golden-globes-portada-1-1024x683.webp",
-   "source": "Areajugones",
-   "lang": "es",
-   "cats": [],
-   "date": "2026-12-07T17:14:33+00:00"
-  },
-  {
-   "title": "Xbox Announces Two New Ways To Create And Sign Into Accounts",
-   "link": "https://www.purexbox.com/news/2026/12/xbox-announces-two-new-ways-to-create-and-sign-into-accounts",
-   "summary": "\"Faster, simpler ways\". Xbox is announcing today that two new methods of creating and signing into Xbox accounts is being implemented in the form of Apple and Google support. This is said to offer a solution that's…",
-   "image": "https://images.purexbox.com/af2d6c5197762/small.jpg",
-   "source": "Pure Xbox",
-   "lang": "en",
-   "cats": [
-    "xbox"
-   ],
-   "date": "2026-12-07T17:10:00+00:00"
-  },
-  {
-   "title": "Review: Coral Island (Switch 2) - An Addictive, Well-Written Farm Sim With A Few Hiccups",
-   "link": "https://www.nintendolife.com/reviews/nintendo-switch-2/coral-island",
-   "summary": "Darling, it's better, down where it's wetter. Ever since Stardew Valley launched about 10 (!) years ago, farm sims have seen something of a resurgence as player interest in the cosy genre expanded. Some, such as…",
-   "image": "https://images.nintendolife.com/23ee8465c081f/small.jpg",
-   "source": "Nintendo Life",
-   "lang": "en",
-   "cats": [
-    "nintendo",
-    "releases"
-   ],
-   "date": "2026-12-07T17:00:00+00:00"
-  },
-  {
-   "title": "Persona 6 Reveal Rumour Gains Momentum as Special Music Show Is Confirmed for The Game Awards",
-   "link": "https://www.pushsquare.com/news/2026/12/persona-6-reveal-rumour-gains-momentum-as-special-music-show-is-confirmed-for-the-game-awards",
-   "summary": "Greenlight. The likelihood of Persona 6 being re-revealed at The Game Awards later this week seems to be increasing at a rapid rate. You may recall a fairly strong rumour from last month, which outlined why Persona 6's…",
-   "image": "https://images.pushsquare.com/62206a27b3d7c/small.jpg",
-   "source": "Push Square",
-   "lang": "en",
-   "cats": [
-    "playstation"
-   ],
-   "date": "2026-12-07T17:00:00+00:00"
-  },
-  {
-   "title": "Why This Totally Unrealistic GTA 6 Feature Is In The Game",
-   "link": "https://www.gamespot.com/articles/why-this-totally-unrealistic-gta-6-feature-is-in-the-game/",
-   "summary": "The attention to detail in Rockstar's Grand Theft Auto 6 is, in many instances, frankly absurd--but the game also takes some creative liberties in areas. In particular, the game has a national park known as Mount Kalaga…",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/kalaga_af266d.jpg?w=300",
-   "source": "GameSpot",
-   "lang": "en",
-   "cats": [],
-   "date": "2026-12-07T16:53:44+00:00"
-  },
-  {
-   "title": "El efecto GTA VI en España es una auténtica barbaridad: las ventas de PS5 se han multiplicado por cinco",
-   "link": "https://areajugones.sport.es/videojuegos/el-efecto-gta-vi-en-espana-es-una-autentica-barbaridad-las-ventas-de-ps5-se-han-multiplicado-por-cinco/",
-   "summary": "Lo de que GTA VI iba a ser un éxito increíble a nivel de ventas era una obviedad que no ha pillado por sorpresa a nadie, aunque aun así siguen asombrando los números que salen. Pero en lo que no todos se pararon a…",
-   "image": "https://areajugones.sport.es/wp-content/uploads/2026/10/gta-vi-ventas-ps5-1024x576.jpg",
-   "source": "Areajugones",
-   "lang": "es",
-   "cats": [
-    "playstation"
-   ],
-   "date": "2026-12-07T16:52:25+00:00"
   }
  ]
 }
