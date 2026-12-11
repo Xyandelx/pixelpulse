@@ -1,1 +1,25 @@
-{"items":[]}
+{
+  "items": [
+    {
+      "id": "reporte-steam-440-1851729137116521",
+      "title": "Team Fortress 2 recibe actualización con mejoras de rendimiento y equilibrio",
+      "summary": "Team Fortress 2 ha recibido una actualización que corrige errores visuales y de juego, mejora la física y el rendimiento, y ajusta el equilibrio de partidas con cambios en respawns, edificios y visibilidad.",
+      "body": "## Correcciones clave en el juego\n\nLa actualización corrige varios errores visuales y funcionales, como el efecto de humo en cosméticos, el color rojo de armas Festivizer para el equipo BLU y la desaparición prematura de modelos de árboles y objetos en el mapa. También se fijan problemas de clipping y visibilidad, como la ventana de portal que se desvanecía a corta distancia y zonas donde los jugadores podían construir fuera de límites.\n\n## Mejoras en el rendimiento y visualización\n\nSe han actualizado múltiples modelos y texturas, incluyendo los de los jugadores, el equipaje y el entorno. Se mejoran los efectos de luz, se elimina un exceso de cobertura en un edificio y se ajustan las distancias de desvanecimiento para que los elementos no desaparezcan prematuramente. Además, se optimizan los modelos de árboles y estructuras, usando versiones actualizadas y mejorando la geometría del nivel.\n\n## Cambios en el equilibrio de juego\n\nSe ajustan los tiempos de respawn para ambos equipos, se bloquean ciertas líneas de visión y se añade una puerta que se activa tras la captura del punto C, impidiendo que los snipers del equipo RED se posicionen en un edificio. También se eliminan zonas de construcción en los puntos de spawn y se limita la capacidad de los ingenieros para construir fuera de los límites del mapa, mejorando así la equidad en las partidas.",
+      "author": "PixelPulse",
+      "date": "2026-12-11T04:56:09.346331+00:00",
+      "lang": "es",
+      "cats": [
+        "pc"
+      ],
+      "image": "assets/edicion-diaria.jpg",
+      "imageAlt": "Teclado y mando de videojuegos, imagen de referencia",
+      "automated": true,
+      "officialSource": {
+        "title": "Team Fortress 2 Update Released",
+        "publisher": "erics",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116521",
+        "date": "2026-12-10T22:50:24+00:00"
+      }
+    }
+  ]
+}
