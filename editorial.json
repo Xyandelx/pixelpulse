@@ -1,0 +1,53 @@
+{
+  "items": [
+    {
+      "id": "como-elegir-tu-proximo-videojuego",
+      "title": "Cómo elegir tu próximo videojuego",
+      "summary": "Una guía para escoger qué jugar según el tiempo que tienes, el tipo de partida que buscas y el dinero que quieres gastar.",
+      "body": "El catálogo puede esperar. Antes de mirar ofertas o listas de los mejores juegos, piensa en la próxima vez que tendrás el mando en la mano. ¿Tienes una tarde libre o solo veinte minutos? La respuesta acorta la lista de candidatos de inmediato.\n\n## Empieza por tu semana\n\nPara partidas cortas, busca juegos que guarden el progreso a menudo o que dividan la acción en misiones pequeñas. Si prefieres sumergirte en una historia, reserva una sesión en la que puedas jugar sin mirar el reloj. Un juego largo también puede encajar si es fácil retomar sus objetivos después de varios días.\n\n## Fíjate en lo que harás durante la partida\n\nUna captura muestra cómo se ve un juego. Una partida sin editar te permite saber cuánto tiempo pasarás explorando, leyendo o repitiendo una misma acción. Si existe una demo, úsala para probar los controles, el tamaño del texto y el ritmo en tu propia pantalla.\n\n## Revisa la edición y pon un límite\n\nComprueba qué trae cada edición, cuánto espacio ocupa y si las funciones que te interesan requieren conexión. Antes de pagar, revisa si ya tienes algo parecido en tu biblioteca. A veces la mejor elección está en un juego que dejaste justo después del tutorial.",
+      "author": "Redacción PixelPulse",
+      "date": "2026-12-10T20:00:00Z",
+      "lang": "es",
+      "cats": ["releases"],
+      "image": "assets/guia-videojuegos.jpg",
+      "imageAlt": "Mando de videojuegos oscuro sobre una mesa iluminada en verde",
+      "featured": true
+    },
+    {
+      "id": "ajustes-de-accesibilidad-antes-de-jugar",
+      "title": "Ajustes de accesibilidad que vale la pena revisar",
+      "summary": "Pequeños cambios en subtítulos, botones y movimiento pueden mejorar tus primeras partidas.",
+      "body": "El menú de accesibilidad es un buen lugar para empezar. Cambiar dos o tres opciones antes de la primera misión te permite concentrarte en jugar desde el principio.\n\n## Lee desde donde juegas\n\nActiva los subtítulos y comprueba si puedes aumentar su tamaño, añadirles un fondo o identificar a quien habla. Haz la prueba sentado a la distancia normal de la pantalla. Lo que se lee bien en el menú puede costar más durante una escena con mucho movimiento.\n\n## Ajusta los controles a tu mano\n\nSi el juego lo permite, cambia los botones que te obligan a soltar el movimiento o mover demasiado el pulgar. Revisa si puedes convertir acciones de mantener o pulsar repetidamente en un solo toque. Prueba el cambio en una zona tranquila antes de llevarlo a un combate.\n\n## Reduce el movimiento si lo necesitas\n\nPrueba un nivel menor de vibración de cámara, movimiento del arma o desenfoque. Cambia una opción a la vez para comparar cómo se siente y conservar los ajustes que te funcionen.",
+      "author": "Redacción PixelPulse",
+      "date": "2026-12-10T18:00:00Z",
+      "lang": "es",
+      "cats": ["playstation", "xbox"],
+      "image": "assets/accesibilidad.jpg",
+      "imageAlt": "Mando y teclas sueltas con iluminación violeta"
+    },
+    {
+      "id": "rendimiento-en-pc-donde-empezar",
+      "title": "Mejora el rendimiento en PC sin tocar todo a la vez",
+      "summary": "Cambia un ajuste por vez y encuentra un equilibrio entre fluidez y calidad de imagen.",
+      "body": "Si los tirones aparecen al jugar, empieza por un lugar donde puedas repetir el mismo recorrido. Activa el contador de fotogramas si lo tienes disponible y presta atención a las caídas que coinciden con movimientos bruscos de cámara o escenas cargadas.\n\n## Cambia una sola opción\n\nPrueba bajar las sombras un nivel y repite el recorrido. Compara la fluidez y fíjate si notas una pérdida visual importante. Puedes seguir con efectos volumétricos o reflejos, según las opciones del juego. Cambiar todo a la vez hace difícil descubrir qué ayudó.\n\n## Prueba un límite de fotogramas\n\nSi la tasa sube y baja durante toda la partida, prueba un límite que puedas mantener la mayor parte del tiempo. Haz una última prueba en una zona exigente antes de guardar el perfil que vas a usar.",
+      "author": "Redacción PixelPulse",
+      "date": "2026-12-10T16:00:00Z",
+      "lang": "es",
+      "cats": ["pc"],
+      "image": "assets/rendimiento.jpg",
+      "imageAlt": "Ventilador dentro de un PC con iluminación azul"
+    },
+    {
+      "id": "organiza-una-noche-cooperativa",
+      "title": "Cómo organizar una noche de juego cooperativo",
+      "summary": "Comprueba las versiones, la conexión y el tipo de partida antes de reunir al grupo.",
+      "body": "El mejor juego para una noche cooperativa es uno al que todo el grupo pueda entrar a la hora acordada. Empieza por preguntar qué plataforma y versión tiene cada persona. Si van a jugar desde una sola consola, confirma cuántos mandos admite el modo local.\n\n## Haz una prueba corta\n\nInstalen el juego y las actualizaciones con antelación. Prueben la primera invitación y el chat de voz con dos personas. Si tienen que activar el juego cruzado o completar un tutorial antes de entrar a la misma sala, conviene descubrirlo antes de que llegue el resto.\n\n## Elijan una primera misión\n\nDen al grupo un objetivo corto. Una carrera, una misión sencilla o unas rondas de práctica dejan tiempo para explicar controles y ajustar la dificultad. Decidan también cómo guardar la partida si quieren continuar otro día.",
+      "author": "Redacción PixelPulse",
+      "date": "2026-12-10T14:00:00Z",
+      "lang": "es",
+      "cats": ["nintendo", "xbox", "playstation"],
+      "image": "assets/cooperativo.jpg",
+      "imageAlt": "Dos mandos sobre una mesa oscura iluminada en violeta y naranja"
+    }
+  ]
+}

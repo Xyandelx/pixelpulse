@@ -1,36 +1,82 @@
-name: Actualizar noticias
+name: Actualizar y publicar PixelPulse
 
 on:
+  push:
+    branches: [main]
   schedule:
-    - cron: "0 * * * *"   # cada hora (GitHub puede retrasarlo unos minutos)
-  workflow_dispatch:       # permite ejecutarlo a mano desde la pestaña Actions
+    - cron: "0 * * * *"
+  workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: update-news
+  group: pixelpulse-pages
   cancel-in-progress: false
 
 jobs:
-  update:
+  build:
+    if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 12
+    permissions:
+      contents: write
+      pages: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Descargar noticias
-        env:
-          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+      - name: Probar la edición automática
+        run: python -m unittest -v test_update_news
+
+      - name: Actualizar cobertura y crear la edición del día
         run: python update_news.py
 
-      - name: Guardar cambios
+      - name: Guardar el catálogo actualizado
         run: |
           git config user.name "pixelpulse-bot"
           git config user.email "pixelpulse-bot@users.noreply.github.com"
-          git add news.json feed.xml sitemap.xml robots.txt
-          git diff --staged --quiet || (git commit -m "Actualizar noticias" && git push)
+          git add news.json editions.json
+          if ! git diff --staged --quiet; then
+            git commit -m "Actualizar cobertura y ediciones de PixelPulse"
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          fi
+
+      - name: Configurar GitHub Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Preparar sitio
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          python update_news.py --editorial-only
+          mkdir -p _site
+          cp index.html about.html contact.html privacy.html style.css favicon.svg app.js editorial.mjs interface.mjs newsroom.mjs _site/
+          cp editorial.json editions.json news.json feed.xml sitemap.xml robots.txt _site/
+          cp -R assets _site/
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicar sitio en GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
