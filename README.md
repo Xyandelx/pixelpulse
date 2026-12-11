@@ -1,10 +1,10 @@
 # PixelPulse
 
-Revista de videojuegos con notas originales, ediciones automáticas, un lector interno y una redacción que funciona en el navegador. El sitio es estático y se puede alojar en GitHub Pages.
+Revista de videojuegos con noticias redactadas automáticamente, notas manuales y un lector interno. El sitio es estático y se publica en GitHub Pages.
 
 ## Vista local
 
-Con Python 3, ejecuta `python -m http.server 8000` en la carpeta del proyecto y abre `http://localhost:8000`. La portada lee las notas propias de `editorial.json` y la cobertura de medios de `news.json`. Los artículos propios tienen enlaces directos como `?nota=como-elegir-tu-proximo-videojuego`.
+Con Python 3, ejecuta `python -m http.server 8000` en la carpeta del proyecto y abre `http://localhost:8000`. La portada lee las noticias automáticas de `reports.json` y las notas manuales de `editorial.json`. Todas tienen un enlace directo para leerlas completas en PixelPulse.
 
 ## Crear y publicar un artículo
 
@@ -17,8 +17,10 @@ Para corregir una nota existente, elígela en **Editar artículo publicado**, á
 
 ## Alojamiento y cobertura
 
-En **Settings → Pages → Build and deployment → Source** elige **GitHub Actions**. El flujo **Actualizar y publicar PixelPulse** se ejecuta cada hora, al subir cambios a `main` o al pulsar **Run workflow**. Las tarjetas de cobertura muestran en PixelPulse el resumen disponible y el medio de origen.
+En **Settings → Pages → Build and deployment → Source** elige **GitHub Actions**. El flujo **Actualizar y publicar PixelPulse** se ejecuta cada hora, al subir cambios a `main` o al pulsar **Run workflow**.
 
-Cada ejecución reúne hasta cinco titulares de medios distintos publicados en las últimas 24 horas. Con ellos arma una edición en español y otra en inglés si existen fuentes recientes para cada idioma. Las ediciones del día se mantienen en el mismo enlace, usan la fecha de Bogotá y atribuyen cada extracto a su medio. Si faltan titulares recientes, se conservan las ediciones publicadas.
+Cada ejecución busca comunicados recientes de los canales oficiales de los juegos configurados en `write_reports.py`. Si encuentra un comunicado con suficiente información, un modelo ejecutado en GitHub Actions redacta y contrasta una noticia completa en español. El flujo publica hasta una noticia por ejecución, conserva la referencia original y evita repetir el mismo comunicado. Si el modelo falla o la nota no supera la comprobación, se conservan las noticias publicadas.
 
-`update_news.py` actualiza `news.json` y `editions.json`. El RSS y el sitemap incluyen las notas de `editorial.json` y las ediciones de `editions.json`. Para regenerar esos índices sin consultar los medios, define la URL pública en `SITE_URL` y ejecuta `python update_news.py --editorial-only`. Las pruebas del generador se ejecutan con `python -m unittest -v test_update_news`.
+El modelo Qwen3-4B-Instruct se ejecuta con llama.cpp en el runner del repositorio. Las descargas se verifican con SHA-256 y se guardan en la caché de Actions. No hace falta configurar una clave de IA.
+
+`update_news.py` actualiza la cobertura de medios de `news.json`, accesible desde el filtro **Medio**. El RSS y el sitemap incluyen los artículos de `editorial.json` y `reports.json`. Para regenerar esos índices, define la URL pública en `SITE_URL` y ejecuta `python update_news.py --editorial-only`. Prueba el generador con `python -m unittest -v test_update_news`.

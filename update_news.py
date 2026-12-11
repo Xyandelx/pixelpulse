@@ -17,7 +17,6 @@ from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime, parsedate_to_datetime
 from urllib.parse import urlencode
 from xml.sax.saxutils import escape
-from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 SITE_NAME = "PixelPulse"
 SITE_URL = os.environ.get("SITE_URL", "").rstrip("/")
@@ -58,15 +57,6 @@ CATEGORIES = {
 MAX_PER_FEED = 25
 MAX_TOTAL = 200
 MAX_AGE_DAYS = 30
-EDITION_SIZE = 5
-try:
-    BOGOTA = ZoneInfo("America/Bogota")
-except ZoneInfoNotFoundError:
-    BOGOTA = timezone(timedelta(hours=-5))
-MONTHS_ES = (
-    "enero", "febrero", "marzo", "abril", "mayo", "junio",
-    "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre",
-)
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; PixelPulseBot/1.0)"}
 
 
@@ -177,7 +167,6 @@ def fetch_feed(feed):
                 "lang": feed["lang"],
                 "cats": categorize(feed, f"{title} {summary}"),
                 "date": date.isoformat() if date else None,
-                "feed_dated": date is not None,
             }
         )
     return out
@@ -207,84 +196,16 @@ def load_editorial():
     path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "editorial.json")
     with open(path, encoding="utf-8-sig") as f:
         items = json.load(f)["items"]
-    items.extend(load_auto_editions())
+    items.extend(read_catalog("reports.json"))
     return sorted(items, key=lambda article: to_dt(article["date"]), reverse=True)
 
 
-def load_auto_editions():
+def read_catalog(name):
     try:
-        with open(os.path.join(OUT_DIR, "editions.json"), encoding="utf-8-sig") as f:
+        with open(os.path.join(OUT_DIR, name), encoding="utf-8-sig") as f:
             return json.load(f)["items"]
     except FileNotFoundError:
         return []
-
-
-def select_headlines(items, language, now):
-    earliest = now - timedelta(hours=24)
-    selected = []
-    sources = set()
-    titles = set()
-    for item in items:
-        if item["lang"] != language or not item.get("feed_dated") or to_dt(item["date"]) < earliest:
-            continue
-        key = re.sub(r"[\W_]+", " ", item["title"].casefold()).strip()
-        if item["source"] in sources or key in titles:
-            continue
-        selected.append(item)
-        sources.add(item["source"])
-        titles.add(key)
-        if len(selected) == EDITION_SIZE:
-            break
-    return selected
-
-
-def make_edition(items, language, now, previous):
-    today = now.astimezone(BOGOTA)
-    day = today.date().isoformat()
-    edition_id = f"edicion-{day}-{language}"
-    es = language == "es"
-    date_label = f"{today.day} de {MONTHS_ES[today.month - 1]} de {today.year}" if es else today.strftime("%B %d, %Y")
-    intro = (
-        "PixelPulse reúne titulares recientes de los medios que consulta. Esta edición se actualiza cuando aparecen nuevas entradas. Cada bloque identifica al medio que reportó la información."
-        if es else "PixelPulse rounds up recent headlines from the outlets it follows. This edition updates as new entries arrive. Each section credits the outlet that reported the story."
-    )
-    sections = [intro]
-    for item in items:
-        excerpt = clean(item["summary"], 150)
-        credit = f"Fuente: {item['source']}." if es else f"Source: {item['source']}."
-        if excerpt:
-            credit += " " + ("Del resumen del medio: " if es else "From the outlet’s summary: ") + excerpt
-        sections.extend((f"## {item['title']}", credit))
-    return {
-        "id": edition_id,
-        "title": f"Noticias de videojuegos del {date_label}" if es else f"Gaming news for {date_label}",
-        "summary": (
-            "Titulares recientes de videojuegos, reunidos por PixelPulse en una edición que se actualiza automáticamente."
-            if es else "Recent gaming headlines, collected by PixelPulse in an automatically updated edition."
-        ),
-        "body": "\n\n".join(sections),
-        "author": "PixelPulse",
-        "date": previous.get(edition_id, {}).get("date", now.isoformat()),
-        "lang": language,
-        "cats": list(dict.fromkeys(cat for item in items for cat in item["cats"])),
-        "image": "assets/edicion-diaria.jpg",
-        "imageAlt": "Teclado y mando de videojuegos" if es else "Gaming keyboard and controller",
-        "automated": True,
-    }
-
-
-def update_editions(items, now):
-    previous = load_auto_editions()
-    editions = {edition["id"]: edition for edition in previous}
-    for language in ("es", "en"):
-        headlines = select_headlines(items, language, now)
-        if headlines:
-            edition = make_edition(headlines, language, now, editions)
-            editions[edition["id"]] = edition
-    saved = sorted(editions.values(), key=lambda edition: to_dt(edition["date"]), reverse=True)
-    if saved != previous:
-        write_json("editions.json", {"items": saved})
-    return saved
 
 
 def write_json(name, payload):
@@ -370,7 +291,6 @@ def main():
         if it["date"] is None:  # sin fecha en el feed: conserva la que ya tenía
             old_item = previous.get(it["link"], {})
             it["date"] = old_item.get("date", now_iso)
-            it["feed_dated"] = old_item.get("feed_dated", False)
         merged[it["link"]] = it
 
     cutoff = now - timedelta(days=MAX_AGE_DAYS)
@@ -379,7 +299,6 @@ def main():
     items = items[:MAX_TOTAL]
 
     write_json("news.json", {"updated": now_iso, "items": items})
-    update_editions(items, now)
     write_metadata()
     print(f"Listo: {len(items)} noticias guardadas.")
 

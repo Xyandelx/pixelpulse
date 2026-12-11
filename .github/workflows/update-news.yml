@@ -18,7 +18,7 @@ jobs:
   build:
     if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 18
     permissions:
       contents: write
       pages: read
@@ -31,19 +31,70 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Probar la edición automática
+      - name: Probar la redacción y los enlaces internos
         run: python -m unittest -v test_update_news
 
-      - name: Actualizar cobertura y crear la edición del día
+      - name: Actualizar cobertura
         run: python update_news.py
+
+      - name: Buscar anuncios oficiales recientes
+        id: announcements
+        run: |
+          python write_reports.py prepare "$RUNNER_TEMP/pixelpulse-announcements.json"
+          if [[ -s "$RUNNER_TEMP/pixelpulse-announcements.json" ]]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/cache@v4
+        if: steps.announcements.outputs.ready == 'true'
+        with:
+          path: ${{ runner.temp }}/pixelpulse-model
+          key: pixelpulse-qwen4b-q4km-llama-b13146-linux-x64
+
+      - name: Redactar y contrastar la noticia de PixelPulse
+        if: steps.announcements.outputs.ready == 'true'
+        id: writing
+        continue-on-error: true
+        timeout-minutes: 12
+        run: |
+          runtime="$RUNNER_TEMP/pixelpulse-model"
+          mkdir -p "$runtime"
+          archive="$runtime/llama.tar.gz"
+          model="$runtime/qwen.gguf"
+          if [[ ! -s "$archive" ]]; then
+            curl --fail --location --retry 3 --max-time 240 --silent --show-error \
+              https://github.com/ggml-org/llama.cpp/releases/download/b13146/llama-b13146-bin-ubuntu-x64.tar.gz \
+              -o "$archive.part"
+            mv "$archive.part" "$archive"
+          fi
+          if [[ ! -s "$model" ]]; then
+            curl --fail --location --retry 3 --max-time 420 --silent --show-error \
+              'https://huggingface.co/bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF/resolve/ae44f08e1392f39c0e474af10c3ff8355c8b6688/Qwen_Qwen3-4B-Instruct-2507-Q4_K_M.gguf?download=true' \
+              -o "$model.part"
+            mv "$model.part" "$model"
+          fi
+          printf '%s  %s\n' \
+            804a500dba2cd0096970128fa826a8ba9b60c614ec190407d6ca520183aa9dda "$archive" \
+            2fde00ce69dd4899c70d020845e2638353015bba0fdf161b3eb965f2bca4464e "$model" \
+            | sha256sum --check
+          mkdir -p "$RUNNER_TEMP/pixelpulse-llama"
+          tar -xzf "$archive" -C "$RUNNER_TEMP/pixelpulse-llama"
+          server="$(find "$RUNNER_TEMP/pixelpulse-llama" -type f -name llama-server -print -quit)"
+          test -x "$server"
+          LD_LIBRARY_PATH="$(dirname "$server")" python write_reports.py publish \
+            "$RUNNER_TEMP/pixelpulse-announcements.json" --server "$server" --model "$model"
+
+      - name: Informar si falló la redacción
+        if: steps.writing.outcome == 'failure'
+        run: echo "::warning::La redacción automática falló. El sitio conservará sus noticias publicadas."
 
       - name: Guardar el catálogo actualizado
         run: |
           git config user.name "pixelpulse-bot"
           git config user.email "pixelpulse-bot@users.noreply.github.com"
-          git add news.json editions.json
+          git add news.json reports.json
           if ! git diff --staged --quiet; then
-            git commit -m "Actualizar cobertura y ediciones de PixelPulse"
+            git commit -m "Actualizar noticias de PixelPulse"
             git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
           fi
 
@@ -58,7 +109,7 @@ jobs:
           python update_news.py --editorial-only
           mkdir -p _site
           cp index.html about.html contact.html privacy.html style.css favicon.svg app.js editorial.mjs interface.mjs newsroom.mjs _site/
-          cp editorial.json editions.json news.json feed.xml sitemap.xml robots.txt _site/
+          cp editorial.json reports.json editions.json news.json feed.xml sitemap.xml robots.txt _site/
           cp -R assets _site/
 
       - uses: actions/upload-pages-artifact@v4

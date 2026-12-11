@@ -1,11 +1,11 @@
-import { categories, fetchJson, imageUrl, readArticle, webUrl } from './editorial.mjs';
+import { categories, fetchJson, imageUrl, readArticle, webUrl } from './editorial.mjs?v=2';
 import { articleBody, cover, el, fullDate, icon, store } from './interface.mjs';
 
 const messages = {
   es: {
     skip: 'Saltar al contenido', navigation: 'Navegación principal', information: 'Información de PixelPulse',
     home: 'Noticias de videojuegos', saved: 'Guardadas', editor: 'Redacción', theme: 'Cambiar tema',
-    tagline: 'Guías, análisis y novedades de PixelPulse.', search: 'Buscar artículos, guías, juegos…',
+    tagline: 'Noticias propias, guías y análisis de PixelPulse.', search: 'Buscar artículos, guías, juegos…',
     categories: 'Categorías', filters: 'Filtros', source: 'Medio', language: 'Idioma', all: 'Todas',
     allSources: 'Todos los medios', both: 'Español e inglés', featured: 'Destacadas',
     latest: 'Últimas noticias', results: 'Resultados', more: 'Ver más noticias', read: 'Leer artículo',
@@ -15,7 +15,8 @@ const messages = {
     remove: 'Quitar de guardadas', copy: 'Copiar enlace', copied: 'Enlace copiado',
     copyFailed: 'El enlace está en la barra de direcciones.', storageFailed: 'El navegador no pudo guardar el cambio.',
     by: 'Por', coverage: 'Cobertura', credit: 'Resumen del medio', noSummary: 'El medio no incluyó un resumen.',
-    automated: 'Edición automática',
+    automated: 'Edición de titulares', originalReport: 'Noticia de PixelPulse', sourceNote: 'Fuente oficial',
+    generated: 'Artículo redactado automáticamente por PixelPulse a partir del comunicado oficial.',
     about: 'Acerca de', privacy: 'Privacidad', contact: 'Contacto',
     pc: 'PC', playstation: 'PlayStation', xbox: 'Xbox', nintendo: 'Nintendo', mobile: 'Móvil',
     esports: 'Esports', releases: 'Lanzamientos'
@@ -23,7 +24,7 @@ const messages = {
   en: {
     skip: 'Skip to content', navigation: 'Main navigation', information: 'About PixelPulse',
     home: 'Gaming news', saved: 'Saved', editor: 'Newsroom', theme: 'Switch theme',
-    tagline: 'Guides, analysis and news from PixelPulse.', search: 'Search articles, guides, games…',
+    tagline: 'Original news, guides and analysis from PixelPulse.', search: 'Search articles, guides, games…',
     categories: 'Categories', filters: 'Filters', source: 'Outlet', language: 'Language', all: 'All',
     allSources: 'All outlets', both: 'Spanish and English', featured: 'Featured',
     latest: 'Latest news', results: 'Results', more: 'Show more news', read: 'Read article',
@@ -33,7 +34,8 @@ const messages = {
     remove: 'Remove from saved', copy: 'Copy link', copied: 'Link copied',
     copyFailed: 'The link is in your address bar.', storageFailed: 'Your browser could not save the change.',
     by: 'By', coverage: 'Coverage', credit: 'Summary from', noSummary: 'The outlet did not provide a summary.',
-    automated: 'Automated edition',
+    automated: 'Headline roundup', originalReport: 'PixelPulse report', sourceNote: 'Official source',
+    generated: 'Written automatically by PixelPulse using the official announcement.',
     about: 'About', privacy: 'Privacy', contact: 'Contact',
     pc: 'PC', playstation: 'PlayStation', xbox: 'Xbox', nintendo: 'Nintendo', mobile: 'Mobile',
     esports: 'Esports', releases: 'Releases'
@@ -46,6 +48,7 @@ const pageSize = 12;
 const params = new URLSearchParams(location.search);
 const route = params.has('redaccion') ? 'editor' : params.has('nota') || params.has('cobertura') ? 'reader'
   : params.has('guardadas') ? 'saved' : 'home';
+const defaultSource = route === 'home' ? 'PixelPulse' : 'all';
 const readPreference = (key) => {
   try { return localStorage.getItem(key); } catch (error) { return null; }
 };
@@ -53,7 +56,7 @@ const savedLanguage = readPreference('pp-lang');
 const savedItems = store.read('pp-saved', []);
 const state = {
   lang: langs.includes(savedLanguage) ? savedLanguage : 'all',
-  category: 'all', source: 'all', query: '', shown: pageSize, items: [],
+  category: 'all', source: defaultSource, query: '', shown: pageSize, items: [],
   saved: new Set(Array.isArray(savedItems) ? savedItems : []), loaded: false, failed: false, incomplete: false
 };
 
@@ -145,6 +148,7 @@ function titleLink(item) {
 }
 
 function topic(item) {
+  if (item.officialSource) return t('originalReport');
   return item.automated ? t('automated') : t(item.cats[0]) || t('coverage');
 }
 
@@ -174,6 +178,7 @@ function visibleItems() {
   const query = normalize(state.query.trim());
   return state.items.filter((item) =>
     (route !== 'saved' || state.saved.has(item.url)) &&
+    (route !== 'home' || !item.automated || item.officialSource) &&
     (state.lang === 'all' || item.lang === state.lang) &&
     (state.category === 'all' || item.cats.includes(state.category)) &&
     (state.source === 'all' || item.source === state.source) &&
@@ -201,7 +206,8 @@ function renderFilters() {
   $('cats').replaceChildren(...categoryButtons);
   const sources = [...new Set(state.items.filter((item) => state.lang === 'all' || item.lang === state.lang)
     .map((item) => item.source))].sort((a, b) => a.localeCompare(b, uiLanguage()));
-  if (!sources.includes(state.source)) state.source = 'all';
+  if (route === 'home' && !sources.includes(defaultSource)) sources.unshift(defaultSource);
+  if (state.source !== 'all' && !sources.includes(state.source)) state.source = defaultSource;
   $('source').replaceChildren(el('option', { value: 'all', text: t('allSources') }),
     ...sources.map((source) => el('option', { value: source, text: source })));
   $('source').value = state.source;
@@ -216,8 +222,9 @@ function renderBrowse() {
   grid.replaceChildren();
   top.hidden = latest.hidden = $('more').hidden = true;
   const list = visibleItems();
-  const filtered = state.category !== 'all' || state.source !== 'all' || state.query.trim();
-  const headline = list.find((item) => item.original && item.featured) || list.find((item) => item.original) || list[0];
+  const filtered = state.category !== 'all' || state.source !== defaultSource || state.query.trim();
+  const headline = list.find((item) => item.officialSource) || list.find((item) => item.original && item.featured)
+    || list.find((item) => item.original) || list[0];
   const showFeature = route === 'home' && !filtered && headline;
   if (showFeature) {
     const rail = list.filter((item) => item !== headline && item.original)
@@ -243,6 +250,16 @@ function backLink() {
   return el('a', { class: 'back', href: './' }, icon('back'), t('back'));
 }
 
+function reportCredit(item) {
+  const source = item.officialSource;
+  if (!source) return null;
+  return el('aside', { class: 'report-credit' },
+    el('h2', { text: t('sourceNote') }),
+    el('p', {}, el('a', { href: source.url, target: '_blank', rel: 'noopener noreferrer', text: source.title })),
+    el('p', { class: 'credit', text: source.publisher + ' · ' + fullDate(source.date, uiLanguage()) }),
+    el('p', { class: 'credit', text: t('generated') }));
+}
+
 function renderReader() {
   const item = params.has('nota')
     ? state.items.find((entry) => entry.original && entry.id === params.get('nota'))
@@ -262,7 +279,8 @@ function renderReader() {
       el('div', { class: 'reader-actions' }, saveButton(item),
         el('button', { type: 'button', class: 'btn outline', on: { click: copyLink } }, icon('link'), t('copy'))),
       el('p', { class: 'lead', text: item.summary || t('noSummary') }),
-      item.original ? articleBody(item.body) : el('p', { class: 'credit', text: t('credit') + ' · ' + item.source })
+      item.original ? articleBody(item.body) : el('p', { class: 'credit', text: t('credit') + ' · ' + item.source }),
+      reportCredit(item)
     )
   );
 }
@@ -301,6 +319,7 @@ async function start() {
   renderTheme();
   if (route === 'editor' || route === 'saved') $(route === 'editor' ? 'editorLink' : 'savedLink').setAttribute('aria-current', 'page');
   if (route === 'editor' || route === 'reader') {
+    $('browse').hidden = true;
     $('detail').hidden = false;
     $('detail').append(el('p', { class: 'status', role: 'status', text: t('loading') }));
   } else {
@@ -353,18 +372,19 @@ async function start() {
   });
 
   const editorialOnly = route === 'reader' && params.has('nota');
-  const [owned, editions, coverage] = await Promise.allSettled([
+  const [owned, reports, editions, coverage] = await Promise.allSettled([
     fetchJson('editorial.json').then(editorialItems),
+    fetchJson('reports.json').then(editorialItems),
     fetchJson('editions.json').then(editorialItems),
     editorialOnly ? [] : fetchJson('news.json').then(externalItems)
   ]);
-  state.editorialFailed = owned.status === 'rejected';
+  state.editorialFailed = owned.status === 'rejected' || reports.status === 'rejected';
   state.editionFailed = editions.status === 'rejected';
   state.coverageFailed = coverage.status === 'rejected';
   state.failed = state.editorialFailed && state.editionFailed && state.coverageFailed;
   state.incomplete = state.editorialFailed || state.editionFailed || state.coverageFailed;
   state.items = [
-    ...(owned.value || []), ...(editions.value || []),
+    ...(owned.value || []), ...(reports.value || []), ...(editions.value || []),
     ...(coverage.value || [])
   ].sort((a, b) => (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0));
   state.loaded = true;

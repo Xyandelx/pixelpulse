@@ -14,8 +14,8 @@
     try { if (localStorage.getItem('pp-theme') === 'light') document.documentElement.dataset.theme = 'light'; }
     catch (error) { /* El tema oscuro es el predeterminado. */ }
   </script>
-  <link rel="stylesheet" href="style.css">
-  <script type="module" src="app.js"></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script type="module" src="app.js?v=2"></script>
 </head>
 <body>
   <a class="skip" href="#main" data-i18n="skip">Saltar al contenido</a>
@@ -30,11 +30,11 @@
     </div>
   </header>
   <main class="wrap" id="main">
-    <div id="browse" hidden>
+    <div id="browse">
       <section class="intro" aria-labelledby="pageTitle">
         <div>
           <h1 id="pageTitle">Noticias de videojuegos</h1>
-          <p id="tagline" data-i18n="tagline">Guías, análisis y novedades de PixelPulse.</p>
+          <p id="tagline" data-i18n="tagline">Noticias propias, guías y análisis de PixelPulse.</p>
         </div>
         <div class="search-box">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>

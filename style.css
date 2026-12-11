@@ -139,6 +139,10 @@ svg { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentColo
 .article-body h2, .page h2 { margin-top: 1.45em; font-size: 1.4em; }
 .article-body p { margin-top: .9em; white-space: pre-line; }
 .credit { color: var(--muted); font-size: .88rem; }
+.report-credit { max-width: var(--measure); margin-top: 27px; padding: 18px 0 0; border-top: 1px solid var(--line); }
+.report-credit h2 { margin-bottom: 8px; font-size: 1.12rem; }
+.report-credit p + p { margin-top: 4px; }
+.report-credit a { color: var(--highlight); text-decoration: underline; text-underline-offset: 3px; }
 .editor h1 { font-size: clamp(2rem, 4vw, 3.2rem); }
 .editor-intro { color: var(--muted); }
 .publication { margin-block: 17px; padding: 10px 13px; border: 1px solid var(--line); border-radius: 8px; }

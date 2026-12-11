@@ -1,68 +1,91 @@
 import json
 import tempfile
 import unittest
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from pathlib import Path
 from unittest.mock import patch
 from xml.etree import ElementTree
 
 import update_news
+import write_reports
 
 
 NOW = datetime(2026, 12, 11, 2, tzinfo=timezone.utc)
+SOURCE = {
+    "id": "reporte-steam-570-123456",
+    "game": "Dota 2",
+    "title": "Update released",
+    "publisher": "Studio",
+    "published": NOW.isoformat(),
+    "source": "https://store.steampowered.com/news/app/570/view/123456",
+    "content": "The new build provides fixes for the guild interface and adjusts cooperative missions.",
+}
+DRAFT = {
+    "publish": True,
+    "title": "Dota 2 ajusta las misiones cooperativas",
+    "summary": "Una actualización corrige fallos en la interfaz del gremio y ajusta las misiones cooperativas.",
+    "sections": [
+        {
+            "heading": "La actualización",
+            "paragraphs": [
+                "El estudio del juego anunció una nueva versión que toca las misiones cooperativas. La publicación describe ajustes a esas partidas y menciona además una corrección de la interfaz del gremio.",
+                "Son dos áreas distintas. Una de ellas sirve para coordinar a los miembros del grupo, mientras que la segunda se relaciona con las tareas que se realizan durante una partida.",
+            ],
+        },
+        {
+            "heading": "La interfaz del gremio",
+            "paragraphs": [
+                "La información publicada señala cambios en los menús del gremio. Por ese motivo, quienes consultan ese apartado durante sus sesiones pueden identificarlo como uno de los elementos que toca esta entrega.",
+                "El comunicado distingue las correcciones de interfaz de los ajustes a las misiones. La referencia de la actualización describe el alcance de los dos trabajos sin presentar funciones nuevas fuera de esos apartados.",
+            ],
+        },
+        {
+            "heading": "El juego cooperativo",
+            "paragraphs": [
+                "Los ajustes también llegan a la parte cooperativa de las partidas. El anuncio la señala entre los cambios confirmados junto con las correcciones en los menús, que corresponden a un apartado distinto.",
+                "La publicación oficial permite identificar qué partes del juego reciben cambios con esta versión. Los detalles del comunicado son la referencia para distinguir esta actualización de los anuncios anteriores del estudio.",
+            ],
+        },
+    ],
+}
 
 
-def headline(title, source, *, age=1, lang="es", dated=True):
-    return {
-        "title": title,
-        "source": source,
-        "summary": "Información de ejemplo para la prueba.",
-        "lang": lang,
-        "cats": [],
-        "date": (NOW - timedelta(hours=age)).isoformat(),
-        "feed_dated": dated,
-    }
+class ReportsTest(unittest.TestCase):
+    def test_candidate_requires_recent_official_source(self):
+        item = {
+            "gid": "123456", "appid": 570, "date": int(NOW.timestamp()), "feedname": write_reports.STEAM_FEED,
+            "title": "Update released", "contents": ("A detailed official announcement with facts. " * 30),
+            "url": SOURCE["source"],
+        }
+        self.assertEqual(write_reports.candidate(item, 570, "Dota 2", NOW)["id"], SOURCE["id"])
+        self.assertIsNone(write_reports.candidate({**item, "url": "https://example.com/a"}, 570, "Dota 2", NOW))
+        self.assertIsNone(write_reports.candidate({**item, "feedname": "pcgamer"}, 570, "Dota 2", NOW))
+        self.assertIsNone(write_reports.candidate({**item, "date": 100}, 570, "Dota 2", NOW))
 
+    def test_report_uses_written_body_and_primary_source(self):
+        with patch.object(write_reports, "chat", side_effect=[DRAFT, {"verified": True}]) as model:
+            result = write_reports.draft_report(SOURCE, NOW)
+        self.assertEqual(model.call_count, 2)
+        self.assertEqual(result["title"], DRAFT["title"])
+        self.assertEqual(result["officialSource"]["url"], SOURCE["source"])
+        self.assertEqual(result["body"].count("## "), 3)
+        self.assertGreater(len(result["body"].split()), 155)
 
-class AutomatedEditionsTest(unittest.TestCase):
-    def test_editions_use_recent_dated_headlines_and_keep_the_same_link(self):
-        items = [
-            headline("Un parche llega esta semana", "Medio uno"),
-            headline("Otra nota del mismo medio", "Medio uno"),
-            headline("Un parche llega esta semana", "Medio dos"),
-            headline("Novedades de un estudio", "Medio dos"),
-            headline("Sin fecha confirmada", "Medio tres", dated=False),
-            headline("Nota de ayer", "Medio cuatro", age=25),
-            headline("A new game announcement", "English outlet", lang="en"),
-        ]
-        with tempfile.TemporaryDirectory() as directory, patch.object(update_news, "OUT_DIR", directory):
-            editions = update_news.update_editions(items, NOW)
-            self.assertEqual(len(editions), 2)
-            es = next(edition for edition in editions if edition["lang"] == "es")
-            self.assertEqual(es["id"], "edicion-2026-12-10-es")
-            self.assertIn("Fuente: Medio uno.", es["body"])
-            self.assertIn("Novedades de un estudio", es["body"])
-            self.assertNotIn("del mismo medio", es["body"])
-            self.assertEqual(es["body"].count("Un parche llega esta semana"), 1)
-            self.assertNotIn("Sin fecha confirmada", es["body"])
-            self.assertNotIn("Nota de ayer", es["body"])
-            self.assertTrue(es["automated"])
-            changed = [headline("Un nuevo anuncio", "Medio cinco"), *items]
-            updated = update_news.update_editions(changed, NOW + timedelta(minutes=30))
-            same = next(edition for edition in updated if edition["id"] == es["id"])
-            self.assertEqual(same["date"], es["date"])
-            self.assertIn("Un nuevo anuncio", same["body"])
-            self.assertEqual(update_news.update_editions([], NOW + timedelta(days=1)), updated)
-            disk = json.loads(Path(directory, "editions.json").read_text(encoding="utf-8"))
-            self.assertEqual(disk["items"], updated)
+    def test_rejects_short_or_unverified_articles(self):
+        with self.assertRaises(ValueError):
+            write_reports.validate_draft({**DRAFT, "sections": []}, SOURCE)
+        with patch.object(write_reports, "chat", side_effect=[DRAFT, {"verified": False}]):
+            with self.assertRaises(ValueError):
+                write_reports.draft_report(SOURCE, NOW)
 
-    def test_feed_and_sitemap_use_links_inside_pixelpulse(self):
-        with tempfile.TemporaryDirectory() as directory, (
-            patch.object(update_news, "OUT_DIR", directory)
-        ), patch.object(update_news, "SITE_URL", "https://example.com/pixelpulse"):
-            update_news.update_editions([headline("Novedad & juego", "Medio")], NOW)
+    def test_feed_includes_original_report_and_uses_internal_link(self):
+        with tempfile.TemporaryDirectory() as directory, patch.object(update_news, "OUT_DIR", directory), patch.object(
+            update_news, "SITE_URL", "https://example.com/pixelpulse"
+        ), patch.object(write_reports, "chat", side_effect=[DRAFT, {"verified": True}]):
+            report = write_reports.draft_report(SOURCE, NOW)
+            Path(directory, "reports.json").write_text(json.dumps({"items": [report]}), encoding="utf-8")
             update_news.write_metadata()
-            expected = "https://example.com/pixelpulse/?nota=edicion-2026-12-10-es"
+            expected = "https://example.com/pixelpulse/?nota=" + SOURCE["id"]
             feed = ElementTree.parse(Path(directory, "feed.xml"))
             self.assertIn(expected, [link.text for link in feed.findall("./channel/item/link")])
             sitemap = ElementTree.parse(Path(directory, "sitemap.xml"))

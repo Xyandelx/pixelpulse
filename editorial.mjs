@@ -33,10 +33,18 @@ export function readArticle(raw) {
   if (!fields.title || !fields.summary || !fields.body || !fields.author) return null;
   if (fields.image && (!imageUrl(fields.image) || !fields.imageAlt)) return null;
 
+  const reference = raw.officialSource;
+  const url = webUrl(reference?.url, true);
+  const officialSource = url && typeof reference.title === 'string' && typeof reference.publisher === 'string'
+    && typeof reference.date === 'string' && Number.isFinite(Date.parse(reference.date))
+    ? { title: reference.title, publisher: reference.publisher, url, date: reference.date }
+    : null;
+
   return {
     id: raw.id, ...fields, date: new Date(raw.date).toISOString(),
     lang: raw.lang, cats: [...new Set(raw.cats)], featured: raw.featured === true,
-    ...(raw.automated === true ? { automated: true } : {})
+    ...(raw.automated === true ? { automated: true } : {}),
+    ...(officialSource ? { officialSource } : {})
   };
 }
 
