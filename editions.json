@@ -1,1 +1,36 @@
-{"items":[]}
+{
+  "items": [
+    {
+      "id": "edicion-2026-12-10-es",
+      "title": "Noticias de videojuegos del 10 de diciembre de 2026",
+      "summary": "Titulares recientes de videojuegos, reunidos por PixelPulse en una edición que se actualiza automáticamente.",
+      "body": "PixelPulse reúne titulares recientes de los medios que consulta. Esta edición se actualiza cuando aparecen nuevas entradas. Cada bloque identifica al medio que reportó la información.\n\n## Todos los juegos ganadores en The Game Awards 2026 donde apenas ha habido cabida para sorpresas\n\nFuente: Areajugones. Del resumen del medio: Un año más, The Game Awards ha sido una de las citas más especiales para todos los que somos amantes de los videojuegos. Y es que, aunque muchos…",
+      "author": "PixelPulse",
+      "date": "2026-12-11T04:41:04.492921+00:00",
+      "lang": "es",
+      "cats": [],
+      "image": "assets/edicion-diaria.jpg",
+      "imageAlt": "Teclado y mando de videojuegos",
+      "automated": true
+    },
+    {
+      "id": "edicion-2026-12-10-en",
+      "title": "Gaming news for December 10, 2026",
+      "summary": "Recent gaming headlines, collected by PixelPulse in an automatically updated edition.",
+      "body": "PixelPulse rounds up recent headlines from the outlets it follows. This edition updates as new entries arrive. Each section credits the outlet that reported the story.\n\n## Round Up: What Was Announced at The Game Awards 2026?\n\nSource: Push Square. From the outlet’s summary: All the PS5 reveals in one place. The Game Awards for this year have come to an end, crowning another fantastic year for games. As well as…\n\n## BioWare gets tributes from the presenter and the winner of Best RPG at The Game Awards\n\nSource: PC Gamer. From the outlet’s summary: The closure of BioWare earlier this year was remembered at The Game Awards tonight during the presentation of the award for Best RPG, which began…\n\n## Forza Horizon 6's First Expansion 'Racers Paradise' Is Coming To Xbox In January\n\nSource: Pure Xbox. From the outlet’s summary: We're off to Okinawa! The Game Awards blessed us with a first look at the upcoming expansion for Forza Horizon 6 'Racers Paradise', coming January…\n\n## Crossfire Is More Than Just A Military Shooter, Turns Out\n\nSource: GameSpot. From the outlet’s summary: When That's No Moon's upcoming shooter Crossfire was announced earlier this year, the announcement trailer showed what looked like a straightforward…\n\n## The Game Awards GOTY For 2026 Is Grand Theft Auto 6\n\nSource: Nintendo Life. From the outlet’s summary: Nintendo also picked up multiple awards. The Game Awards has wrapped for another year and in 2026, and perhaps unsurprisingly, Grand Theft Auto 6 by…",
+      "author": "PixelPulse",
+      "date": "2026-12-11T04:41:04.492921+00:00",
+      "lang": "en",
+      "cats": [
+        "playstation",
+        "pc",
+        "xbox",
+        "releases",
+        "nintendo"
+      ],
+      "image": "assets/edicion-diaria.jpg",
+      "imageAlt": "Gaming keyboard and controller",
+      "automated": true
+    }
+  ]
+}
