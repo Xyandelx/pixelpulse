@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "reporte-steam-730-1851729137123967",
+      "title": "FURIA y Natus Vincere enfrentan en los Grand Finals del PGL Singapore Major",
+      "summary": "FURIA y Natus Vincere se enfrentan en el gran final del PGL Singapore Major de Counter-Strike 2. FURIA ganó su segundo título consecutivo en semifinales, mientras Natus Vincere se mantuvo invicto en playoffs. El partido se jugará el domingo 13 de diciembre a las 18:00 en hora de Singapur.",
+      "body": "## Los equipos en el gran final\n\nFURIA avanzó a la final tras vencer a Team Spirit 2-1 en cuartos y a The One 2-0 en semifinales. Dominaron Cache con una victoria 13:2 y finalizaron la serie en Dust II con 13:9. Natus Vincere, por su parte, fue invicto en playoffs, derrotando a FUT y a G2 Esports 2-0 en cuartos y semifinales. Ganaron Mirage 13:9 y finalizaron en Dust II con 13:4.\n\n## Circunstancias del partido\n\nEl gran final se disputará el domingo 13 de diciembre a las 18:00 hora de Singapur. El partido será de mejor de cinco, con ambos equipos con todo en juego: FURIA busca su primer título de Major, mientras Natus Vincere busca su tercera conquista en esta categoría.\n\n## Detalles del evento y participación\n\nEl tercer puesto se decidirá entre G2 Esports y The One a las 14:30 del mismo día. Los stickers del evento están disponibles en la tienda oficial, con el 50% de los ingresos destinados a los jugadores, equipos y organizador, repartidos según la semilla inicial y el resultado final.",
+      "author": "PixelPulse",
+      "date": "2026-12-12T20:23:50.093622+00:00",
+      "lang": "es",
+      "cats": [
+        "pc"
+      ],
+      "image": "assets/edicion-diaria.jpg",
+      "imageAlt": "Teclado y mando de videojuegos, imagen de referencia",
+      "automated": true,
+      "officialSource": {
+        "title": "The PGL Singapore Major Grand Finals",
+        "publisher": "COMPLEX",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137123967",
+        "date": "2026-12-12T19:02:20+00:00"
+      }
+    },
+    {
       "id": "reporte-steam-553850-1851729137114402",
       "title": "Helldivers 2 corrige fallos en el control y añade restauración parcial de democracia en Marfark",
       "summary": "Helldivers 2 lanza una actualización 8.0.1 que corrige fallos en el control del juego y restaura parcialmente el sistema democrático en Marfark, mientras que las megacidades de Vernen Wells y Bekvam III siguen en llamas.",
