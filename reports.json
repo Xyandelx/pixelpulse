@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "reporte-steam-553850-1851729137114402",
+      "title": "Helldivers 2 corrige fallos en el control y añade restauración parcial de democracia en Marfark",
+      "summary": "Helldivers 2 lanza una actualización 8.0.1 que corrige fallos en el control del juego y restaura parcialmente el sistema democrático en Marfark, mientras que las megacidades de Vernen Wells y Bekvam III siguen en llamas.",
+      "body": "## Restauración parcial de la democracia en Marfark\n\nLa actualización 8.0.1 informa de que el sistema de 'Managed Democracy' se ha restaurado de forma tenua en Marfark. Esto sugiere que, aunque el sistema no está completamente funcionando, hay avances en la recuperación de la estructura política del mundo en este planeta.\n\n## Corrección de fallos técnicos clave\n\nSe han resuelto varios problemas técnicos: un crash al cambiar de pestaña en el Control Center, especialmente al salir de campañas no finalizadas; un peligro invisible cerca de la canon en la misión 'Take Down Fleet Carriers' que antes podía matar a los jugadores y impedir completar un objetivo; y el fallo de que teclas como el ratón o Z/C dejaban de funcionar al llegar a la página tres de la página de agentes químicos.\n\n## Situación actual de los mundos afectados\n\nA pesar de los avances en Marfark, las megacidades de Vernen Wells y Bekvam III siguen en llamas, lo que indica que la crisis provocada por la Armada Automatizada persiste. Los ciudadanos en peligro solicitan ayuda, reforzando la necesidad de que los Helldivers respondan a la amenaza.",
+      "author": "PixelPulse",
+      "date": "2026-12-12T04:57:13.031536+00:00",
+      "lang": "es",
+      "cats": [
+        "pc"
+      ],
+      "image": "assets/edicion-diaria.jpg",
+      "imageAlt": "Teclado y mando de videojuegos, imagen de referencia",
+      "automated": true,
+      "officialSource": {
+        "title": "Wings of Annihilation: 8.0.1",
+        "publisher": "Elemdil",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114402",
+        "date": "2026-12-10T13:00:43+00:00"
+      }
+    },
+    {
       "id": "reporte-steam-440-1851729137116521",
       "title": "Team Fortress 2 recibe actualización con mejoras de rendimiento y equilibrio",
       "summary": "Team Fortress 2 ha recibido una actualización que corrige errores visuales y de juego, mejora la física y el rendimiento, y ajusta el equilibrio de partidas con cambios en respawns, edificios y visibilidad.",
