@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "reporte-steam-2694490-1851729137124516",
+      "title": "Path of Exile 2 Lanza Campaña 'Referir un Amigo' con Recompensas Cosméticas",
+      "summary": "Path of Exile 2 lanza una campaña de referidos que otorga recompensas cosméticas tanto al referido como al referente, con premios que evolucionan según el número de amigos que alcanzan el nivel 10.",
+      "body": "## Nueva Campaña de Referidos con Recompensas Cosméticas\n\nPath of Exile 2 ha lanzado una campaña 'Referir un Amigo' para celebrar su lanzamiento completo. Ambos participantes —el que refiere y el que es referido— pueden obtener recompensas exclusivas al jugar el juego. Las recompensas incluyen el accesorio Descry Helmet Attachment para el referido y el cloak de la Orden de Twilight para el referente.\n\n## Recompensas que Evolucionan con el Nivel de Amigos\n\nEl cloak del referente cambia de estilo conforme más amigos alcanzan el nivel 10. Se desbloquea la versión base cuando el primer amigo llega a ese nivel, se añaden detalles cuando tres amigos lo hacen y se obtiene la versión final con brillo cuando cinco amigos alcanzan el nivel 10.\n\n## Cómo Participar y Detalles del Programa\n\nPara participar, el referido debe alcanzar el nivel 10 y introducir el código de referencia. El referente copia su enlace único y lo comparte con amigos que se registran a través de él. El programa es válido para todos los personajes creados después del 11 de diciembre (PST), sin necesidad de estar en la Liga Conquistadores de Wraeclast. Está disponible en todas las regiones y plataformas, incluyendo consolas, y se puede seguir referiendo incluso después de cumplir las condiciones.",
+      "author": "PixelPulse",
+      "date": "2026-12-14T00:35:37.190022+00:00",
+      "lang": "es",
+      "cats": [
+        "pc"
+      ],
+      "image": "assets/edicion-diaria.jpg",
+      "imageAlt": "Teclado y mando de videojuegos, imagen de referencia",
+      "automated": true,
+      "officialSource": {
+        "title": "Path of Exile 2 Refer a Friend",
+        "publisher": "Natalia_GGG",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137124516",
+        "date": "2026-12-12T23:00:44+00:00"
+      }
+    },
+    {
       "id": "reporte-steam-730-1851729137123967",
       "title": "FURIA y Natus Vincere enfrentan en los Grand Finals del PGL Singapore Major",
       "summary": "FURIA y Natus Vincere se enfrentan en el gran final del PGL Singapore Major de Counter-Strike 2. FURIA ganó su segundo título consecutivo en semifinales, mientras Natus Vincere se mantuvo invicto en playoffs. El partido se jugará el domingo 13 de diciembre a las 18:00 en hora de Singapur.",
