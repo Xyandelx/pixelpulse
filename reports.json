@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "reporte-steam-230410-1852363463725444",
+      "title": "Warframe lanza nuevas personalizaciones comunitarias en Tau",
+      "summary": "Warframe presenta TennoGen Tau, una colección de personalizaciones creadas por la comunidad, disponible en todas las plataformas. Incluye diseños para Warframes, armas y equipo, con dos paquetes disponibles en consolas.",
+      "body": "## Lanzamiento de nuevas personalizaciones comunitarias\n\nWarframe ha lanzado TennoGen Tau, una colección de personalizaciones creadas por miembros de la comunidad. Estas modificaciones están disponibles en todas las plataformas del juego, permitiendo a los jugadores personalizar sus Warframes, armas y equipo con diseños únicos y originales.\n\nLos elementos incluyen: la piel Voruna Niou de Goosmo, Niou Syandana de Goosmo, el casco Nokko Mycosec de edwino22, la piel Heavy Blade Ignakk de mizi y el diseño Cykronox Signa de Vendrid.\n\n## Opciones en consolas mediante paquetes\n\nPara jugadores en consolas, las personalizaciones están disponibles en el mercado en juego a través de dos nuevos paquetes: el TennoGen Tau Bundle #1 y el TennoGen Tau Bundle #2.\n\nEl primer paquete incluye las pieles Voruna Niou y Niou Syandana de Goosmo, mientras que el segundo contiene el casco Nokko Mycosec, la piel Heavy Blade Ignakk y el diseño Cykronox Signa.\n\n## Agradecimiento a la comunidad creadora\n\nWarframe agradece a los desarrolladores comunitarios por su contribución continua al programa TennoGen, que fomenta la creatividad y el intercambio de ideas entre jugadores.\n\nLa publicación destaca que los jugadores pueden integrar estas nuevas personalizaciones en su 'Fashion Frame', reforzando así la expresión personal dentro del universo de Warframe.",
+      "author": "PixelPulse",
+      "date": "2026-12-16T17:44:40.025854+00:00",
+      "lang": "es",
+      "cats": [
+        "pc"
+      ],
+      "image": "assets/edicion-diaria.jpg",
+      "imageAlt": "Teclado y mando de videojuegos, imagen de referencia",
+      "automated": true,
+      "officialSource": {
+        "title": "TennoGen Tau Available Now",
+        "publisher": "elizabeth.yuen",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463725444",
+        "date": "2026-12-16T16:52:41+00:00"
+      }
+    },
+    {
       "id": "reporte-steam-2694490-1851729137124516",
       "title": "Path of Exile 2 Lanza Campaña 'Referir un Amigo' con Recompensas Cosméticas",
       "summary": "Path of Exile 2 lanza una campaña de referidos que otorga recompensas cosméticas tanto al referido como al referente, con premios que evolucionan según el número de amigos que alcanzan el nivel 10.",
