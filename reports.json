@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "reporte-steam-730-1852363463726825",
+      "title": "FURIA Gana su Primera Corona en Major de Singapur",
+      "summary": "FURIA se convierte en primera organización en ganar un Major con victoria en el PGL Singapore Major, superando a Natus Vincere en una serie de cinco mapas. Se anuncian nuevos stickers del evento y cambios en el sistema de medallas y colecciones del juego.",
+      "body": "## FURIA Gana su Primera Corona en Major\n\nFURIA logró su primer título en un Major al derrotar a Natus Vincere en la final del PGL Singapore Major. La victoria se consiguió con una serie de cinco mapas, ganando las primeras dos rondas en Dust II y Ancient con puntuaciones de 13:5 y 13:7 respectivamente. Aunque Natus Vincere ganó en Inferno con 13:8, FURIA se impuso en Cache con 13:4, cerrando la serie 3-1 y obteniendo su primera corona en un Major. Esta victoria marca un hito histórico para la organización, que ahora es la primera en conseguir un título en un Major.\n\n## Nuevos Stickers y Ofertas del Evento\n\nEl anuncio confirma que los stickers de los campeones del evento, incluyendo los de FURIA, ya están disponibles dentro del juego. Además, todos los stickers del PGL Singapore Major están en venta, con descuento del 75% en las versiones Holo y Gold. Estos elementos permiten a los jugadores personalizar su experiencia y celebrar el logro del campeón.\n\n## Cambio en Medallas y Colecciones del Juego\n\nA partir del 1 de enero de 2027, se lanzará la nueva medalla de servicio, disponible para jugadores que alcancen el nivel Global General (Rank 40) y reseteen su rango de perfil. Además, el quinto ciclo de Premier finaliza el 11 de enero, y los jugadores con al menos 25 victorias en buen estado podrán obtener la moneda de temporada. Las colecciones de armario se marcarán como 'última oportunidad' y serán reemplazadas en enero de 2027.",
+      "author": "PixelPulse",
+      "date": "2026-12-17T11:24:38.620310+00:00",
+      "lang": "es",
+      "cats": [
+        "pc"
+      ],
+      "image": "assets/edicion-diaria.jpg",
+      "imageAlt": "Teclado y mando de videojuegos, imagen de referencia",
+      "automated": true,
+      "officialSource": {
+        "title": "FURIA, Champions of Singapore",
+        "publisher": "Gautam",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726825",
+        "date": "2026-12-16T23:09:34+00:00"
+      }
+    },
+    {
       "id": "reporte-steam-440-1852363463722683",
       "title": "Team Fortress 2 recibe actualización con mejoras de estabilidad y visual",
       "summary": "Team Fortress 2 ha recibido una actualización automática que corrige errores técnicos, mejora la estabilidad y ajusta aspectos visuales y de navegación en mapas y personajes.",
