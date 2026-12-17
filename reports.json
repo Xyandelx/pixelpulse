@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "reporte-steam-2694490-1852363463733708",
+      "title": "Path of Exile 2 lanza actualizaciones clave tras su lanzamiento 1.0",
+      "summary": "Path of Exile 2 presenta mejoras en el equilibrio del Conqueror's League, ajustes en los modificadores de Hunting Ground, reactivación de ítems únicos y habilitación de nuevos mapas endgame tras el lanzamiento inicial.",
+      "body": "## Mejoras en el Conqueror's League\n\nSe han reducido la mitad los costos en oro para comprar y mejorar unidades en el final del juego. Se han añadido tropas 'Veteranas' y 'Élite' en puntos de reclutamiento del Atlas, con un 50% y 100% más de poder militar respectivamente. También se ha añadido un botón de 'Retirarse' tras la destrucción del ejército, permitiendo mantenerlo intacto y retomar la misión.\n\nEl combate final en Sevira's Castle ahora cuenta con un enemigo compuesto únicamente por vampiros, cuyo poder no aumenta con la cantidad de unidades en el campo. El sistema de retiro ahora es más claro, aunque no modifica funcionalidades existentes como la posibilidad de respawn o salir del juego.\n\n## Ajustes en los modos de Caza\n\nSe han mejorado significativamente los modificadores de Hunting Ground, como el de 'Risen Sanguar', que ahora siempre genera monstruos mágicos con mayor variedad. Los Rogues Exiles generan modificadores vampíricos más diversos y tienen nombres temáticos más elaborados.\n\nSe han añadido dos nuevos tipos de amuletes exclusivos: el Enriched Crimson y el Enriched Bloodstone, que mejoran la vida del jugador. También se han mejorado las recompensas de los templos y los efectos de los monos y esencias vampíricas, incluyendo nuevos ítems como el Bat Idol.\n\n## Reactivación de ítems y mapas endgame\n\nSe han habilitado ítems únicos como el Graveturn Bell, la Grasp of Undeath y el Thunderstep Zalatl's Ire Gatecrasher, tras su desactivación inicial. El ítem Silver Wolves Heirloom permanece deshabilitado por problemas técnicos y será reintroducido más adelante.\n\nSe han reactivado mapas endgame como Ghetto, Mezzanine, Mausoleum y otros, que incluyen versiones finales de bosses de Acto 5. También se han habilitado nuevos refugios y los monstruos de Acto 5 y 6 en los mapas finales.",
+      "author": "PixelPulse",
+      "date": "2026-12-17T21:44:35.582226+00:00",
+      "lang": "es",
+      "cats": [
+        "pc"
+      ],
+      "image": "assets/edicion-diaria.jpg",
+      "imageAlt": "Teclado y mando de videojuegos, imagen de referencia",
+      "automated": true,
+      "officialSource": {
+        "title": "Path of Exile 2 Full Release - What We Are Working On",
+        "publisher": "Natalia_GGG",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463733708",
+        "date": "2026-12-17T20:48:52+00:00"
+      }
+    },
+    {
       "id": "reporte-steam-730-1852363463726825",
       "title": "FURIA Gana su Primera Corona en Major de Singapur",
       "summary": "FURIA se convierte en primera organización en ganar un Major con victoria en el PGL Singapore Major, superando a Natus Vincere en una serie de cinco mapas. Se anuncian nuevos stickers del evento y cambios en el sistema de medallas y colecciones del juego.",
