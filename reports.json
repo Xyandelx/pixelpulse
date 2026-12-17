@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "reporte-steam-440-1852363463722683",
+      "title": "Team Fortress 2 recibe actualización con mejoras de estabilidad y visual",
+      "summary": "Team Fortress 2 ha recibido una actualización automática que corrige errores técnicos, mejora la estabilidad y ajusta aspectos visuales y de navegación en mapas y personajes.",
+      "body": "## Mejoras en estabilidad y seguridad\n\nLa actualización de Team Fortress 2 incluye mejoras generales en seguridad y estabilidad del juego. Estas modificaciones se aplican automáticamente al reiniciar el juego, sin necesidad de acción por parte del jugador. Se han corregido fallos que afectaban el funcionamiento del sistema de seguridad y la respuesta general del juego.\n\n## Correcciones técnicas en mapas y personajes\n\nSe han resuelto varios errores específicos, como el funcionamiento incorrecto del disparo explosivo en objetivos invulnerables, problemas de visualización en mapas como Permafrost o Snowbank, y fallos en la iluminación y colisiones. Además, se han actualizado texturas y modelos, como el uniforme Fancy Dress y el traje de los Chimney Kickers, para mejorar la apariencia y evitar problemas de mezcla en las superficies.\n\n## Mejoras en la navegación de bots y entornos\n\nLa actualización incluye una nueva red de navegación (navmesh) que permite que los bots se muevan de forma más natural, especialmente en zonas de spawn del frente. Se han corregido problemas de colisión en estructuras como las tuberías del garaje y las rampas, asegurando que los jugadores y bots tengan una experiencia más fluida en los mapas.",
+      "author": "PixelPulse",
+      "date": "2026-12-17T04:16:59.000120+00:00",
+      "lang": "es",
+      "cats": [
+        "pc"
+      ],
+      "image": "assets/edicion-diaria.jpg",
+      "imageAlt": "Teclado y mando de videojuegos, imagen de referencia",
+      "automated": true,
+      "officialSource": {
+        "title": "Team Fortress 2 Update Released",
+        "publisher": "erics",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463722683",
+        "date": "2026-12-16T01:40:15+00:00"
+      }
+    },
+    {
       "id": "reporte-steam-230410-1852363463725444",
       "title": "Warframe lanza nuevas personalizaciones comunitarias en Tau",
       "summary": "Warframe presenta TennoGen Tau, una colección de personalizaciones creadas por la comunidad, disponible en todas las plataformas. Incluye diseños para Warframes, armas y equipo, con dos paquetes disponibles en consolas.",
