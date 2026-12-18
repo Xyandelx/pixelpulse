@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "reporte-steam-553850-1852363463733773",
+      "title": "Helldivers 2 Ajustará el Comportamiento de Estrategias y Hellpods en Febrero de 2027",
+      "summary": "Helldivers 2 anuncia cambios clave en el comportamiento de las estrategias y Hellpods para febrero de 2027, con reducción del rebote de estrategias, mejora del control de dirección de Hellpods y ajustes en la posición de enemigos y Super Destroyers.",
+      "body": "## Reducción del rebote de estrategias\n\nEl rebote de las bolas de estrategia se reducirá un 60%, actuando como un objeto metálico en lugar de rebotear de forma inesperada. Las estrategias ahora se desplegarán donde se lanzaron, siempre que estén en una ubicación válida.\n\nSi la bola de estrategia cae en una zona inválida pero cercana a una válida, puede ser ajustada ligeramente. Si no es válido, fallará con una señal clara: el balón brillará de color amarillo y se mostrará el motivo, como una cubierta gruesa.\n\n## Control total de Hellpods\n\nLos Hellpods ahora pueden dirigirse hasta el final del trayecto sin interrupciones. No se detendrán en vuelo ni se verán afectados por obstáculos como techos gruesos.\n\nAdemás, los Hellpods pueden penetrar ciertos tipos de cubiertas, evitando que las estrategias fallen al lanzarse bajo estructuras. Sin embargo, no pueden aterrizar directamente sobre objetivos clave como terminales o válvulas de petróleo, pero el aterrizaje se desplazará ligeramente para evitarlo.\n\n## Mejoras en el equilibrio del juego\n\nEl sistema de enemigos ha sido reajustado para que, si un helldiver está fuera de alcance por mucho tiempo, puedan reclutar refuerzos aéreos que aterrizan cerca del punto de conflicto.\n\nLos Super Destroyers se repositionan ahora en un máximo de 2.5 segundos, una mejora significativa respecto a los 15 segundos previos. Esto también favorece el despliegue de estrategias orbitales, que ahora tienen mayor probabilidad de éxito debido a una reubicación más rápida y precisa.",
+      "author": "PixelPulse",
+      "date": "2026-12-18T01:08:52.290598+00:00",
+      "lang": "es",
+      "cats": [
+        "pc"
+      ],
+      "image": "assets/edicion-diaria.jpg",
+      "imageAlt": "Teclado y mando de videojuegos, imagen de referencia",
+      "automated": true,
+      "officialSource": {
+        "title": "Developer Blog: December 2026",
+        "publisher": "Scapes",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463733773",
+        "date": "2026-12-17T21:01:18+00:00"
+      }
+    },
+    {
       "id": "reporte-steam-2694490-1852363463733708",
       "title": "Path of Exile 2 lanza actualizaciones clave tras su lanzamiento 1.0",
       "summary": "Path of Exile 2 presenta mejoras en el equilibrio del Conqueror's League, ajustes en los modificadores de Hunting Ground, reactivación de ítems únicos y habilitación de nuevos mapas endgame tras el lanzamiento inicial.",
