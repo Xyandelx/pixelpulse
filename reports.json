@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "reporte-steam-1172470-1852363463723110",
+      "title": "Apex Legends corrige problemas en matchmaking y menú de tienda",
+      "summary": "Apex Legends publica una actualización que corrige fallos en el matchmaking, el flujo de inicio para nuevos usuarios y el funcionamiento de la tienda. También ajusta el tiempo de espera en Winter Express, con el lanzamiento oficial del nuevo Battle Pass y Split 2 hoy.",
+      "body": "## Corrección de fallos clave en el juego\n\nApex Legends ha resuelto varios problemas técnicos que afectaban la experiencia de juego. Entre ellos, un error que hacía temporalmente inaccesible el sistema de matchmaking en partidas clasificadas, y otro que impedía que los nuevos jugadores ingresaran en partidas durante el flujo de inicio. Además, se solucionó un problema que generaba penalizaciones por abandono al final de ciertos eventos de invierno, y se corrigió la apariencia vacía de la pestaña de la tienda para los jugadores.\n\n## Mejoras en el tiempo de espera de Winter Express\n\nLa actualización incluye ajustes específicos al sistema de matchmaking en Winter Express, con el objetivo de reducir los tiempos de espera en las colas. Este cambio busca mejorar la fluidez del evento, especialmente para los jugadores que lo disfrutan como parte de la experiencia regular del juego.\n\n## Próximos eventos y actualizaciones\n\nEl nuevo Battle Pass y el Split 2 comenzaron hoy, pero el actualización oficial de medio temporada se llevará a cabo el 5 de enero. Este evento está desacoplado del calendario por el periodo de vacaciones navideñas. Los detalles del parche de Cipher estarán disponibles el 4 de enero, como se ha hecho en años anteriores.",
+      "author": "PixelPulse",
+      "date": "2026-12-18T19:28:03.787228+00:00",
+      "lang": "es",
+      "cats": [
+        "pc"
+      ],
+      "image": "assets/edicion-diaria.jpg",
+      "imageAlt": "Teclado y mando de videojuegos, imagen de referencia",
+      "automated": true,
+      "officialSource": {
+        "title": "Apex Legends: Latest Update 12/15/2026",
+        "publisher": "RSPN_Matty",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723110",
+        "date": "2026-12-16T04:42:46+00:00"
+      }
+    },
+    {
       "id": "reporte-steam-252490-1852363463732743",
       "title": "Rust anuncia eventos navideños 2026 con nuevos objetos y concurso de decoración",
       "summary": "Rust lanza su evento de Navidad 2026 con presentes en juego, un concurso de decoración de bases y nuevos elementos DLC. Se ofrecen recompensas por participar y se activan descuentos en Steam.",

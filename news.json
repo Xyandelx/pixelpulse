@@ -1,11 +1,617 @@
 {
-  "updated": "2026-12-18T14:36:18.107227+00:00",
+  "updated": "2026-12-18T19:25:57.497621+00:00",
   "items": [
+    {
+      "title": "Spligate Dev Teases New Games After Last Projects Failed, And They Won’t Be Live-Service",
+      "link": "https://www.gamespot.com/articles/spligate-dev-teases-new-games-after-last-projects-failed-and-they-wont-be-live-service/",
+      "summary": "Developer 1047 Games has teased what it's making next, and it's not going to be anything like the studio's past games, it appears. In a statement , the studio said it is currently prototyping multiple games in different…",
+      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/empulse.jpg?w=300",
+      "source": "GameSpot",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T19:07:55+00:00"
+    },
+    {
+      "title": "Descubren un truco en GTA VI que permite registrar cualquier vehículo: ni los tanques ni los barcos se libran",
+      "link": "https://areajugones.sport.es/videojuegos/descubren-un-truco-en-gta-vi-que-permite-registrar-cualquier-vehiculo-ni-los-tanques-ni-los-barcos-se-libran/",
+      "summary": "El sistema de registro de vehículos de GTA VI permite, en los talleres designados, hacer que un coche o moto pase a ser propiedad del jugador, si tiene un garaje en el que poder guardarse. Sin embargo, se trata de un…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/gta-vi-tanque-1024x576.jpg",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [],
+      "date": "2026-12-18T19:00:00+00:00"
+    },
+    {
+      "title": "200+ Xbox Games Are Reduced By 90-95% In The Xbox Countdown Sale 2026",
+      "link": "https://www.purexbox.com/news/2026/12/200plus-xbox-games-are-reduced-by-90-95percent-in-the-xbox-countdown-sale-2026",
+      "summary": "MASSIVE discounts for great games! Looking for some cheap Xbox games as we round off December 2026? We've already seen a few sales go live on the Xbox Store this month, with over 25 of them being highlighted by us back…",
+      "image": "https://images.purexbox.com/b3389eadb3d05/small.jpg",
+      "source": "Pure Xbox",
+      "lang": "en",
+      "cats": [
+        "xbox"
+      ],
+      "date": "2026-12-18T19:00:00+00:00"
+    },
+    {
+      "title": "Stranger Than Heaven's PS5 Demo Roasted, as RGG Studio Boss Is Put on Blast",
+      "link": "https://www.pushsquare.com/news/2026/12/stranger-than-heavens-ps5-demo-roasted-as-rgg-studio-boss-is-put-on-blast",
+      "summary": "A tough 24 hours. Stranger Than Heaven’s PS5 demo, released earlier this week alongside Snoop Dogg and Ado’s anticipated song , has received an extremely mixed reception. And controversial comments from RGG Studio boss…",
+      "image": "https://images.pushsquare.com/1b2c01ecf45fb/small.jpg",
+      "source": "Push Square",
+      "lang": "en",
+      "cats": [
+        "playstation"
+      ],
+      "date": "2026-12-18T18:45:00+00:00"
+    },
+    {
+      "title": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
+      "link": "https://www.eurogamer.net/vampire-survivors-party-game-free",
+      "summary": "Vampire Survivors and Vampire Crawlers developer poncle has rounded out its trilogy of vampire-less vampire games with a seemingly delightful Christmas treat: Vampire Party. Read more",
+      "image": "https://assetsio.gnwcdn.com/vampire-crawlers-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source": "Eurogamer",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T18:36:00+00:00"
+    },
+    {
+      "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
+      "link": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
+      "summary": "This is a strange one: Just a few days after Palworld launched on the Epic Games Store, and literally hours before a planned Fortnite collaboration was set to kick off, the game has been removed, and the collaboration…",
+      "image": "https://cdn.mos.cms.futurecdn.net/ZrV4Hm6F2BXLbVX54J3eTh-1920-80.jpg",
+      "source": "PC Gamer",
+      "lang": "en",
+      "cats": [
+        "pc",
+        "releases"
+      ],
+      "date": "2026-12-18T18:10:17+00:00"
+    },
+    {
+      "title": "Vampire Survivors Dev’s New Party Game Is Free For A Limited Time",
+      "link": "https://www.gamespot.com/articles/vampire-survivor-devs-new-party-game-is-free-for-a-limited-time/",
+      "summary": "The studio behind the mega-hit Vampire Survivors has surprise-launched a new game, and it's free for a limited time. Vampire Party is now available on Steam and is free through December 20. The regular price, which was…",
+      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?w=300",
+      "source": "GameSpot",
+      "lang": "en",
+      "cats": [
+        "pc",
+        "releases"
+      ],
+      "date": "2026-12-18T18:03:44+00:00"
+    },
+    {
+      "title": "Tokyo Revengers (Temporada 4): fecha, horario y dónde ver el episodio 13",
+      "link": "https://areajugones.sport.es/anime/tokyo-revengers-temporada-4-fecha-horario-y-donde-ver-el-episodio-13/",
+      "summary": "El anime de 'Tokyo Revengers' está a punto de cerrar una nueva etapa. El 25 de diciembre se estrena el siguiente episodio de la serie, que será el último de la cuarta temporada. De esta forma, la serie de Takemichi,…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/tokyo-revengers-horario-2-1024x576.png",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [],
+      "date": "2026-12-18T18:00:00+00:00"
+    },
+    {
+      "title": "The spirit of '90s FMV games is alive and well in China",
+      "link": "https://www.pcgamer.com/games/adventure/the-spirit-of-90s-fmv-games-is-alive-and-well-in-china/",
+      "summary": "Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day…",
+      "image": "https://cdn.mos.cms.futurecdn.net/e5kGYLNfAdHqnL3Np8wGti-1920-80.jpg",
+      "source": "PC Gamer",
+      "lang": "en",
+      "cats": [
+        "pc"
+      ],
+      "date": "2026-12-18T18:00:00+00:00"
+    },
+    {
+      "title": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
+      "link": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
+      "summary": "Memory prices are so uncertain and the PS5 is doing so well, Sony doesn't really feel the need to rush into the next generation of PlayStation consoles. Read more",
+      "image": "https://assetsio.gnwcdn.com/ps5-pro_TxPAqxO.png?width=690&quality=85&format=jpg&auto=webp",
+      "source": "Eurogamer",
+      "lang": "en",
+      "cats": [
+        "playstation"
+      ],
+      "date": "2026-12-18T17:55:10+00:00"
+    },
+    {
+      "title": "Hipfire is the best-fire: How 'aim-down-sights' made shooters boring",
+      "link": "https://www.pcgamer.com/games/fps/hipfire-is-the-best-fire-how-aim-down-sights-made-shooters-boring/",
+      "summary": "Welcome back to FOV 90 , the only FPS column that shoots from the hip. One of the joys of growing up is learning the skill of liking things. I spent my late twenties opening my mind to entertainment that didn't come…",
+      "image": "https://cdn.mos.cms.futurecdn.net/V4kpESS872qtsd8W3EuPgk-1920-80.jpg",
+      "source": "PC Gamer",
+      "lang": "en",
+      "cats": [
+        "pc"
+      ],
+      "date": "2026-12-18T17:51:53+00:00"
+    },
+    {
+      "title": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst",
+      "link": "https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst",
+      "summary": "Original Myst co-creator Rand Miller is retiring from Cyan Worlds, 40 years after the company's founding, and around 25 years after The Sims finally broke Myst's record as the best-selling PC game ever. His last day…",
+      "image": "https://assetsio.gnwcdn.com/myst-atrus.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source": "Rock Paper Shotgun",
+      "lang": "en",
+      "cats": [
+        "pc"
+      ],
+      "date": "2026-12-18T17:47:40+00:00"
+    },
+    {
+      "title": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
+      "link": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
+      "summary": "Steady climbing. Aggro Crab and Landfall's delightful co-op climber, Peak , has just been updated on Switch 2, and it includes a welcome feature for smoother gameplay. The ver. 3.2.0 patch is now available, complete…",
+      "image": "https://images.nintendolife.com/d4aeec5501c14/small.jpg",
+      "source": "Nintendo Life",
+      "lang": "en",
+      "cats": [
+        "nintendo"
+      ],
+      "date": "2026-12-18T17:45:00+00:00"
+    },
+    {
+      "title": "CD Projekt will introduce whole new monsters in The Witcher 4 and is redesigning the old ones: 'We've made the entire beauty pass over them'",
+      "link": "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/",
+      "summary": "The Witcher 4 's story has three key elements: Ciri, witcher schools , and the Conjunction of the Spheres. This latter feature is an astronomical phenomenon that reshaped the Witcher's world 1,500 years before the…",
+      "image": "https://cdn.mos.cms.futurecdn.net/uAaTrQeHXSVafVGgj2FFuA-1920-80.jpg",
+      "source": "PC Gamer",
+      "lang": "en",
+      "cats": [
+        "pc"
+      ],
+      "date": "2026-12-18T17:20:22+00:00"
+    },
+    {
+      "title": "El capítulo 1202 de One Piece ya está filtrado online: resumen del nuevo momento de gloria de Brook",
+      "link": "https://areajugones.sport.es/anime/el-capitulo-1202-de-one-piece-ya-esta-filtrado-online-resumen-del-nuevo-momento-de-gloria-de-brook/",
+      "summary": "Tal y como se esperaba, los insiders de 'One Piece' han vuelto a adelantarse a Shueisha y se han encargado de filtrar online el capítulo 1202 del manga. En estos momentos, miles de fans están comentando todo lo que…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/one-piece-1202-8-2-1-1024x576.jpg",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [],
+      "date": "2026-12-18T17:13:19+00:00"
+    },
+    {
+      "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
+      "link": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
+      "summary": "GTA 6 might be a low-key sequel to The Sims, because as many players have discovered, it's pretty easy to do a little role-playing in Vice City. From being a remorseless six-star criminal to pretending that you're the…",
+      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Jason.jpg?w=300",
+      "source": "GameSpot",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T17:11:37+00:00"
+    },
+    {
+      "title": "The producer behind Cregger's Resident Evil film and the distributor of Exit 8 are joining forces with Red Barrels for an Outlast film",
+      "link": "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/",
+      "summary": "I'm thriving in the age of great videogame adaptations. Cyberpunk: Edgerunners, Arcane, and the recent Resident Evil film are just some of my favourites. But what do you do with a game so grotesque that it's a miracle…",
+      "image": "https://cdn.mos.cms.futurecdn.net/KGJFwuu7PbJazeNxXfWNNn-1920-80.jpg",
+      "source": "PC Gamer",
+      "lang": "en",
+      "cats": [
+        "pc"
+      ],
+      "date": "2026-12-18T17:01:25+00:00"
+    },
+    {
+      "title": "The Best Co-Op Games Of 2026 According To Metacritic",
+      "link": "https://www.gamespot.com/articles/the-best-co-op-games-of-2026-according-to-metacritic/",
+      "summary": "Video games have made for some of the best social experiences for decades, and in 2026, grabbing a controller and a friend for some high-resolution chaos felt better than ever. Looking back at the year in co-op games,…",
+      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Best-Co-op-games-2026-Metacritic.jpg?w=300",
+      "source": "GameSpot",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T17:00:30+00:00"
+    },
+    {
+      "title": "Guide: 70+ Of The Best Discounted Switch 1 & 2 Games In Nintendo's 'Holiday Deals' Sale (Europe)",
+      "link": "https://www.nintendolife.com/guides/70plus-of-the-best-discounted-switch-1-and-2-games-in-nintendos-holiday-deals-sale-europe",
+      "summary": "The best of the best. Nintendo is celebrating the holidays in the most festive way it knows how: with a big old eShop sale. The ' Holiday Deals ' sale is now live, bringing discounts to all manner of titles until 10th…",
+      "image": "https://images.nintendolife.com/ca53cb0d6b530/small.jpg",
+      "source": "Nintendo Life",
+      "lang": "en",
+      "cats": [
+        "nintendo"
+      ],
+      "date": "2026-12-18T17:00:00+00:00"
+    },
+    {
+      "title": "The Avengers Comic Relaunch Teases New Battles With Mephisto and Doctor Doom",
+      "link": "https://www.ign.com/articles/the-avengers-comic-relaunch-teases-new-battles-with-mephisto-and-doctor-doom",
+      "summary": "Marvel's relaunched Avengers comic is kicking off the new year with a massive conflict involving Mephisto and Doctor Doom. Check out our exclusive preview of The Avengers #3.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/18/mixcollage-18-dec-2026-11-33-am-625-1797611647493.jpg",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T16:54:55+00:00"
+    },
+    {
+      "title": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan backlash",
+      "link": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
+      "summary": "Paradox Interactive - the studio behind strategy darlings like the Crusader Kings series - has reportedly introduced a generative AI mandate to its developers forcing its use for future work. This comes on the tails of…",
+      "image": "https://assetsio.gnwcdn.com/crusader-kings-3-legends-of-the-dead.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source": "Eurogamer",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T16:52:20+00:00"
+    },
+    {
+      "title": "007 First Light Studio Embraces AI For Workflows, But Stresses Importance Of “Humanity” In Making Games",
+      "link": "https://www.gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games/",
+      "summary": "007 First Light used \"zero AI,\" but developer IO Interactive is interested in using the technology to improve workflows to make games more efficiently, according to IO CEO Hakan Abrak. He told IGN that First Light was…",
+      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/firstlightbond.jpg?w=300",
+      "source": "GameSpot",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T16:40:02+00:00"
+    },
+    {
+      "title": "Hooded Horse release new trailer for long-awaited space RTS Falling Frontier, with the devs now working on a demo after a \"huge and productive\" 2026",
+      "link": "https://www.rockpapershotgun.com/hooded-horse-release-new-trailer-for-long-awaited-space-rts-falling-frontier-with-the-devs-now-working-on-a-demo-after-a-very-productive-2026",
+      "summary": "Of all the many strategy games massing in the gravity well of publishers Hooded Horse, Falling Frontier is the most alluring… and the most frustrating, because it's been six years since Australian developer Stutter Fox…",
+      "image": "https://assetsio.gnwcdn.com/falling-frontier-2.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source": "Rock Paper Shotgun",
+      "lang": "en",
+      "cats": [
+        "pc",
+        "releases"
+      ],
+      "date": "2026-12-18T16:37:40+00:00"
+    },
+    {
+      "title": "007 First Light Sequel Announced And It's Already In Development",
+      "link": "https://www.purexbox.com/news/2026/12/007-first-light-sequel-announced-and-its-already-in-development",
+      "summary": "Would it be called 007 Second Light? IO Interactive and Amazon MGM Studios have officially confirmed development of a 007 First Light sequel. James Bond's return to gaming saw IO's spy adventure become its…",
+      "image": "https://images.purexbox.com/9c654c1e4b272/small.jpg",
+      "source": "Pure Xbox",
+      "lang": "en",
+      "cats": [
+        "xbox"
+      ],
+      "date": "2026-12-18T16:31:00+00:00"
+    },
+    {
+      "title": "Firefly Wedding: fecha, horario y dónde ver el episodio 12",
+      "link": "https://areajugones.sport.es/anime/firefly-wedding-fecha-horario-y-donde-ver-el-episodio-12/",
+      "summary": "El anime de 'Firefly Wedding' llega a su final. La serie estrenará el último episodio de la primera temporada el 25 de diciembre, por lo que dentro de unos días nos toca despedirnos de una de las revelaciones de la…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/firefly-wedding-horario-2-1024x573.png",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [],
+      "date": "2026-12-18T16:30:00+00:00"
+    },
+    {
+      "title": "007 First Light Sequel Not Connected At All To New Robert Pattinson James Bond Movie",
+      "link": "https://www.gamespot.com/articles/007-first-light-sequel-not-connected-at-all-to-new-robert-pattinson-james-bond-movie/",
+      "summary": "The newly announced 007 First Light sequel from IO Interactive and Amazon MGM Studios is not connected to the upcoming James Bond movie starring Robert Pattinson . IO boss Hakan Abrak said in an interview IO's game and…",
+      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/007-1.png?w=300",
+      "source": "GameSpot",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T16:18:46+00:00"
+    },
+    {
+      "title": "Epic Games Store regala un divertido juego de cocina al estilo Overcooked: tienes solo 24 horas para reclamarlo",
+      "link": "https://areajugones.sport.es/videojuegos/epic-games-store-regala-un-divertido-juego-de-cocina-al-estilo-overcooked-tienes-solo-24-horas-para-reclamarlo/",
+      "summary": "Nuevo día en la campaña navideña de Epic Games Store y nuevo juego gratuito para los usuarios de la plataforma. Lo que arrancó hace una semana con Skull and Bones: Deluxe Edition como disparo de advertencia dio comienzo…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/plate-up-gratis-epic-games-store-1-1024x577.jpg",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [
+        "pc"
+      ],
+      "date": "2026-12-18T16:16:08+00:00"
+    },
+    {
+      "title": "Feature: PS Plus Members Should Consider These 20+ PS5 Deals Before PS Store's January Sale",
+      "link": "https://www.pushsquare.com/features/ps-plus-members-should-consider-these-20plus-ps5-deals-before-ps-stores-january-sale",
+      "summary": "Prepare those wallets. There's still a little bit of December left to go, but Sony is looking ahead to the new year with its upcoming January sale on PS Store . It'll undoubtedly be a gigantic sale with countless price…",
+      "image": "https://images.pushsquare.com/79be6c8119004/small.jpg",
+      "source": "Push Square",
+      "lang": "en",
+      "cats": [
+        "playstation"
+      ],
+      "date": "2026-12-18T16:15:00+00:00"
+    },
+    {
+      "title": "Queen's Domain, 2026's best metroidvania, has sold half a million copies",
+      "link": "https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies/",
+      "summary": "It's remarkable that, in the avalanche of games during the run-up to Grand Theft Auto 6 , one that stood out the most is a game nobody was talking about beforehand. That game is Queen's Domain, a lo-fi RPG throwback…",
+      "image": "https://cdn.mos.cms.futurecdn.net/xBvMyyTKsr7tJFmSV7naRn-1920-80.jpg",
+      "source": "PC Gamer",
+      "lang": "en",
+      "cats": [
+        "pc"
+      ],
+      "date": "2026-12-18T16:11:57+00:00"
+    },
+    {
+      "title": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo",
+      "link": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free",
+      "summary": "If you're looking for something new to try out this holiday season, something that perhaps could lift you out of an end-of-year stupor, then Ace Combat 8's new demo may be worth taking a look at. Read more",
+      "image": "https://assetsio.gnwcdn.com/ace-combat-8_mcMTaoQ.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source": "Eurogamer",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T16:09:50+00:00"
+    },
+    {
+      "title": "Doom Devs Tight-Lipped About Next Project, But Say 'There’s a Ton of Stuff We Could Still Do in Doom, Absolutely'",
+      "link": "https://www.ign.com/articles/doom-devs-tight-lipped-about-next-project-but-say-theres-a-ton-of-stuff-we-could-still-do-in-doom-absolutely",
+      "summary": "I had the chance to talk to id Software studio head Marty Stratton and Doom game director Hugo Martin recently to see where their minds are at following such a successful run over the past decade. I tried to get some…",
+      "image": "https://assets1.ignimgs.com/2019/06/10/e32019-bethesda-doom-eternal-screenshot-46-1560133178369.jpg",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T16:00:00+00:00"
+    },
+    {
+      "title": "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
+      "link": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
+      "summary": "Nintendo has announced a Legend of Zelda Direct - which will show us our first proper looking at the upcoming 2027 film - which will debut on Tuesday, 22nd December 22 at 5pm GMT, 6am PT, and 9am ET. Read more",
+      "image": "https://assetsio.gnwcdn.com/TolZ-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source": "Eurogamer",
+      "lang": "en",
+      "cats": [
+        "nintendo",
+        "releases"
+      ],
+      "date": "2026-12-18T15:56:50+00:00"
+    },
+    {
+      "title": "Denis Villeneuve Changed Chani’s Role in Dune: Part 3 Because Dune Messiah Had Her 'Get Pregnant and Do Foot Massages'",
+      "link": "https://www.ign.com/articles/denis-villeneuve-changed-chanis-role-in-dune-part-3",
+      "summary": "Dune trilogy director Denis Villeneuve has explained why he expanded on Chani’s character arc in Dune: Part 3. He pointed at Dune Messiah, the book the third film is based on, and how it portrayed Chani as a background…",
+      "image": "https://assets-prd.ignimgs.com/2026/07/09/dune-part-three-chani-blogroll-1783601483934.jpg",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T15:53:35+00:00"
+    },
+    {
+      "title": "Fans Split as The Witcher 4 Doubles Down on Witcher Schools, Despite Book Author Andrzej Sapkowski Retconning Them",
+      "link": "https://www.ign.com/articles/fans-split-as-the-witcher-4-doubles-down-on-witcher-schools",
+      "summary": "The concept of Witcher schools has been expanded on with each new game in CD Projekt Red’s RPG series. Book author Andrzej Sapkowski went on record to say he doesn’t recognize schools as canonical to his novels, but The…",
+      "image": "https://assets-prd.ignimgs.com/2026/12/11/witcher-4-zayin-1796996273036.jpg",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T15:51:35+00:00"
+    },
+    {
+      "title": "Los tonos de móvil de GTA VI en tu teléfono: los 7 del juego y cómo ponerlos en tu móvil con iOS y Android",
+      "link": "https://areajugones.sport.es/videojuegos/los-tonos-de-movil-de-gta-vi-en-tu-telefono-los-7-del-juego-y-como-ponerlos-en-tu-movil-con-ios-y-android/",
+      "summary": "El móvil de Jason y Lucía no tiene un tono fijo. Tiene siete, los cambias cuando quieras desde los ajustes del propio teléfono dentro del juego, y puedes escucharlos antes de decidir. El que elijas pasa a sonar en todas…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/guia-gtavi-movil-1024x576.jpg",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [
+        "mobile"
+      ],
+      "date": "2026-12-18T15:47:42+00:00"
+    },
+    {
+      "title": "‘Nobody Believes US’ — Dwayne Johnson and Kevin Hart Insist Open World Is the Final Jumanji Movie",
+      "link": "https://www.ign.com/articles/nobody-believes-us-open-world-final-jumanji-movie",
+      "summary": "Jumanji: Open World is the big Christmas movie for 2026 and its stars want you to believe it’s the last one they’ll ever make. The series so far has grossed almost $1.8 billion at the box office, but actors Dwayne…",
+      "image": "https://assets-prd.ignimgs.com/2026/10/28/jumanjiopenworldtrailer2-ign-blogroll1-1793193844755.jpg",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T15:42:22+00:00"
+    },
+    {
+      "title": "A First Light sequel is in the works, and IO Interactive is making it",
+      "link": "https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/",
+      "summary": "IO Interactive has announced that it is making a sequel to its James Bond action adventure 007 First Light . In a press release , IOI revealed that it is working again with Amazon MGM on a follow-up to this year's Bond…",
+      "image": "https://cdn.mos.cms.futurecdn.net/DoTAkfcg3KWfvEgNRNGcQS-1920-80.jpg",
+      "source": "PC Gamer",
+      "lang": "en",
+      "cats": [
+        "pc"
+      ],
+      "date": "2026-12-18T15:34:33+00:00"
+    },
+    {
+      "title": "James Bond And Lara Croft In The Same Game? Never Say Never, IO Says",
+      "link": "https://www.gamespot.com/articles/james-bond-and-lara-croft-in-the-same-game-never-say-never-io-says/",
+      "summary": "Amazon plays a major role in developing the Tomb Raider and James Bond IPs, and if the stars ever aligned, those pop-culture icons could cross paths. In a new interview, IO Interactive CEO Hakan Abrak ( 007 First Light…",
+      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Croft-Bond.jpg?w=300",
+      "source": "GameSpot",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T15:33:28+00:00"
+    },
+    {
+      "title": "Talking Point: How Much Time Have You Spent Gaming On Xbox Consoles This Year?",
+      "link": "https://www.purexbox.com/news/2026/12/talking-point-how-much-time-have-you-spent-gaming-on-xbox-consoles-this-year",
+      "summary": "Compared to other platforms? We've been spoiled for choice in where we play our games, especially on Xbox. Microsoft has been busy this year making thousands of its games Xbox Play Anywhere compatible, and it's never…",
+      "image": "https://images.purexbox.com/080b1e81778a1/small.jpg",
+      "source": "Pure Xbox",
+      "lang": "en",
+      "cats": [
+        "xbox"
+      ],
+      "date": "2026-12-18T15:33:00+00:00"
+    },
+    {
+      "title": "Calling All Beat 'Em Up Fans! Toxic Crusaders Looks Like a Fun Time on PS5",
+      "link": "https://www.pushsquare.com/news/2026/12/calling-all-beat-em-up-fans-toxic-crusaders-looks-like-a-fun-time-on-ps5",
+      "summary": "Finally coming on 1st April. Fans of classic 90s beat-’em-ups won’t feel like an April Fool if they pick up Toxic Crusaders for the PS5 or PS4 on 1st April. This game has been in development for what feels like an…",
+      "image": "https://images.pushsquare.com/53ca244103ad9/small.jpg",
+      "source": "Push Square",
+      "lang": "en",
+      "cats": [
+        "playstation"
+      ],
+      "date": "2026-12-18T15:30:00+00:00"
+    },
+    {
+      "title": "Bond romp 007 First Light is getting a sequel, with IO promising a \"creative approach\" and yet more gadgets but presumably no Robert Pattinson",
+      "link": "https://www.rockpapershotgun.com/bond-romp-007-first-light-is-getting-a-sequel-with-io-promising-a-creative-approach-and-yet-more-gadgets-but-presumably-no-robert-pattinson",
+      "summary": "007 First Light and Hitman creators IO Interactive are making another James Bond game. 007 Second Light, I guess? Gosh, I hope I'm the only news writer to have made that crack. The new game will \"expand on everything…",
+      "image": "https://assetsio.gnwcdn.com/007-first-light-sequels-amazon-boss-says-more-01.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source": "Rock Paper Shotgun",
+      "lang": "en",
+      "cats": [
+        "pc"
+      ],
+      "date": "2026-12-18T15:27:50+00:00"
+    },
+    {
+      "title": "Nintendo Celebrates Switch 2 With 2026 Highlights Reel",
+      "link": "https://www.nintendolife.com/news/2026/12/nintendo-celebrates-switch-2-with-2026-highlights-reel",
+      "summary": "It's been a busy one. 2026 has been an incredibly busy year for video games across the industry and, now in its second year, it feels like the Switch 2 has hit its stride. Nintendo has shared a five-minute video…",
+      "image": "https://images.nintendolife.com/916d26fb06108/small.jpg",
+      "source": "Nintendo Life",
+      "lang": "en",
+      "cats": [
+        "nintendo"
+      ],
+      "date": "2026-12-18T15:15:00+00:00"
+    },
+    {
+      "title": "Los fans de Zelda tienen una cita ineludible el 22 de diciembre: Nintendo prepara un Direct dedicado a su película que podría traer sorpresas",
+      "link": "https://areajugones.sport.es/videojuegos/los-fans-de-zelda-tienen-una-cita-ineludible-el-22-de-diciembre-nintendo-prepara-un-direct-dedicado-a-su-pelicula-que-podria-traer-sorpresas/",
+      "summary": "Nintendo, a través de un mensaje proporcionado por el mismísimo Shigeru Miyamoto, ha anunciado un nuevo Nintendo Direct para el próximo 22 de diciembre a las 15:00 (horario peninsular español) dedicado a la próxima…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/zelda-direct-1024x576.jpg",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [
+        "nintendo"
+      ],
+      "date": "2026-12-18T15:12:35+00:00"
+    },
+    {
+      "title": "Call of Duty: Modern Warfare 4 Is $30 Off for Final Day of Best Buy's Gaming Sale",
+      "link": "https://www.ign.com/articles/call-of-duty-modern-warfare-4-is-30-off-for-final-day-of-best-buys-gaming-sale",
+      "summary": "Call of Duty: Modern Warfare 4 leads Best Buy's final day of its 12 Days of Gaming sale with a $30 discount, bringing it down to $40, but that's not all. Save big on The Last of Us Part I, Call of Duty: Black Ops 7, and…",
+      "image": "https://assets-prd.ignimgs.com/2026/10/27/mw4-blog-1793098850013.jpg",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T15:07:52+00:00"
+    },
+    {
+      "title": "Judas Director Ken Levine on AI in Game Development: 'It Has No F*cking Idea What Fun Is'",
+      "link": "https://www.ign.com/articles/judas-director-ken-levine-on-ai-in-game-development-it-has-no-fcking-idea-what-fun-is",
+      "summary": "Ken Levine has been working on his next game, the \"narrative Lego\" first-person shooter/RPG Judas, for a long time now. It was officially announced in 2022, and I got to play it and interview him in early 2024. But he's…",
+      "image": "https://assets-prd.ignimgs.com/2026/12/17/ss-e9927eea07ac57dc512aa87a5cc525864d77d1d9-1920x1080-1797534571951.jpg",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T15:05:00+00:00"
+    },
+    {
+      "title": "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
+      "link": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer",
+      "summary": "007 First Light is officially getting a sequel, with Hitman developer IO Interactive kept on board by James Bond license holder Amazon MGM Studios. Read more",
+      "image": "https://assetsio.gnwcdn.com/007-secuela.webp?width=690&quality=85&format=jpg&auto=webp",
+      "source": "Eurogamer",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T15:03:10+00:00"
+    },
+    {
+      "title": "The Legend of Zelda Nintendo Direct Announced for Next Week, Giving First Look at the Live-Action Zelda Movie",
+      "link": "https://www.ign.com/articles/nintendo-announces-legend-of-zelda-movie-direct-with-a-first-look-at-the-live-action-hyrule",
+      "summary": "Nintendo has announced a Legend of Zelda Direct, which will be streaming on Tuesday, December 22 at 6am PT / 9am PT.",
+      "image": "https://assets-prd.ignimgs.com/2025/11/18/zelda-1763456029475.png",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [
+        "nintendo"
+      ],
+      "date": "2026-12-18T15:02:33+00:00"
+    },
+    {
+      "title": "See Why Citizen: Stardust Is One of 2027's Most-Hyped New Comics",
+      "link": "https://www.ign.com/articles/see-why-citizen-stardust-is-one-of-2027s-most-hyped-new-comics",
+      "summary": "Oni Press' Citizen: Stardust is easily one of our most anticipated new comics of 2027, so check out this epic preview of the first issue.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/17/mixcollage-02-oct-2026-08-05-am-6157-1790942745241-1797542928431.jpg",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T15:00:00+00:00"
+    },
+    {
+      "title": "Sony's Live Action Zelda Movie to Get First Trailer Before Xmas",
+      "link": "https://www.pushsquare.com/news/2026/12/sonys-live-action-zelda-movie-to-get-first-trailer-before-xmas",
+      "summary": "There will be Tears (of the Kingdom). Sony’s live action The Legend of Zelda movie will get its first full trailer before Christmas, as Nintendo has scheduled a livestream for 22nd December. You’ll be able to watch the…",
+      "image": "https://images.pushsquare.com/3a6df50e46f7d/small.jpg",
+      "source": "Push Square",
+      "lang": "en",
+      "cats": [
+        "playstation",
+        "nintendo",
+        "releases"
+      ],
+      "date": "2026-12-18T15:00:00+00:00"
+    },
+    {
+      "title": "GTA 5 Saw Sales Surge During GTA 6 Launch Month",
+      "link": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month/",
+      "summary": "Rockstar's GTA 6 was the biggest video game launch in US history and the No. 1 best-selling game in November 2026. The game's predecessor, GTA 5, also saw a sales spike in November, surging up the charts, possibly due…",
+      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA5.jpg?w=300",
+      "source": "GameSpot",
+      "lang": "en",
+      "cats": [
+        "releases"
+      ],
+      "date": "2026-12-18T14:54:50+00:00"
+    },
+    {
+      "title": "Es oficial: 007 First Light tendrá secuela tras conseguir algo que ni HITMAN había logrado",
+      "link": "https://areajugones.sport.es/videojuegos/es-oficial-007-first-light-tendra-secuela-tras-conseguir-algo-que-ni-hitman-habia-logrado/",
+      "summary": "007 First Light ha sido uno de los videojuegos más exitosos de este 2026, y una demostración de que IO Interactive era el mejor estudio disponible para crear una aventura en el universo de James Bond. Ahora, se ha dado…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/007-secuela-1-1024x577.png",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [],
+      "date": "2026-12-18T14:54:39+00:00"
+    },
+    {
+      "title": "007 First Light Sequel Is Now In Development At IO Interactive",
+      "link": "https://www.nintendolife.com/news/2026/12/007-first-light-sequel-is-now-in-development-at-io-interactive",
+      "summary": "The name's Bond 2.0. IO Interactive and Amazon MGM Studios have confirmed that a sequel to 007 First Light is now in development. While the first game has yet to hit Switch 2 (look out for it on 18th March 2027 ), its…",
+      "image": "https://images.nintendolife.com/b5a86dc9598a8/small.jpg",
+      "source": "Nintendo Life",
+      "lang": "en",
+      "cats": [
+        "nintendo"
+      ],
+      "date": "2026-12-18T14:45:00+00:00"
+    },
+    {
+      "title": "Dune: Part 3 and Dune Trilogy Are Up for Preorder, Including 4K Steelbook And Library Case Editions",
+      "link": "https://www.ign.com/articles/dune-part-3-and-dune-trilogy-where-to-buy",
+      "summary": "",
+      "image": "https://assets-prd.ignimgs.com/2026/12/18/untitled-design-4-1797604773757.png",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T14:43:32+00:00"
+    },
+    {
+      "title": "Poll: What Are Your Most Anticipated Xbox Games Of 2027?",
+      "link": "https://www.purexbox.com/features/poll-what-are-your-most-anticipated-xbox-games-of-2027",
+      "summary": "REMINDER - Last chance to get your votes counted! It's mad to think we're already nearing the end of 2026, and what a topsy-turvy year full of both good and bad news Xbox's 25th anniversary has been full of. A lot has…",
+      "image": "https://images.purexbox.com/42d7934a2f39b/small.jpg",
+      "source": "Pure Xbox",
+      "lang": "en",
+      "cats": [
+        "xbox"
+      ],
+      "date": "2026-12-18T14:41:00+00:00"
+    },
     {
       "title": "007 First Light Sequel Announced, in Development Now",
       "link": "https://www.pushsquare.com/news/2026/12/007-first-light-sequel-announced-in-development-now",
       "summary": "\"The best is yet to come\". IO Interactive and Amazon MGM Studios have confirmed a sequel to 007 First Light is now officially in development. Having sold over five million copies of the base game, the two companies…",
-      "image": "https://images.pushsquare.com/d02e6a78c22f8/small.jpg",
+      "image": "https://images.pushsquare.com/6882d0aad201e/small.jpg",
       "source": "Push Square",
       "lang": "en",
       "cats": [
@@ -16,7 +622,7 @@
     {
       "title": "007 First Light Sequel Officially Announced — “The Best Is Yet To Come,” Amazon Says",
       "link": "https://www.gamespot.com/articles/007-first-light-sequel-officially-confirmed/",
-      "summary": "IO Interactive has officially announced that a sequel to 007 First Light is on the way. However, it doesn't have a title yet, nor do we know anything about the story or what kinds of updates and improvements to expect.…",
+      "summary": "IO Interactive has officially announced that a sequel to 007 First Light is on the way. However, it doesn’t have a title yet, and we don’t know what updates and improvements to expect. \"Building on the foundations of…",
       "image": "https://www.gamespot.com/wp-content/uploads/2026/12/firstlight-1.png?w=300",
       "source": "GameSpot",
       "lang": "en",
@@ -38,8 +644,8 @@
     {
       "title": "The Legend Of Zelda Movie Is Getting Its Own Nintendo Direct Next Week",
       "link": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-is-getting-its-own-nintendo-direct-next-week/",
-      "summary": "Nintendo has one more Direct broadcast for 2026, and this time, the spotlight will be on its upcoming Legend of Zelda live-action movie. The stream will kick off on December 22, at 6AM PT / 9AM ET . This story is…",
-      "image": "https://www.gamespot.com/wp-content/uploads/2026/07/Zelda-Link-movie.jpg?w=300",
+      "summary": "Nintendo has one more Direct broadcast for 2026, and this time, the spotlight will be on its upcoming Legend of Zelda live-action movie. The stream will kick off on December 22 at 6 AM PT / 9 AM ET . \"In this Direct,…",
+      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Zelda-Direct.jpg?w=300",
       "source": "GameSpot",
       "lang": "en",
       "cats": [
@@ -57,6 +663,56 @@
       "cats": [
         "pc"
       ],
+      "date": "2026-12-18T14:00:00+00:00"
+    },
+    {
+      "title": "007: First Light Sequel in the Works, Will Build on Original Story of First Game",
+      "link": "https://www.ign.com/articles/007-first-light-sequel-in-the-works-will-build-on-original-story-of-first-game",
+      "summary": "IO Interactive’s 007: First Light has officially been greenlit for a sequel that will build upon the original story of the first game.",
+      "image": "https://assets-prd.ignimgs.com/2026/05/24/007-first-light-1-1779638838516.png",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T14:00:00+00:00"
+    },
+    {
+      "title": "Avengers: Doomsday's Bizarre Steve Rogers Twist Explained",
+      "link": "https://www.ign.com/articles/avengers-doomsday-bizarre-steve-rogers-twist-explained",
+      "summary": "What the heck is going on with Steve Rogers at the end of Avengers: Doomsday? Here's how the next Avengers movie is going to adapt a very bizarre Marvel Comics storyline.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/07/avengers-doomsday-steve-rogers-and-thor-1796682130375.png",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T14:00:00+00:00"
+    },
+    {
+      "title": "'Competition Keeps You Sharp' — IO Interactive CEO Reacts to GTA 6's Game Awards Sweep",
+      "link": "https://www.ign.com/articles/competition-keeps-you-sharp-io-interactive-ceo-reacts-to-gta-6s-game-awards-sweep",
+      "summary": "The CEO of IO Interactive shared his thoughts on GTA 6's sweep at The Game Awards and how high the bar for gaming has gotten after the reveal of 007: First Light's sequel.",
+      "image": "https://assets-prd.ignimgs.com/2026/10/28/jason-and-lucia-01-1793212840753.jpg",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T14:00:00+00:00"
+    },
+    {
+      "title": "IO Interactive CEO Says ‘Zero AI’ Was Used in 007: First Light",
+      "link": "https://www.ign.com/articles/io-interactive-ceo-says-zero-ai-was-used-in-007-first-light",
+      "summary": "Hakan Abrak, CEO of IO Interactive, told us that 007: First Light was made without any AI whatsoever, though its potential for speeding up workflows is a source of constant conversation internally.",
+      "image": "https://assets-prd.ignimgs.com/2025/11/21/ss-a840c903dd0431a24509454787dcb0a565b56d31-1920x1080-1763729435847.jpg",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-18T14:00:00+00:00"
+    },
+    {
+      "title": "'It Could Be Cool' — IO Interactive CEO Isn't Ruling Out a Crossover Between Lara Croft and James Bond",
+      "link": "https://www.ign.com/articles/it-could-be-cool-io-interactive-ceo-isnt-ruling-out-a-crossover-between-lara-croft-and-james-bond",
+      "summary": "In an exclusive interview with IGN, IO Interactive CEO Hakan Abrak opened up about the possibility of a crossover between Lara Croft and James Bond, given Amazon’s involvement in both franchises.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/18/io-interactive-ceo-interview-lara-croft-james-bond-1797565647087.jpg",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
       "date": "2026-12-18T14:00:00+00:00"
     },
     {
@@ -1601,665 +2257,6 @@
         "nintendo"
       ],
       "date": "2026-12-17T14:00:16+00:00"
-    },
-    {
-      "title": "Avengers: Doomsday Post-Credits Scene Explained - Trying to Make Sense of What We Just Saw",
-      "link": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-red-hulk-dinosaur-explained",
-      "summary": "What the heck did I just witness in that Avengers: Doomsday post-credits scene!?",
-      "image": "https://assets-prd.ignimgs.com/2026/12/16/doomsday-post-credits-scene-thumb-1797456222085.jpg",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-17T14:00:00+00:00"
-    },
-    {
-      "title": "GTA 6 US Sales Performance Revealed, PS5 and Xbox Series X and S Boost Confirmed",
-      "link": "https://www.ign.com/articles/gta-6-us-sales-performance-revealed-ps5-and-xbox-series-x-and-s-boost-confirmed",
-      "summary": "GTA 6 is already the best-selling game ever in the US across both PlayStation 5 and Xbox Series X and S following its record-breaking November launch.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/17/vintage-vice-city-weapon-pattern-01-1797515495736.jpg",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [
-        "playstation",
-        "xbox",
-        "releases"
-      ],
-      "date": "2026-12-17T14:00:00+00:00"
-    },
-    {
-      "title": "Stage Fright, From the Overcooked Team, Is My New Favorite 2-Player-Mandatory Co-op Game | IGN Preview",
-      "link": "https://www.ign.com/articles/stage-fright-from-the-overcooked-team-is-my-new-favorite-2-player-mandatory-co-op-game-ign-preview",
-      "summary": "For the past year or so, my teenage daughter and I have been on a co-op kick together. We’ve run through all three of Hazelight’s co-op games, and we’re currently working our way through Reanimal. And now that I’ve had…",
-      "image": "https://assets-prd.ignimgs.com/2026/12/17/stagefright-1797474315345.jpg",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-17T14:00:00+00:00"
-    },
-    {
-      "title": "GTA 6 And Zelda Basically Carried The US Gaming Industry Through November",
-      "link": "https://www.gamespot.com/articles/gta-6-and-zelda-basically-carried-the-us-gaming-industry-through-november/",
-      "summary": "Grand Theft Auto 6 being the best-selling game of the year is news as surprising as finding out water is wet, but how big was it, exactly? According to new data from Circana's Mat Piscatella, GTA 6--and Nintendo's The…",
-      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Zelda_6ffbc0.jpg?w=300",
-      "source": "GameSpot",
-      "lang": "en",
-      "cats": [
-        "nintendo"
-      ],
-      "date": "2026-12-17T14:00:00+00:00"
-    },
-    {
-      "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
-      "link": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
-      "summary": "Grand Theft Auto 6 was not only the best-selling video in the US in November 2026 - and the best-selling title released in 2026 altogether - it also broke industry records by claiming the biggest video game launch in US…",
-      "image": "https://assetsio.gnwcdn.com/GTA-6-All-Points-Of-No-Return---Header.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source": "Eurogamer",
-      "lang": "en",
-      "cats": [
-        "releases"
-      ],
-      "date": "2026-12-17T14:00:00+00:00"
-    },
-    {
-      "title": "Hands On: 'Overcooked' Dev's Escape Room Puzzler Is Feeling Like Something Special",
-      "link": "https://www.nintendolife.com/previews/hands-on-overcooked-devs-escape-room-puzzler-is-feeling-like-something-special",
-      "summary": "Overlooked. Ever done an escape room? They’re good fun, and it’s nice to be able to spend some co-operative time with chums in order to best a real-world puzzle that makes you feel oh-so-clever once you’ve bested it.…",
-      "image": "https://images.nintendolife.com/2ec932a30f520/small.jpg",
-      "source": "Nintendo Life",
-      "lang": "en",
-      "cats": [
-        "nintendo"
-      ],
-      "date": "2026-12-17T14:00:00+00:00"
-    },
-    {
-      "title": "Feature: 50 Of The Best Discounted Games From Xbox's Countdown Sale 2026",
-      "link": "https://www.purexbox.com/features/50-of-the-best-discounted-games-from-xboxs-countdown-sale-2026",
-      "summary": "Over 4,000 discounted games! Xbox's Countdown Sale is live once again, with over 4,000 deals! This is Xbox's big final sale of the year, so, as is our duty, we've rummaged through an astonishing number of discounts to…",
-      "image": "https://images.purexbox.com/11538fecb671d/small.jpg",
-      "source": "Pure Xbox",
-      "lang": "en",
-      "cats": [
-        "xbox"
-      ],
-      "date": "2026-12-17T13:47:00+00:00"
-    },
-    {
-      "title": "Overwatch's ranked 6v6 role queue is proving to be a popular addition, as Aaron Keller reveals that 'around 15% of all play hours in Overwatch are now within this mode'",
-      "link": "https://www.pcgamer.com/games/fps/overwatchs-ranked-6v6-role-queue-is-proving-to-be-a-popular-addition-as-aaron-keller-reveals-that-around-15-percent-of-all-play-hours-in-overwatch-are-now-within-this-mode/",
-      "summary": "I am on record saying that I prefer 5v5 to 6v6 in Overwatch . It surprises me even still, but I just prefer the more structured fights that 5v5 offers and the fact that individual plays seem to matter more. This being…",
-      "image": "https://cdn.mos.cms.futurecdn.net/i27PyGR5WU687a7sDyMJq5-1920-80.jpg",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-17T13:33:34+00:00"
-    },
-    {
-      "title": "Creative Assembly finally give Total War: Warhammer 40,000's riskiest, sneakiest faction the Eldar a proper video showing",
-      "link": "https://www.rockpapershotgun.com/creative-assembly-finally-give-total-war-warhammer-40000s-riskiest-sneakiest-faction-the-eldar-a-proper-video-showing",
-      "summary": "Creative Assembly have given us our first proper look at Total War: Warhammer 40,000 's Eldar or *grits teeth* Aeldari faction, and to nobody's surprise, the elven coneheads are a bunch of vicious, slippery spooks -…",
-      "image": "https://assetsio.gnwcdn.com/total-war-warhammer-400000-aeldar.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source": "Rock Paper Shotgun",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-17T13:30:00+00:00"
-    },
-    {
-      "title": "GTA 6's Lucia Caminos shows us there is no one way to be Latina",
-      "link": "https://www.eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina",
-      "summary": "Lucia Caminos is the grand star of Grand Theft Auto 6 . Even when I'm not playing as her, she can't escape Jason Duval's – and, by proxy, my own – thoughts. In the early hours of the game I play as her partner Jason,…",
-      "image": "https://assetsio.gnwcdn.com/gta-6-tips-header.png?width=690&quality=85&format=jpg&auto=webp",
-      "source": "Eurogamer",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-17T13:29:40+00:00"
-    },
-    {
-      "title": "'Sit Tight for the Official PC Version' — Nexus Mods Calls for Patience as GTA 6 Mod Clips Go Viral Across Social Media",
-      "link": "https://www.ign.com/articles/nexus-mods-encourages-gta-6-pc-patience",
-      "summary": "Nexus Mods has encouraged users to wait for an official GTA 6 PC port instead of messing with unofficial AI-generated ports of Rockstar’s open-world crime-’em-up. The recommendation comes as clips of modded GTA 6…",
-      "image": "https://assets-prd.ignimgs.com/2026/12/17/vintage-vice-city-pack-exclusive-looks-04-1797513615540.jpg",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-17T13:25:05+00:00"
-    },
-    {
-      "title": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios sees leadership shake-up",
-      "link": "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
-      "summary": "CJ Cowan, a Bungie veteran, and key figure in Halo history, has joined the Methodical Games team as narrative design director on its as-yet-unrevealed Halo game. Cowan is a 13-year veteran of Bungie: he initially joined…",
-      "image": "https://assetsio.gnwcdn.com/Halo-2-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source": "Eurogamer",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-17T13:16:30+00:00"
-    },
-    {
-      "title": "Another Lies of P Sequel Trademark Hints at Setting, Protagonist",
-      "link": "https://www.pushsquare.com/news/2026/12/another-lies-of-p-sequel-trademark-hints-at-setting-protagonist",
-      "summary": "Beware of spoilers inside. If the final cutscene tease and a previous trademark didn't convince you the sequel to Lies of P will be themed around The Wizard of Oz , then here's yet more evidence: a second trademark has…",
-      "image": "https://images.pushsquare.com/a603a6a896aee/small.jpg",
-      "source": "Push Square",
-      "lang": "en",
-      "cats": [
-        "playstation"
-      ],
-      "date": "2026-12-17T13:15:00+00:00"
-    },
-    {
-      "title": "Tabletop Simulator Just Went From 'Very Positive' To 'Overwhelmingly Negative' Steam Reviews — Here's Why",
-      "link": "https://www.ign.com/articles/tabletop-simulator-controversy-review-bombing-ai-allegations",
-      "summary": "Tabletop Simulator is the latest game to be accused of using AI, and has been review bombed into 'overwhelmingly negative' reviews on Steam.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/17/tabletop-simulator-1797511545714.jpg",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-17T13:10:19+00:00"
-    },
-    {
-      "title": "La premiere de Harry Potter en Londres triunfa y el nuevo Snape se lleva el mayor aplauso de la noche",
-      "link": "https://areajugones.sport.es/series/la-premiere-de-harry-potter-en-londres-triunfa-y-el-nuevo-snape-se-lleva-el-mayor-aplauso-de-la-noche/",
-      "summary": "Se me pone la piel de gallina solo de pensar que estamos a unos días de volver a Hogwarts. Lo que hemos ido descubriendo de la producción transmite unas ganas de cuidar este mundo que hacen difícil contener la ilusión.…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/premiere-harry-potterportada-1024x576.webp",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [],
-      "date": "2026-12-17T13:02:50+00:00"
-    },
-    {
-      "title": "Marathon Is Getting A Free Version, Which Seems Like A Pretty Good Idea",
-      "link": "https://www.gamespot.com/articles/marathon-is-getting-a-free-version-which-seems-like-a-pretty-good-idea/",
-      "summary": "Bungie is gearing up to give Marathon a big push next year, and to entice even more people to Tau Ceti IV, the developer has announced a \"free\" starter edition of its extraction shooter launching in March. This comes…",
-      "image": "https://www.gamespot.com/wp-content/uploads/2026/09/Marathon-runner.jpg?w=300",
-      "source": "GameSpot",
-      "lang": "en",
-      "cats": [
-        "releases"
-      ],
-      "date": "2026-12-17T12:57:08+00:00"
-    },
-    {
-      "title": "Marathon's getting a free starter edition next year, as Bungie continue trying to make it easier to get your mates into running",
-      "link": "https://www.rockpapershotgun.com/marathons-getting-a-free-starter-edition-next-year-as-bungie-continue-trying-to-make-it-easier-to-get-your-mates-into-running",
-      "summary": "Marathon will be getting a trimmed back free version in March 2027, as Bungie carry on trying to juice up its player numbers by making the shooter a more attractive proposition for groups of friends. March'll generally…",
-      "image": "https://assetsio.gnwcdn.com/marathon-free-starter-edition-01.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source": "Rock Paper Shotgun",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-17T12:49:50+00:00"
-    },
-    {
-      "title": "TikTok Fined $2 Billion and Ordered to Remove 'Addictive Features' Such as Infinite Scroll in the EU",
-      "link": "https://www.ign.com/articles/tiktok-fined-2-billion-and-ordered-to-remove-addictive-features-such-as-infinite-scroll-in-the-eu",
-      "summary": "TikTok has been slapped with an enormous €1.91 billion (approx. $2 billion) fine and ordered to remove “addictive features” in the European Union.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/17/gettyimages-2306384243-1797511410639.jpg",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-17T12:46:20+00:00"
-    },
-    {
-      "title": "The Witcher 4 incluirá un detalle que Andrzej Sapkowski, autor de los libros, rechaza: \"Es un concepto incorrecto narrativamente\"",
-      "link": "https://areajugones.sport.es/videojuegos/the-witcher-4-incluira-un-detalle-que-andrzej-sapkowski-autor-de-los-libros-rechaza-es-un-concepto-incorrecto-narrativamente/",
-      "summary": "Con el lanzamiento de GTA VI este pasado mes de noviembre, el siguiente en la lista de los juegos más esperados es sin duda alguna The Witcher 4. Más de 10 años han pasado desde la tercera entrega de la saga de CD…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/the-witcher-4-1-1024x576.png",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [
-        "releases"
-      ],
-      "date": "2026-12-17T12:46:10+00:00"
-    },
-    {
-      "title": "It’s not just you, some Windows updates are getting to 99% and failing this month",
-      "link": "https://www.pcgamer.com/software/windows/its-not-just-you-some-windows-updates-are-getting-to-99-percent-and-failing-this-month/",
-      "summary": "Ah, a classic problem. You've been sat for fifteen minutes waiting for your Windows update to go through; you just want to boot up Path of Exile 2 , but the update has taken you by surprise. It's mere minutes away, and…",
-      "image": "https://cdn.mos.cms.futurecdn.net/zyVbUadgdCMF66LuN3cMge-1920-80.jpg",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-17T12:43:33+00:00"
-    },
-    {
-      "title": "Hinterland just released the first gameplay footage of The Long Dark 2, and building a fire looks so complicated that I'm definitely going to freeze to death",
-      "link": "https://www.pcgamer.com/games/survival-crafting/hinterland-just-released-the-first-gameplay-footage-of-the-long-dark-2-and-building-a-fire-looks-so-complicated-that-im-definitely-going-to-freeze-to-death/",
-      "summary": "Three years on since it announced Blackfrost: The Long Dark 2 , Hinterland Studio has finally shown off an extended chunk of gameplay for its highly anticipated survival sequel. Echoing how the original game was…",
-      "image": "https://cdn.mos.cms.futurecdn.net/tZV9pWJmDPWcQTbL6fZ9f9-1920-80.jpg",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-17T12:41:30+00:00"
-    },
-    {
-      "title": "After being snubbed in The Witcher 3, CD Projekt Red is doing Iorveth justice and making him a key character in The Witcher 4",
-      "link": "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red",
-      "summary": "Aside from Lady Gaga's reveal as Orellia , arguably the biggest The Witcher 4 news from The Game Awards 2026 was the return of Iorveth (Iorweth), the Elven rebel who played a major role in The Witcher 2: Assassins of…",
-      "image": "https://assetsio.gnwcdn.com/Iorveth-witcher-4.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source": "Eurogamer",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-17T12:39:30+00:00"
-    },
-    {
-      "title": "Un jugador completa GTA VI en solo 21 horas, pero para lograrlo ha tenido que hacer algunos sacrificios",
-      "link": "https://areajugones.sport.es/videojuegos/un-jugador-completa-gta-vi-en-solo-21-horas-pero-para-lograrlo-ha-tenido-que-hacer-algunos-sacrificios/",
-      "summary": "GTA VI es un juego que fácilmente se va hasta las 100 horas, puede que más dependiendo de cuánto tiempo decida invertir cada jugador en las muchísimas actividades y misiones secundarias de la obra de Rockstar. Pero…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/gta-vi-speedrun-1-1024x577.jpg",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [],
-      "date": "2026-12-17T12:37:58+00:00"
-    },
-    {
-      "title": "Microsoft says Edge saved 17.5 trillion MB of memory in 2026 thanks to its sleeping tabs feature, which I guess makes it some kind of RAM crisis hero",
-      "link": "https://www.pcgamer.com/software/browsers/microsoft-says-edge-saved-17-5-trillion-mb-of-memory-in-2026-thanks-to-its-sleeping-tabs-feature-which-i-guess-makes-it-some-kind-of-ram-crisis-hero/",
-      "summary": "Microsoft has announced improvements to the \"sleeping tabs\" feature in its Edge browser, which pauses inactive background tabs to save memory. As part of Microsoft Edge 152, inactive tabs will now go to sleep after 15…",
-      "image": "https://cdn.mos.cms.futurecdn.net/CxeZk2jeYfbHwQLU2fxnPJ-1920-80.jpg",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-17T12:32:02+00:00"
-    },
-    {
-      "title": "The Long Dark 2's new fire system is a cut above most survival games, and I already adore it even though it's going to get me killed",
-      "link": "https://www.rockpapershotgun.com/the-long-dark-2s-new-fire-system-is-a-cut-above-most-survival-games-and-i-already-adore-it-even-though-its-going-to-get-me-killed",
-      "summary": "The Long Dark developers Hinterland have released the first chunky in-game footage of their survival sim sequel, Blackfrost: The Long Dark 2. Echoing the original game's mood-establishing Kickstarter videos, the new 20…",
-      "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-17-114459.png?width=690&quality=85&format=jpg&auto=webp",
-      "source": "Rock Paper Shotgun",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-17T12:30:00+00:00"
-    },
-    {
-      "title": "Matthew Mercer created Julian as his D&D character for Critical Role because he 'quickly realized we needed a sh*t-stirrer'",
-      "link": "https://www.pcgamer.com/movies-tv/matthew-mercer-created-julian-as-his-d-and-d-character-for-critical-role-because-he-quickly-realized-we-needed-a-sh-t-stirrer/",
-      "summary": "Critical Role 's fourth campaign is now in full swing—and we've had a lot of time to get to know its cast of characters. And boy, is it a big cast, a 13-player strong West Marches-style table packed to the edges with…",
-      "image": "https://cdn.mos.cms.futurecdn.net/NRoewByRjjN64ZrKBZqmrH-1920-80.png",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-17T12:29:58+00:00"
-    },
-    {
-      "title": "Dirigió The Witcher 3, acaba de ganar el premio a mejor RPG del año y ahora tendrá que competir contra The Witcher 4",
-      "link": "https://areajugones.sport.es/videojuegos/dirigio-the-witcher-3-acaba-de-ganar-el-premio-a-mejor-rpg-del-ano-y-ahora-tendra-que-competir-contra-the-witcher-4/",
-      "summary": "Si echamos la vista atrás al momento en el que se anunció The Blood of Dawnwalker, uno de los principales motivos por los que llamó tanto la atención de la comunidad fue el hecho de que detrás de su desarrollo había…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/witcher-4-the-blood-of-dawnwalker-1024x576.jpg",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [],
-      "date": "2026-12-17T12:04:47+00:00"
-    },
-    {
-      "title": "Nothing in 2026 reignited my appreciation for play like the train acrobatics of Denshattack",
-      "link": "https://www.rockpapershotgun.com/nothing-in-2026-reignited-my-appreciation-for-play-like-the-train-acrobatics-of-denshattack",
-      "summary": "This next door slides open sideways, perfectly timed to the second and with a strangely keen, almost affectionate sense of mechanical fidelity. Truly, this is a place for those who appreciate a good Limited Express. You…",
-      "image": "https://assetsio.gnwcdn.com/Denshattack-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source": "Rock Paper Shotgun",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-17T12:00:10+00:00"
-    },
-    {
-      "title": "The Next New Entry In The Trails Series Launches On Switch 2 In 2027",
-      "link": "https://www.nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027",
-      "summary": "Worldwide release unconfirmed yet. Falcom's annual shareholder meeting brought about a bounty of announcements for Trails fans, with the headliner being the reveal of the 14th game in the series. The Legend of Heroes:…",
-      "image": "https://images.nintendolife.com/52996317879f3/small.jpg",
-      "source": "Nintendo Life",
-      "lang": "en",
-      "cats": [
-        "nintendo",
-        "releases"
-      ],
-      "date": "2026-12-17T12:00:00+00:00"
-    },
-    {
-      "title": "Trails beyond the Horizon 2 Plus Sky 3rd, Zero, and Azure Remakes Announced in Massive Moment for JRPG Series",
-      "link": "https://www.pushsquare.com/news/2026/12/trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-remakes-announced-in-massive-moment-for-jrpg-series",
-      "summary": "Falcom's on fire. Christmas has come early for Trails fans, as Falcom absolutely packed its annual shareholders meeting with big announcements. The developer confirmed that it has not one, not two, not three , but four…",
-      "image": "https://images.pushsquare.com/e5ef46e918bd5/small.jpg",
-      "source": "Push Square",
-      "lang": "en",
-      "cats": [
-        "playstation"
-      ],
-      "date": "2026-12-17T12:00:00+00:00"
-    },
-    {
-      "title": "Free Play Days: Try These Xbox Games For Free (December 17-20)",
-      "link": "https://www.purexbox.com/news/2026/12/free-play-days-try-these-xbox-games-for-free-december-17-20",
-      "summary": "UPDATE: Eight more games added to round off this week's lineup! Welcome back to your Thursday roundup of Xbox Free Play Days titles! Well, well, well, it looks like a pretty good week so far! Thanks to some sleuthing…",
-      "image": "https://images.purexbox.com/0284c58a226e1/small.jpg",
-      "source": "Pure Xbox",
-      "lang": "en",
-      "cats": [
-        "xbox"
-      ],
-      "date": "2026-12-17T12:00:00+00:00"
-    },
-    {
-      "title": "Los 80 desafíos de GTA VI: cuáles son, los 70 que necesitas para el platino y los 10 que puedes saltarte",
-      "link": "https://areajugones.sport.es/videojuegos/los-80-desafios-de-gta-vi-cuales-son-los-70-que-necesitas-para-el-platino-y-los-10-que-puedes-saltarte/",
-      "summary": "GTA VI esconde 80 desafíos repartidos en ocho categorías de diez. No hace falta desbloquearlos: están todos activos desde la primera hora y se consultan en Progreso, Desafíos, donde los completados llevan una marca.…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/guia-gtavi-desafios-1024x576.jpg",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [],
-      "date": "2026-12-17T11:56:22+00:00"
-    },
-    {
-      "title": "Narnia: The Magician's Nephew Director Greta Gerwig Says Meryl Streep's Aslan Voice Is 'Just Her' and 'Not Treated,' as Fan Backlash Kicks In",
-      "link": "https://www.ign.com/articles/narnia-the-magicians-nephew-director-greta-gerwig-says-meryl-streeps-aslan-voice-is-just-her-and-not-treated-as-fan-backlash-kicks-in",
-      "summary": "Netflix revealed Meryl Streep’s Aslan voice for Narnia: The Magician’s Nephew for the first time this week, and it’s fair to say fans remain unconvinced that it’s the right fit.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/17/narnia-1797508311896.png",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-17T11:53:22+00:00"
-    },
-    {
-      "title": "El mundo abierto más gamberro que se atrevió a competir con GTA cuesta ahora menos de 3 euros en PS Store",
-      "link": "https://areajugones.sport.es/videojuegos/el-mundo-abierto-mas-gamberro-que-se-atrevio-a-competir-con-gta-cuesta-ahora-menos-de-3-euros-en-ps-store/",
-      "summary": "Ahora que llevamos prácticamente un mes disfrutando de GTA VI, creo que es un buen momento para recordar que hubo una época en la que a la saga de Rockstar le salían competidores hasta debajo de las piedras. Muchos de…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2023/10/ps-store-oferta-5-euros-1024x576.jpg",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [],
-      "date": "2026-12-17T11:41:07+00:00"
-    },
-    {
-      "title": "Gigabyte is teasing a new 'ultra-thin' Nova Lake gaming laptop, but the AI marketing is putting me off",
-      "link": "https://www.pcgamer.com/hardware/gaming-laptops/gigabyte-is-teasing-a-new-ultra-thin-nova-lake-gaming-laptop-but-the-ai-marketing-is-putting-me-off/",
-      "summary": "Aorus, Gigabyte's high-end gaming hardware lineup, is currently teasing a new \"ultra-thin\" gaming laptop that is to be unveiled at CES at the start of January 2027 ( via TechPowerUp ). The new lappy will feature a Core…",
-      "image": "https://cdn.mos.cms.futurecdn.net/pziH88Q2QG9gconcK6pgq3-1920-80.jpg",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-17T11:34:29+00:00"
-    },
-    {
-      "title": "Over 160 devs at Hardspace: Shipbreaker makers Blackbird Interactive unionise to \"solidify and protect\" the studio's \"employee first ideals\"",
-      "link": "https://www.rockpapershotgun.com/over-160-devs-at-hardspace-shipbreaker-makers-blackbird-interactive-unionise-to-solidify-and-protect-the-studios-employee-first-ideals",
-      "summary": "More than 160 workers at Hardspace: Shipbreaker studio Blackbird Interactive have unionised with the CWA (Communications Workers of America) Canada, in a move the staff have outlined is largely about ensuring the…",
-      "image": "https://assetsio.gnwcdn.com/hardspace-shipbreaker-blackbird-take-full-ownership-01.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source": "Rock Paper Shotgun",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-17T11:31:20+00:00"
-    },
-    {
-      "title": "GTA 6 Peggy Actor Steals Her Own Mobility Scooter and Gets Scared by an Iguana",
-      "link": "https://www.ign.com/articles/gta-6-peggy-actor-steals-her-own-mobility-scooter",
-      "summary": "Cheryl Stern, the actor behind Peggy in GTA 6, has shared a clip of herself playing the game. In the clip, she found the side mission involving her and laughed while robbing her character’s mobility scooter.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/17/peggy-gta-6-1797506124616.png",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-17T11:19:38+00:00"
-    },
-    {
-      "title": "¿No recuerdas qué pasó en Loki? Todo lo que necesitas saber de la serie antes de 'Vengadores: Doomsday'",
-      "link": "https://areajugones.sport.es/series/no-recuerdas-que-paso-en-loki-todo-lo-que-necesitas-saber-de-la-serie-antes-de-vengadores-doomsday/",
-      "summary": "Después de siete años de espera, hoy llega el estreno de una nueva película de Los Vengadores. En 2022, Marvel Studios anunció 'Vengadores: La Dinastía de Kang' y 'Vengadores: Secret Warts' como conclusión a la Fase 6 y…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/todo-lo-que-necesitas-saber-de-loki-antes-de-vengadores-doomsday-1024x576.png",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [],
-      "date": "2026-12-17T11:16:47+00:00"
-    },
-    {
-      "title": "ReVamp Lets You Rule As Dracula On Switch 2, Full Physical Release Confirmed",
-      "link": "https://www.nintendolife.com/news/2026/12/revamp-lets-you-rule-as-dracula-on-switch-2-full-physical-release-confirmed",
-      "summary": "A reverse Castlevania? If you haven't heard of ReVamp yet, listen up, because it looks awesome . Launching on both Switch 1 and 2 in Spring 2027 , it's a kind of reverse Castlevania in which you take on the role of…",
-      "image": "https://images.nintendolife.com/eb32095e63b5e/small.jpg",
-      "source": "Nintendo Life",
-      "lang": "en",
-      "cats": [
-        "nintendo",
-        "releases"
-      ],
-      "date": "2026-12-17T11:15:00+00:00"
-    },
-    {
-      "title": "GameMaker announces layoffs as it says it needs 'to change our business model and restructure the company'",
-      "link": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/",
-      "summary": "GameMaker is laying off a number of staff as it restructures the company for a \"more sustainable future.\" Russel Kay, Head of GameMaker and senior product director at developer YoYoGames' parent company Opera, announced…",
-      "image": "https://cdn.mos.cms.futurecdn.net/9fdcac4b56f642b31b2b4cb17fdd63f6-1920-80.jpg",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-17T11:04:09+00:00"
-    },
-    {
-      "title": "11 Xbox Games Are Releasing Today, Plus The Final Additions To Xbox Game Pass in 2026 (December 17)",
-      "link": "https://www.purexbox.com/news/2026/12/11-xbox-games-are-releasing-today-plus-the-final-additions-to-xbox-game-pass-in-2026-december-17",
-      "summary": "Microsoft also adds Six DLCs to Xbox Game Pass. Welcome back to your daily roundup of all new games releasing on Xbox! Today we've got a whole host of Xbox Game Pass additions. First up is Echo Generation 2 , which is…",
-      "image": "https://images.purexbox.com/3bfc6eec7517a/small.jpg",
-      "source": "Pure Xbox",
-      "lang": "en",
-      "cats": [
-        "xbox"
-      ],
-      "date": "2026-12-17T11:01:00+00:00"
-    },
-    {
-      "title": "New indie FPS Standard Procedures combines the grit of Rainbow Six with the physics-driven silliness of Big Walk",
-      "link": "https://www.rockpapershotgun.com/new-indie-fps-standard-procedures-combines-the-grit-of-rainbow-six-with-the-physics-driven-silliness-of-big-walk",
-      "summary": "I remember the first time I realised I could dual-wield claw hammers in Standard Procedures. \"HOO BOY,\" I bellowed, extending my fists and swinging them in wobbly figures of eight. \"NOW WE'RE COOKING WITH CHARCOAL.\" I…",
-      "image": "https://assetsio.gnwcdn.com/standard-procedures.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source": "Rock Paper Shotgun",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-17T11:00:00+00:00"
-    },
-    {
-      "title": "Denis Villeneuve Explains Why Robert Pattinson Is His Perfect Bond",
-      "link": "https://www.ign.com/articles/why-robert-pattinson-is-james-bond-denis-villeneuve",
-      "summary": "The next James Bond director, Denis Villeneuve, says that he wanted Robert Pattinson to play the lead because he's \"like a wild animal.\"",
-      "image": "https://assets-prd.ignimgs.com/2026/11/17/robert-pattinson-bond-1794872211564-1794954686723.png",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-17T10:56:04+00:00"
-    },
-    {
-      "title": "Los 19 vehículos gratis escondidos en los contenedores SCOOP de GTA VI y dónde está cada uno",
-      "link": "https://areajugones.sport.es/videojuegos/los-19-vehiculos-gratis-escondidos-en-los-contenedores-scoop-de-gta-vi-y-donde-esta-cada-uno/",
-      "summary": "Por Leonida hay repartidos más de 380 contenedores amarillos SCOOP, y la inmensa mayoría guarda joyas, droga, chocolatinas o directamente nada. Pero diecisiete esconden un vehículo único, con mejoras y pinturas que no…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/guia-gtavi-scoop-1024x576.jpg",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [],
-      "date": "2026-12-17T10:52:16+00:00"
-    },
-    {
-      "title": "Makoto Shinkai presenta su nueva película: Window between us apunta a ser distinta a sus anteriores obras",
-      "link": "https://areajugones.sport.es/anime/makoto-shinkai-presenta-su-nueva-pelicula-window-between-us-apunta-a-ser-distinta-a-sus-anteriores-obras/",
-      "summary": "Por fin Makoto Shinkai ha anunciado su próxima película. El título del largometraje es 'Window between us', y se estrenará en Japón en 2027. Por ahora no tenemos ninguna ventana para su estreno en occidente, pero sí…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/window-between-us-1024x576.png",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [],
-      "date": "2026-12-17T10:52:06+00:00"
-    },
-    {
-      "title": "Dune: Parte Tres llega a un videojuego con más de 770 millones de descargas: así es su colaboración con Lords Mobile",
-      "link": "https://areajugones.sport.es/videojuegos/dune-parte-tres-llega-a-un-videojuego-con-mas-de-770-millones-de-descargas-asi-es-su-colaboracion-con-lords-mobile/",
-      "summary": "Dune: Parte Tres se estrena este viernes, 18 de diciembre, en los cines de todo el mundo. Y para celebrar un momento tan especial como este se ha anunciado una colaboración espectacular: Lords Mobile, un título que…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/lords-mobile-x-dune-1-1-1024x576.jpg",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [
-        "mobile"
-      ],
-      "date": "2026-12-17T10:47:23+00:00"
-    },
-    {
-      "title": "Avengers: Secret Wars Reportedly Secures Imax Exclusivity for December 2027",
-      "link": "https://www.ign.com/articles/avengers-secret-wars-reportedly-secures-imax-exclusivity-for-december-2027",
-      "summary": "Dune: Part 3 has Imax exclusivity ahead of Avengers: Doomsday in this week’s box office bonanza, but it sounds like it will be different when Avengers: Secret Wars goes up against The Lord of the Rings The Hunt for…",
-      "image": "https://assets-prd.ignimgs.com/2026/12/17/gettyimages-2163996735-1797504215988.jpg",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-17T10:43:59+00:00"
-    },
-    {
-      "title": "World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them",
-      "link": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed",
-      "summary": "World of Warcraft: Forever's developers have introduced widespread nerfs across its new raids: the Barrow Deeps and Hyjal Summit. All bosses have had their health and damage dropped by double-digit percentages, as the…",
-      "image": "https://assetsio.gnwcdn.com/world-of-warcraft-forever-dwarf-shaman-jpg.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source": "Eurogamer",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-17T10:38:40+00:00"
-    },
-    {
-      "title": "Avoid sloppy unofficial GTA 6 ports, Nexus Mods advise those keen to add their own twists to Rockstar's crimsim as foundations for modding the real deal are laid",
-      "link": "https://www.rockpapershotgun.com/avoid-sloppy-unofficial-gta-6-ports-nexus-mods-advise-those-keen-to-add-their-own-twists-to-rockstars-crimsim-as-foundations-for-modding-the-real-deal-are-laid",
-      "summary": "Nexus Mods have pulled the cover off the page where works for GTA 6 will pile up on their site once its PC port arrives. Said official port remains dateless as of now, so I could very easily make the same joke I did…",
-      "image": "https://assetsio.gnwcdn.com/Jason_and_Lucia_10.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source": "Rock Paper Shotgun",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-17T10:26:00+00:00"
-    },
-    {
-      "title": "The Next Two 'Trails' Remakes Have Been Announced",
-      "link": "https://www.nintendolife.com/news/2026/12/the-next-two-trails-remakes-have-been-announced",
-      "summary": "Falcom punch. At its recent shareholder meeting, Falcom president Toshihiro Kondo confirmed that the studio's 'Trails' remake series is being treated to another two entries (thanks, Gematsu ). The Legend of Heroes:…",
-      "image": "https://images.nintendolife.com/6d3dbaecebae9/small.jpg",
-      "source": "Nintendo Life",
-      "lang": "en",
-      "cats": [
-        "nintendo"
-      ],
-      "date": "2026-12-17T10:15:00+00:00"
-    },
-    {
-      "title": "Genshin Impact pone fin a seis años de historia y desata la polémica entre sus jugadores: ¿ha merecido la pena la espera?",
-      "link": "https://areajugones.sport.es/videojuegos/genshin-impact-pone-fin-a-seis-anos-de-historia-y-desata-la-polemica-entre-sus-jugadores-ha-merecido-la-pena-la-espera/",
-      "summary": "Han pasado seis años desde que Genshin Impact inició un arco narrativo que millones de jugadores han seguido durante todo este tiempo. Seis años en los que se han lanzado decenas de personajes, eventos y en los que el…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/genshin-impact-final-de-la-historia-1024x576.jpg",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [],
-      "date": "2026-12-17T10:05:55+00:00"
-    },
-    {
-      "title": "Exclusive: First Look at the New Squirtle, Wartortle, and Blastoise Cards in Pokémon TCG’s Flowing Fists Expansion",
-      "link": "https://www.ign.com/articles/pokemon-tcg-flowing-fists-squirtle-wartortle-blastoise-card-reveal",
-      "summary": "Get an exclusive first look at the English Squirtle, Wartortle, and Blastoise cards from the Pokémon TCG Flowing Fists expansion, including Blastoise’s new Gushing Pump ability ahead of its February 2027 launch.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/16/pokemon-flowing-fists-1797455864026.png",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [
-        "nintendo",
-        "releases"
-      ],
-      "date": "2026-12-17T10:03:47+00:00"
-    },
-    {
-      "title": "Vengadores: Doomsday y su conexión con el anime: 17 personajes como Eren y Gojo comparten voz con héroes de Marvel",
-      "link": "https://areajugones.sport.es/anime/vengadores-doomsday-reunira-las-voces-de-muchos-personajes-de-anime-en-japon-eren-shikamaru-y-mas/",
-      "summary": "La película 'Vengadores: Doomsday' ya se ha estrenado en España, y no somos pocos los que vamos a ir estos días al cine a disfrutar de la mayor reunión de superhéroes de la historia. No obstante, en el País del Sol…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/11/vengadores-doomsday-personajes-de-anime-1024x576.png",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [],
-      "date": "2026-12-17T10:01:56+00:00"
-    },
-    {
-      "title": "PS Plus enero 2027: Estos son los juegos que entran en nuestras predicciones",
-      "link": "https://areajugones.sport.es/videojuegos/ps-plus-enero-2027-estos-son-los-juegos-que-entran-en-nuestras-predicciones/",
-      "summary": "Pues ya os adelanto que va a ser bastante fácil superar el número de aciertos que tuve en mis predicciones de PS Plus de diciembre. Básicamente, porque no acerté ni uno. Aunque también os digo que, teniendo en cuenta…",
-      "image": "https://www.youtube.com/embed/FIAiUWhxmrs",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [],
-      "date": "2026-12-17T09:55:48+00:00"
-    },
-    {
-      "title": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027",
-      "link": "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details",
-      "summary": "Vampire Survivors is embarking on the path to end its years of support, starting with one final expansion called Final Update. This is actually not the last piece of content in development for the roguelite…",
-      "image": "https://assetsio.gnwcdn.com/vampire-survivors-final-update-trailer-grab-2.jpeg?width=690&quality=85&format=jpg&auto=webp",
-      "source": "Eurogamer",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-17T09:48:30+00:00"
-    },
-    {
-      "title": "'Form your own opinions. Get angry. Argue. Take ownership' — Joe Russo Issues Statement as Avengers: Doomsday Officially Becomes Worst-Rated MCU Movie",
-      "link": "https://www.ign.com/articles/form-your-own-opinions-get-angry-argue-take-ownership-joe-russo-issues-statement-as-avengers-doomsday-officially-becomes-worst-rated-mcu-movie",
-      "summary": "Avengers: Doomsday co-director Joe Russo has issued a statement to fans amid a disastrous critical response that has seen the superhero sequel become the lowest-rated MCU movie ever.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/17/russo-1797500391204.jpg",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-17T09:40:01+00:00"
-    },
-    {
-      "title": "Hideo Kojima asegura que su título de terror, OD, avanza a muy buen ritmo: \"Estamos entrando en la fase de refinamiento del juego\"",
-      "link": "https://areajugones.sport.es/videojuegos/hideo-kojima-asegura-que-su-titulo-de-terror-od-avanza-a-muy-buen-ritmo-estamos-entrando-en-la-fase-de-refinamiento-del-juego/",
-      "summary": "La reciente gala de The Game Awards 2026 celebrada este pasado 10 de diciembre, nos dejó con un gran número de anuncios, presentaciones y sorpresas que consiguieron escapar de todo rumor y filtración. Aún así, seguro…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/hideo-kojima-od-1-1024x576.png",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [],
-      "date": "2026-12-17T09:34:39+00:00"
-    },
-    {
-      "title": "Dune: Parte Tres es la más oscura de la trilogía por un detalle terrorífico: qué es un bailacaras y por qué Robert Pattinson lo cambia todo",
-      "link": "https://areajugones.sport.es/cine/dune-parte-tres-es-la-mas-oscura-de-la-trilogia-por-un-detalle-terrorifico-que-es-un-bailacaras-y-por-que-robert-pattinson-lo-cambia-todo/",
-      "summary": "En Dune: Parte Tres, el mayor peligro para Paul Atreides ya no procede necesariamente de un ejército enemigo. Puede estar sentado frente a él, utilizando el rostro de alguien en quien confía. Denis Villeneuve introduce…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/dune-parte-tres-1-1024x576.jpg",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [],
-      "date": "2026-12-17T09:30:10+00:00"
-    },
-    {
-      "title": "De GTA Online a Fortnite: 10 videojuegos que celebran la Navidad con regalos gratis",
-      "link": "https://areajugones.sport.es/videojuegos/videojuegos-regalos-gratis-navidad-2026/",
-      "summary": "La Navidad ya ha llegado a muchos videojuegos, y con ella una de las tradiciones favoritas de los jugadores: conseguir contenido gratuito simplemente por iniciar sesión, completar desafíos o participar en eventos…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/navidad-1024x575.png",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [],
-      "date": "2026-12-17T09:12:41+00:00"
     }
   ]
 }
