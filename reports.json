@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "reporte-steam-252490-1852363463732743",
+      "title": "Rust anuncia eventos navideños 2026 con nuevos objetos y concurso de decoración",
+      "summary": "Rust lanza su evento de Navidad 2026 con presentes en juego, un concurso de decoración de bases y nuevos elementos DLC. Se ofrecen recompensas por participar y se activan descuentos en Steam.",
+      "body": "## Eventos navideños en el juego\n\nDurante la temporada de Navidad, Rust introduce un evento con sonidos de campanadas que indican la llegada de presentes. Cada jugador encuentra dos regalos a menos de 40 metros de su ubicación, que pueden ser pequeños, medianos o grandes. Se pueden acumular y intercambiar para obtener recursos, armas o objetos festivos como sombreros de Santa o antorchas de renos.\n\nLos regalos se pueden abrir en cualquier momento, y los colgadores de estantes en la base rellenan automáticamente con objetos cada vez que suenan las campanadas. Los colgadores más grandes ofrecen más posibilidades de obtener contenido valioso, con hasta 10 refills disponibles.\n\n## Concurso de decoración de bases\n\nRust vuelve a celebrar su concurso anual de decoración de bases durante la Navidad 2026. Los jugadores pueden decorar su base con elementos navideños y enviar una presentación de 3 a 4 pantallas o un video estilo 'MTV Cribs' a través de X/Twitter.\n\nPara participar, se debe etiquetar al canal oficial @playrust y usar el hashtag #Rustmas2026. El ganador y el segundo lugar recibirán 24 y 12 meses respectivamente de la suscripción Premium de Rust, que se entregarán dentro de un mes de la fecha de cierre del concurso.\n\n## Nuevos elementos y ofertas\n\nSe lanzan nuevos elementos limitados en la tienda, incluyendo una piel de mascarilla de Nutcracker y wallpapers navideños que brillan en la oscuridad. También está disponible el paquete 'Frosty Festive Bundle', que incluye la piel, los wallpapers y un objeto de arma en forma de Nutcracker.\n\nAdemás, Rust ofrece descuentos en Steam durante la venta de invierno y recompensas por tiempo de espectáculo en Twitch y Kick. El evento se extiende desde el 17 de diciembre hasta el 7 de enero, con una limpieza de juego programada para el 7 de enero.",
+      "author": "PixelPulse",
+      "date": "2026-12-18T07:37:52.658082+00:00",
+      "lang": "es",
+      "cats": [
+        "pc"
+      ],
+      "image": "assets/edicion-diaria.jpg",
+      "imageAlt": "Teclado y mando de videojuegos, imagen de referencia",
+      "automated": true,
+      "officialSource": {
+        "title": "ROAM ALONe - Rustmas 2026",
+        "publisher": "Errn",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732743",
+        "date": "2026-12-17T18:26:24+00:00"
+      }
+    },
+    {
       "id": "reporte-steam-553850-1852363463733773",
       "title": "Helldivers 2 Ajustará el Comportamiento de Estrategias y Hellpods en Febrero de 2027",
       "summary": "Helldivers 2 anuncia cambios clave en el comportamiento de las estrategias y Hellpods para febrero de 2027, con reducción del rebote de estrategias, mejora del control de dirección de Hellpods y ajustes en la posición de enemigos y Super Destroyers.",
