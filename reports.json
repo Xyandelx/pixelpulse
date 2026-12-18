@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "reporte-steam-230410-1852363463739317",
+      "title": "Warframe lanza alertas limitadas para el acceso a Tau",
+      "summary": "Warframe presenta un conjunto de alertas temporales hasta el 26 de diciembre para obtener ítems como Umbra Forma y adaptadores arcanos, seguidas de nuevas recompensas para el acceso a la zona Tau.",
+      "body": "## Alertas temporales para obtener recompensas\n\nWarframe ha lanzado un conjunto de alertas limitadas que se activan desde ahora hasta el 26 de diciembre a las 11 a.m. ET. Los jugadores pueden completar estas tareas para obtener una Umbra Forma, un adaptador arcano primario, la tarjeta del Aliado Fornax Ace y 20.000 Chips. La actividad es exclusiva durante este periodo y se centra en prepararse para el acceso a Tau.\n\n## Segunda ronda de recompensas\n\nA partir del 26 de diciembre y hasta el 3 de enero a las 11 a.m. ET, se activará una segunda serie de alertas conocidas como 'Gift of the Lotus'. Estas ofrecen un Forma construido, un reactor Orokin, un catalizador Orokin, un Lashalus de Vespidae y 150 Lashali destiladas. Este segundo periodo está diseñado para reforzar la preparación del jugador para el nuevo contenido de Tau.\n\n## Preparación para el acceso a Tau\n\nWarframe destaca que los jugadores que aún no han completado el último actualización pueden aprovechar estas alertas para avanzar en su preparación. Se ha publicado un checklist comunitario que indica qué tareas deben completarse antes de acceder a Tau, ayudando a los jugadores a organizar su progreso. La nueva fase de Tau introduce entornos como las calles mojadas de Fornax y nuevos desafíos con recompensas exclusivas.",
+      "author": "PixelPulse",
+      "date": "2026-12-18T23:16:58.836217+00:00",
+      "lang": "es",
+      "cats": [
+        "pc"
+      ],
+      "image": "assets/edicion-diaria.jpg",
+      "imageAlt": "Teclado y mando de videojuegos, imagen de referencia",
+      "automated": true,
+      "officialSource": {
+        "title": "Tau Weekend Alerts Are Live!",
+        "publisher": "bloates",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463739317",
+        "date": "2026-12-18T21:57:35+00:00"
+      }
+    },
+    {
       "id": "reporte-steam-1172470-1852363463723110",
       "title": "Apex Legends corrige problemas en matchmaking y menú de tienda",
       "summary": "Apex Legends publica una actualización que corrige fallos en el matchmaking, el flujo de inicio para nuevos usuarios y el funcionamiento de la tienda. También ajusta el tiempo de espera en Winter Express, con el lanzamiento oficial del nuevo Battle Pass y Split 2 hoy.",
