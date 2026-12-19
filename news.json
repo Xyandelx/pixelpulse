@@ -1,6 +1,77 @@
 {
-  "updated": "2026-12-19T03:29:25.948011+00:00",
+  "updated": "2026-12-19T09:48:14.276173+00:00",
   "items": [
+    {
+      "title": "Buenas noticias para los fans de Naruto: su próximo juego gratis muestra su primer gameplay, aunque no convence a todos",
+      "link": "https://areajugones.sport.es/videojuegos/buenas-noticias-para-los-fans-de-naruto-su-proximo-juego-gratis-muestra-su-primer-gameplay-aunque-no-convence-a-todos/",
+      "summary": "Naruto: Ninja Duel, el próximo juego free to play de la franquicia que será lanzado en dispositivos móviles con iOS y Android, ha mostrado por primera vez su gameplay, en el que podemos ver sus luchas en 2.5D y algunos…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/naruto-ninja-duel-1024x576.jpg",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [
+        "mobile"
+      ],
+      "date": "2026-12-19T09:08:41+00:00"
+    },
+    {
+      "title": "GTA VI cumple un mes y deja una lección a toda la industria: no ha necesitado un modo online para derrotar a los grandes multijugadores",
+      "link": "https://areajugones.sport.es/videojuegos/gta-vi-cumple-un-mes-y-deja-una-leccion-a-toda-la-industria-no-ha-necesitado-un-modo-online-para-derrotar-a-los-grandes-multijugadores/",
+      "summary": "Oficialmente ha pasado un mes desde el lanzamiento de GTA VI, un título que tuvo a muchos esperando más de una década. Y por sorprendente que sea, decenas de millones de jugadores siguen disfrutando del mismo. Así de…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/gta-vi-bate-a-los-multijugador-1024x576.jpg",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [
+        "releases"
+      ],
+      "date": "2026-12-19T08:53:05+00:00"
+    },
+    {
+      "title": "‘Vengadores: Doomsday’ bate records negativos y se desploma casi un 64 % en su segundo día en China",
+      "link": "https://areajugones.sport.es/cine/vengadores-doomsday-bate-records-negativos-y-se-desploma-casi-un-64-en-su-segundo-dia-en-china/",
+      "summary": "Con tantos héroes de vuelta, lo mínimo que le pedíamos a ‘Vengadores: Doomsday’ era una historia que justificase reunirlos. Sin embargo, buena parte de las críticas a la película apunta precisamente a eso, demasiados…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/avengers-doomsday-tickets-1024x576.jpg",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [],
+      "date": "2026-12-19T08:12:01+00:00"
+    },
+    {
+      "title": "Sorpresa en Steam: los creadores de Vampire Survivors lanzan gratis su nuevo juego, pero tienes que darte prisa",
+      "link": "https://areajugones.sport.es/videojuegos/sorpresa-en-steam-los-creadores-de-vampire-survivors-lanzan-gratis-su-nuevo-juego-pero-tienes-que-darte-prisa/",
+      "summary": "Cuando se cumplen cinco años del lanzamiento de Vampire Survivors, el exitoso juego de Poncle, el estudio ha querido celebrarlo lanzando por sorpresa su nuevo juego en Steam,Vampire Party, que todos los usuarios de la…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/steam-gratis-1024x576.jpg",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [
+        "pc",
+        "releases"
+      ],
+      "date": "2026-12-19T08:11:01+00:00"
+    },
+    {
+      "title": "What are we all playing this weekend?",
+      "link": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-413",
+      "summary": "Things are winding down for the holiday break here in the Treehouse. Most of the team finished for the holidays yesterday, packing up their suitcases with gaming-related knick knacks and heading out into the cold winter…",
+      "image": "https://assetsio.gnwcdn.com/weekend-snow-forest.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source": "Rock Paper Shotgun",
+      "lang": "en",
+      "cats": [
+        "pc"
+      ],
+      "date": "2026-12-19T08:00:00+00:00"
+    },
+    {
+      "title": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party",
+      "link": "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party",
+      "summary": "Inspired by titles like Crash Bash and Poy Poy. Poncle, the developer behind the hit title Vampire Survivors (and the more recent release Vampire Crawlers ) has this week surprised fans with the release of the…",
+      "image": "https://images.nintendolife.com/f55eeb59b72ca/small.jpg",
+      "source": "Nintendo Life",
+      "lang": "en",
+      "cats": [
+        "nintendo"
+      ],
+      "date": "2026-12-19T05:45:00+00:00"
+    },
     {
       "title": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2",
       "link": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
@@ -13,6 +84,30 @@
         "releases"
       ],
       "date": "2026-12-19T02:55:00+00:00"
+    },
+    {
+      "title": "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
+      "link": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
+      "summary": "Xbox and Skydance are working together to make a Halo movie and Warcraft TV show.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/19/xbox-skydance-1797646849733.png",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [
+        "xbox"
+      ],
+      "date": "2026-12-19T02:25:34+00:00"
+    },
+    {
+      "title": "Planning a Trip for 2027? Maya Mobile’s Helpful eSIM Plans Now Can Cater to Single-Destination Trips",
+      "link": "https://www.ign.com/articles/maya-mobile-esim-plan-now-caters-to-single-destination-trips",
+      "summary": "One country, extra savings.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/18/mayamobile-1797629090217.jpg",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [
+        "mobile"
+      ],
+      "date": "2026-12-19T02:05:00+00:00"
     },
     {
       "title": "Professor Layton and the New World of Steam Review",
@@ -39,7 +134,7 @@
       "date": "2026-12-19T01:05:00+00:00"
     },
     {
-      "title": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+      "title": "Dean Hall has a new submarine management game out, and a new games store to launch it on",
       "link": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
       "summary": "Back in 2023 I met DayZ creator Dean Hall at the Game Developers Conference in San Francisco to catch up on the latest updates to Icarus, RocketWerkz' 2021 survival game. We also talked about a couple other RocketWerkz…",
       "image": "https://cdn.mos.cms.futurecdn.net/MBQUAycfyNooo2Z33Gfk2H-1920-80.jpg",
@@ -2158,93 +2253,6 @@
         "nintendo"
       ],
       "date": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "title": "Preview: 7 Ways Open World Racer Clutch Is Driving in Its Own Lane on PS5",
-      "link": "https://www.pushsquare.com/previews/7-ways-open-world-racer-clutch-is-driving-in-its-own-lane-on-ps5",
-      "summary": "Broadening its horizons. Earlier this month, I was invited to play Clutch , an open world racing game from some of the talent formerly known for the Forza Horizon series, and I came away feeling pretty pleased.…",
-      "image": "https://images.pushsquare.com/0c4798f6e51d6/small.jpg",
-      "source": "Push Square",
-      "lang": "en",
-      "cats": [
-        "playstation"
-      ],
-      "date": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "title": "Clutch Is an Interesting Blend of Forza Horizon, Need for Speed, and 007 | IGN Preview",
-      "link": "https://www.ign.com/articles/clutch-is-an-interesting-blend-of-forza-horizon-need-for-speed-and-007-ign-preview",
-      "summary": "Clutch, if you haven’t heard, is the first game from startup studio Maverick Games, started by former Forza Horizon game director Mike Brown. On the surface, it shares a number of similarities with the driving-game…",
-      "image": "https://assets-prd.ignimgs.com/2026/12/16/clutch-tga-2-1797454496845.png",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "title": "GTA 6 Trading Cards Are Arriving December 18, With Limited Stock at IGN Store",
-      "link": "https://www.ign.com/articles/grand-theft-auto-6-panini-trading-cards-where-to-buy",
-      "summary": "Preorders for the official GTA 6: Sports Trading Card Collection from Rockstar Games and Panini open soon, with limited boxes available at the IGN Store. Here's all the info you need to know.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/16/gta-6-trading-card-where-to-buy-1797413840266.png",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "title": "Metal Gear Solid: Master Collection Vol. 2 Gets 50% Discount in Best Buy's 12 Days of Gaming Sale",
-      "link": "https://www.ign.com/articles/metal-gear-solid-master-collection-vol-2-gets-50-discount-in-best-buys-12-days-of-gaming-sale",
-      "summary": "Metal Gear Solid: Master Collection Vol. 2 leads Best Buy's 12 Days of Gaming sale today with a 50% discount across PS5, Switch, and Switch 2. Plus, save on Marvel Tōkon: Fighting Souls, NBA 2K27, and select Fortnite…",
-      "image": "https://assets-prd.ignimgs.com/2026/08/24/mgs-collection-vol-2-blogroll-1787585391900.png",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [
-        "playstation",
-        "nintendo"
-      ],
-      "date": "2026-12-17T16:47:50+00:00"
-    },
-    {
-      "title": "World First Path of Exile 2 Level 100 Character Comes After 92 Hours of Grinding and Hundreds of Exalted Orbs",
-      "link": "https://www.ign.com/articles/world-first-path-of-exile-2-level-100-character-comes-after-92-hours-of-grinding-and-hundreds-of-exalted-orbs",
-      "summary": "Path of Exile 2 hasn't even been out a week, but the race to be the \"Herald of the First Edict\" finally ended last night as ResurrectEndlessFlame, piloted by heygyus#0416, became the first level 100 character at the…",
-      "image": "https://assets-prd.ignimgs.com/2026/11/06/pathofexile2areturntooriathacts5and6trailer-ign-blogroll-1794004065810.jpg",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-17T16:46:01+00:00"
-    },
-    {
-      "title": "Inspired by Red Dead Redemption 2, CD Projekt Built a Team Just to Make Side Content in The Witcher 4",
-      "link": "https://www.ign.com/articles/inspired-by-red-dead-redemption-2-the-witcher-4-side-content",
-      "summary": "CD Projekt Red built an entire team just to make The Witcher 4’s side activities as exciting and rewarding as the main quests. It’s all thanks to a certain cowboy.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/17/ss-437540cf4ea0035d10614c90fade34233132dcb1-1920x1080-1797525899261.jpg",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-17T16:45:45+00:00"
-    },
-    {
-      "title": "The Witcher 4 won't ignore the The Witcher 3's multiple endings: 'we have a solution to that'",
-      "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-wont-ignore-the-the-witcher-3s-multiple-endings-we-have-a-solution-to-that/",
-      "summary": "The Witcher 4 is all about protagonist Ciri striking out on her own on the path as a professional monster hunter, inspired by her adoptive dad Geralt of Rivia. But if you've played its predecessor The Witcher 3: Wild…",
-      "image": "https://cdn.mos.cms.futurecdn.net/eEB2SePjUz5osfXraU5HwA-1920-80.jpg",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-17T16:40:06+00:00"
-    },
-    {
-      "title": "China’s GTA 6 Ban Expands After Taiwan Flag Controversy",
-      "link": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
-      "summary": "GTA 6 might be banned in China, but that doesn't mean that it's impossible to purchase. But livestreaming the game is getting harder, as major platforms like Bilibili and Douyin issued a blanket ban on GTA 6 on December…",
-      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/1a284d0865d55-screenshotUrl.jpg?w=300",
-      "source": "GameSpot",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-17T16:36:54+00:00"
     }
   ]
 }
