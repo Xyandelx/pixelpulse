@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-20T01:37:14.465842+00:00",
+  "updated": "2026-12-20T07:28:30.797329+00:00",
   "items": [
+    {
+      "title": "Avatar Legends: The Fighting Game Bolsters Roster With New DLC Fighter",
+      "link": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-bolsters-roster-with-new-dlc-fighter",
+      "summary": "Tagah is free to download until 27th December. Following a performance update on the Switch 2 last month, Avatar Legends: The Fighting Game has now lifted the lid on Patch 5.0 . This will include the arrival of the…",
+      "image": "https://images.nintendolife.com/4732d7102754c/small.jpg",
+      "source": "Nintendo Life",
+      "lang": "en",
+      "cats": [
+        "nintendo"
+      ],
+      "date": "2026-12-20T06:55:00+00:00"
+    },
+    {
+      "title": "Riftbound Team Will Adjust Power Costs In Second Year, and There's a Current Card Example",
+      "link": "https://www.ign.com/articles/riftbound-team-will-adjust-power-costs-in-second-year-and-theres-a-current-card-example",
+      "summary": "As expected, Riot’s League of Legends TCG, Riftbound, will see changes in card design using lessons from its first year. Unit Power cost-to-strength ratio and Legend balancing are just two examples of subjects the…",
+      "image": "https://assets-prd.ignimgs.com/2026/12/20/rb-power-br-1797726715133.png",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [
+        "esports"
+      ],
+      "date": "2026-12-20T01:12:36+00:00"
+    },
     {
       "title": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled",
       "link": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
@@ -2242,29 +2266,6 @@
         "releases"
       ],
       "date": "2026-12-18T09:18:01+00:00"
-    },
-    {
-      "title": "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
-      "link": "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
-      "summary": "The fourth and final playable species coming to Guild Wars 3 at launch has been revealed, as the build up to the upcoming MMO has started to pick up steam. Read more",
-      "image": "https://assetsio.gnwcdn.com/guild-wars-3-vahti.png?width=690&quality=85&format=jpg&auto=webp",
-      "source": "Eurogamer",
-      "lang": "en",
-      "cats": [
-        "pc",
-        "releases"
-      ],
-      "date": "2026-12-18T09:17:10+00:00"
-    },
-    {
-      "title": "GTA 6 Exploit Lets You Permanently Register a Tank, Or Any Other Restricted Vehicle of Your Choice",
-      "link": "https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit",
-      "summary": "GTA 6 accidentally gives players a brief window to register any vehicle they want, even a tank.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/17/gta-6-car-1797505820480.jpg",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-18T09:17:05+00:00"
     }
   ]
 }
