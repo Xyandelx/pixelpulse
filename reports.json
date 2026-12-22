@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "reporte-steam-553850-1852363463752360",
+      "title": "Helldivers 2 Lanza Nuevas Estrategias y Regalos de Navidad",
+      "summary": "Helldivers 2 anuncia la campaña 'Incandescent Wrath' con nuevos estrategias y armamento para enfrentar a los automatones. Se revelan estrategias de celebración para el Festival de Reckoning, un capa de temporada y un aumento permanente en la capacidad de medallas.",
+      "body": "## Nuevas Estrategias y Armamento\n\nHelldivers 2 lanza la campaña 'Incandescent Wrath' con el bombardeo de napalm y el disparo de mini-núcleo mediante el bombardero Buzzard. Estos nuevos estrategias están disponibles inmediatamente en planetas vecinos, gracias a bays de fabricación en el espacio enemigo. La capacidad de producir estos cargamentos se activa en tiempo real, ampliando las opciones tácticas en combates contra automatones.\n\n## Festival de Reckoning 2026\n\nDurante las fechas del 22 de diciembre al 1 de enero, el juego ofrece dos estrategias celebratorias: 'Orbital Confetti', que dispara escamas de confeti sobre el campo de batalla, y 'Eagle Fly By', que muestra el dominio aéreo con un desfile de aviones. Los jugadores podrán reclamar el 'Reckoning’s Cheer Deluxe Cape' el 1 de enero, disponible para todos los participantes.\n\n## Mejoras y Cambios de Juego\n\nLa versión 8.1.0 de Helldivers 2 llegará en enero con nuevos enemigos Terminid, un sistema de Boost actualizado y un nuevo Warbond. Además, se reduce la incidencia de ragdolling, un cambio basado en retroalimentación de los jugadores. En marzo se revelará el contenido de la próxima actualización mayor, versión 9.0.0, que incluirá nuevas campañas y recompensas. El límite de medallas se eleva permanentemente a 350, con 100 medallas gratuitas para cada jugador al iniciar sesión.",
+      "author": "PixelPulse",
+      "date": "2026-12-22T21:47:54.713613+00:00",
+      "lang": "es",
+      "cats": [
+        "pc"
+      ],
+      "image": "assets/edicion-diaria.jpg",
+      "imageAlt": "Teclado y mando de videojuegos, imagen de referencia",
+      "automated": true,
+      "officialSource": {
+        "title": "Season’s Greetings for 2026 and Beyond!",
+        "publisher": "Scapes",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463752360",
+        "date": "2026-12-22T17:56:17+00:00"
+      }
+    },
+    {
       "id": "reporte-steam-230410-1852363463739317",
       "title": "Warframe lanza alertas limitadas para el acceso a Tau",
       "summary": "Warframe presenta un conjunto de alertas temporales hasta el 26 de diciembre para obtener ítems como Umbra Forma y adaptadores arcanos, seguidas de nuevas recompensas para el acceso a la zona Tau.",
