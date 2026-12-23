@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "reporte-steam-440-1852363463756878",
+      "title": "Team Fortress 2 recibe actualización con correcciones de errores",
+      "summary": "Team Fortress 2 ha recibido una actualización automática que corrige problemas en mapas, efectos de ítems y modelos, mejorando la estabilidad y visualización del juego.",
+      "body": "## Correcciones en mapas y scripts\n\nLa actualización corrige fallos en los scripts de mapas que impedían que algunos elementos leyeran correctamente la información del jugador. Esto mejora la funcionalidad y coherencia del juego en escenarios específicos.\n\nEl cambio asegura que los mapas respondan correctamente a la dinámica de los jugadores, evitando errores visuales o de comportamiento que afectaban la experiencia de juego.\n\n## Mejoras en efectos y sonidos de ítems\n\nSe han actualizado los sonidos de recolección y despliegue para múltiples ítems, aportando mayor consistencia y calidad auditiva, según una corrección realizada por la comunidad.\n\nAdemás, se han corregido errores visuales en efectos especiales como el de Boreal Maelstrom, el Company Gift y el Smokey Sombrero, mejorando la precisión de los efectos en distintas condiciones de iluminación.\n\n## Actualizaciones en personajes y medallas\n\nSe han arreglado problemas de rigging en el modelo del Captain Kringle y se han corregido inconsistencias en las zonas de pintura del Smokey Sombrero.\n\nTambién se han mejorado los efectos de posición y vibración en objetos celestiales como el Celestial Aegis, Dial y Gyre, garantizando una presentación más fluida y realista.",
+      "author": "PixelPulse",
+      "date": "2026-12-23T21:46:39.988112+00:00",
+      "lang": "es",
+      "cats": [
+        "pc"
+      ],
+      "image": "assets/edicion-diaria.jpg",
+      "imageAlt": "Teclado y mando de videojuegos, imagen de referencia",
+      "automated": true,
+      "officialSource": {
+        "title": "Team Fortress 2 Update Released",
+        "publisher": "EricS",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463756878",
+        "date": "2026-12-23T20:22:22+00:00"
+      }
+    },
+    {
       "id": "reporte-steam-553850-1852363463752360",
       "title": "Helldivers 2 Lanza Nuevas Estrategias y Regalos de Navidad",
       "summary": "Helldivers 2 anuncia la campaña 'Incandescent Wrath' con nuevos estrategias y armamento para enfrentar a los automatones. Se revelan estrategias de celebración para el Festival de Reckoning, un capa de temporada y un aumento permanente en la capacidad de medallas.",
