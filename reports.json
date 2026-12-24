@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "reporte-steam-230410-1852363463752582",
+      "title": "Warframe lanza evento de año nuevo con ocho Warframes Primarios",
+      "summary": "Warframe presenta el evento de Año Nuevo 2027 que desde el 7 de enero hasta el 4 de febrero ofrece ocho Warframes Primarios y sus armas y accesorios, disponibles en rotación continua.",
+      "body": "## Lanzamiento del evento de Año Nuevo\n\nWarframe ha lanzado el evento 'Prime Resurgence New Year’s Event 2027', que comenzará el 7 de enero a las 14:00 hora estándar de Estados Unidos. El evento se extenderá hasta el 4 de febrero, ofreciendo una experiencia continua para los jugadores de Warframe.\n\nEl evento se centra en la disponibilidad de ocho Warframes Primarios, cada uno con sus armas y accesorios asociados, permitiendo a los jugadores explorar nuevas mecánicas y estrategias.\n\n## Warframes incluidos en la rotación\n\nLos Warframes disponibles durante el evento son: Limbo Prime, Trinity Prime, Atlas Prime, Vauban Prime, Gauss Prime, Grendel Prime, Chroma Prime y Zephyr Prime.\n\nTodos los Warframes se ofrecen en una rotación continua, lo que significa que los jugadores pueden acceder a cada uno durante todo el periodo del evento sin necesidad de esperar a una fase específica.\n\n## Impacto en la experiencia del jugador\n\nEste evento permite a los jugadores reforzar su arsenal con unidades de alto poder, ya sea para reforzar sus estrategias favoritas o para experimentar con nuevas mecánicas de combate.\n\nLa inclusión de Warframes primarios, conocidos por su potencia y diseño distintivo, aporta una gran variedad de opciones para el desarrollo de personalidades de juego.",
+      "author": "PixelPulse",
+      "date": "2026-12-24T02:09:54.923070+00:00",
+      "lang": "es",
+      "cats": [
+        "pc"
+      ],
+      "image": "assets/edicion-diaria.jpg",
+      "imageAlt": "Teclado y mando de videojuegos, imagen de referencia",
+      "automated": true,
+      "officialSource": {
+        "title": "Prime Resurgence New Year’s Event 2027",
+        "publisher": "bloates",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463752582",
+        "date": "2026-12-22T19:04:48+00:00"
+      }
+    },
+    {
       "id": "reporte-steam-440-1852363463756878",
       "title": "Team Fortress 2 recibe actualización con correcciones de errores",
       "summary": "Team Fortress 2 ha recibido una actualización automática que corrige problemas en mapas, efectos de ítems y modelos, mejorando la estabilidad y visualización del juego.",
