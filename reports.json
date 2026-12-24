@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "reporte-steam-2694490-1852363463757614",
+      "title": "Path of Exile 2 lanza nuevos accesorios de invierno temporales",
+      "summary": "Path of Exile 2 presenta ocho cosmeticos de invierno temporales, incluyendo armas, capas y mascotas, disponibles hasta el 13 de enero de 2027. Los elementos festivos regresan con el mismo formato que en la temporada pasada.",
+      "body": "## Nuevas piezas festivas disponibles\n\nPath of Exile 2 anuncia ocho nuevos accesorios de invierno, como el efecto de arma Snowfrost, el casco de invierno crismado y varias mascotas temáticas, incluyendo un lobo arctico, un reino de crímenes y un oso polar. Estos elementos están diseñados para aportar un toque festivo al juego durante la temporada navideña.\n\n## Disponibilidad temporal y fechas\n\nLos cosmeticos se ofrecen en la tienda durante un periodo limitado, hasta las 16:00 horas del 13 de enero de 2027 en horario de Pacífico. Este periodo coincide con la entrada de la temporada de fin de año, permitiendo a los jugadores personalizar sus personajes con elementos de celebración.\n\n## Regreso de los accesorios de invierno\n\nLos accesorios de invierno originales de la primera temporada de Path of Exile también están disponibles para compra, lo que permite a los jugadores elegir entre nuevas y antiguas piezas festivas. Esta oferta refuerza la tradición de la temporada navideña en el juego, manteniendo el enfoque en la personalización sin impacto en el equilibrio del juego.",
+      "author": "PixelPulse",
+      "date": "2026-12-24T16:58:45.740223+00:00",
+      "lang": "es",
+      "cats": [
+        "pc"
+      ],
+      "image": "assets/edicion-diaria.jpg",
+      "imageAlt": "Teclado y mando de videojuegos, imagen de referencia",
+      "automated": true,
+      "officialSource": {
+        "title": "Seasonal Winter Microtransactions 2026",
+        "publisher": "CommunityTeam_GGG",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463757614",
+        "date": "2026-12-24T01:37:26+00:00"
+      }
+    },
+    {
       "id": "reporte-steam-230410-1852363463752582",
       "title": "Warframe lanza evento de año nuevo con ocho Warframes Primarios",
       "summary": "Warframe presenta el evento de Año Nuevo 2027 que desde el 7 de enero hasta el 4 de febrero ofrece ocho Warframes Primarios y sus armas y accesorios, disponibles en rotación continua.",
