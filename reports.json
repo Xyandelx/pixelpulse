@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "reporte-steam-2694490-1852363463760818",
+      "title": "Path of Exile 2 da un caja misteriosa gratuita por Navidad",
+      "summary": "Grinding Gear Games ofrece un cajón misterioso de Conquerors of Wraeclast gratis a jugadores de Path of Exile 2 durante las fiestas. La caja se recibe al abrir la tienda en el juego y se añade al stash de microtransacciones. Solo se puede obtener una por cuenta y se detendrá el 8 de enero a las 2 am (PST).",
+      "body": "## Qué ofrece el anuncio\n\nGrinding Gear Games anuncia una caja misteriosa de Conquerors of Wraeclast gratuita para jugadores de Path of Exile 2 durante las fiestas. La caja contiene elementos que podrán ser abiertos una vez esté disponible en el juego.\n\nEl regalo está disponible solo para cuentas creadas antes de la fecha del anuncio y se entrega al abrir la tienda en el cliente del juego, no desde la página web.\n\n## Cómo recibir la caja\n\nPara obtener la caja, los jugadores deben abrir la tienda en el cliente de Path of Exile 2. Una vez dentro, la caja se añade automáticamente al stash de microtransacciones.\n\nEs importante destacar que el acceso desde el sitio web no activa la entrega del regalo. Solo el cliente del juego permite la recepción.\n\n## Detalles importantes\n\nLa caja no está disponible en Path of Exile 1, pero los jugadores que tengan una cuenta en ese juego también recibirán el regalo y podrán abrir la caja cuando esté disponible.\n\nSi el jugador ya posee todos los elementos de la caja, recibirá en su lugar dos cajas de Midnight Pact. El regalo finalizará el 8 de enero a las 2 am (PST).",
+      "author": "PixelPulse",
+      "date": "2026-12-25T16:59:04.062992+00:00",
+      "lang": "es",
+      "cats": [
+        "pc"
+      ],
+      "image": "assets/edicion-diaria.jpg",
+      "imageAlt": "Teclado y mando de videojuegos, imagen de referencia",
+      "automated": true,
+      "officialSource": {
+        "title": "Happy Holidays! Get a Free Conquerors of Wraeclast Mystery Box",
+        "publisher": "Natalia_GGG",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463760818",
+        "date": "2026-12-24T21:10:55+00:00"
+      }
+    },
+    {
       "id": "reporte-steam-2694490-1852363463757614",
       "title": "Path of Exile 2 lanza nuevos accesorios de invierno temporales",
       "summary": "Path of Exile 2 presenta ocho cosmeticos de invierno temporales, incluyendo armas, capas y mascotas, disponibles hasta el 13 de enero de 2027. Los elementos festivos regresan con el mismo formato que en la temporada pasada.",
