@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-26T01:58:07.464652+00:00",
+  "updated": "2026-12-26T08:16:42.384863+00:00",
   "items": [
+    {
+      "title": "What are we all playing this weekend?",
+      "link": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414",
+      "summary": "Will the weather hold as a cold crisp day suitable for a long woodland walk followed by cups of tea and lashings of leftovers or will it be a downpour that forces a day of indoor activities, such as puzzles and lashings…",
+      "image": "https://assetsio.gnwcdn.com/weekend-ice-lake.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source": "Rock Paper Shotgun",
+      "lang": "en",
+      "cats": [
+        "pc"
+      ],
+      "date": "2026-12-26T08:00:00+00:00"
+    },
+    {
+      "title": "Estas son las primeras notas de la serie de ‘Harry Potter’ en Rotten Tomatoes y Metacritic",
+      "link": "https://areajugones.sport.es/series/estas-son-las-primeras-notas-de-la-serie-de-harry-potter-en-rotten-tomatoes-y-metacritic/",
+      "summary": "‘Harry Potter y la piedra filosofal’ ya tiene sus primeras puntuaciones en Rotten Tomatoes y Metacritic, y el estreno sale bien parado, aunque no hay unanimidad. Después de tantos meses discutiendo sobre el reparto, la…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/harry-potter-detalles-1024x576.jpg",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [],
+      "date": "2026-12-26T07:07:30+00:00"
+    },
+    {
+      "title": "Cuándo se estrena el capítulo 3 de ‘Harry Potter’ en HBO Max España, fecha y hora",
+      "link": "https://areajugones.sport.es/series/cuando-se-estrena-el-capitulo-3-de-harry-potter-en-hbo-max-espana-fecha-y-hora/",
+      "summary": "Dos capítulos del tirón y ahora toca esperar. ‘Harry Potter’ ya ha empezado en HBO Max y os aseguro que cuesta quedarse aquí. Los dos primeros episodios nos han dejado con un ¡WOW!, por el cariño con el que está tratada…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/harry-potter.webp",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [],
+      "date": "2026-12-26T06:11:32+00:00"
+    },
     {
       "title": "Talking Point: What Are You Playing This Weekend? - Issue 664",
       "link": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-664",
@@ -2246,36 +2278,6 @@
         "nintendo"
       ],
       "date": "2026-12-23T10:30:00+00:00"
-    },
-    {
-      "title": "Sekiro: No Defeat Anime Producer Apologizes for Misleading Fans About Movie",
-      "link": "https://www.ign.com/articles/sekiro-no-defeat-anime-producer-apologizes-for-misleading-fans-about-movie",
-      "summary": "Anime movie Sekiro: No Defeat hit theaters in Japan back in September. However, its production committee issued an apology today for failing to communicate that the movie was just an edited down version of an upcoming…",
-      "image": "https://assets-prd.ignimgs.com/2026/12/23/sekiro-main-1798021729662.png",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-23T10:29:33+00:00"
-    },
-    {
-      "title": "Si tienes PS Plus, estos 6 juegos son perfectos para disfrutar en familia estas navidades",
-      "link": "https://areajugones.sport.es/videojuegos/si-tienes-ps-plus-estos-6-juegos-son-perfectos-para-disfrutar-en-familia-estas-navidades/",
-      "summary": "Disfrutar en familia de los videojuegos durante las vacaciones de Navidad suena a plan perfecto, y si estás suscrito a PS Plus Extra o Premium lo tienes todavía más fácil, ya que dentro del catálogo de la biblioteca de…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/ps-plus-navidad-1024x576.jpg",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [],
-      "date": "2026-12-23T10:24:43+00:00"
-    },
-    {
-      "title": "Matt Karch, CEO de Saber Interactive, sobre el remake de Star Wars: KOTOR 2: \"Sería un siguiente paso muy lógico\"",
-      "link": "https://areajugones.sport.es/videojuegos/matt-karch-ceo-de-saber-interactive-sobre-el-remake-de-star-wars-kotor-2-seria-un-siguiente-paso-muy-logico/",
-      "summary": "El remake de Star Wars KOTOR es uno de los proyectos más ilusionantes que tiene la industria de los videojuegos en desarrollo a día de hoy. Un título que ha pasado por toda clase de inconvenientes y que llegó incluso a…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/kotor-2-remake-1024x576.jpg",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [],
-      "date": "2026-12-23T10:22:09+00:00"
     }
   ]
 }
