@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-26T19:51:55.121993+00:00",
+  "updated": "2026-12-26T23:17:27.165154+00:00",
   "items": [
+    {
+      "title": "Feature: Thank You, Mum, For The Last Ocarina Of Time",
+      "link": "https://www.nintendolife.com/features/thank-you-mum-for-the-last-ocarina-of-time",
+      "summary": "And other legendary adventures. Over the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 . This article was originally published in March. Enjoy! Read…",
+      "image": "https://images.nintendolife.com/84d5909e113fd/small.jpg",
+      "source": "Nintendo Life",
+      "lang": "en",
+      "cats": [
+        "nintendo"
+      ],
+      "date": "2026-12-26T20:00:00+00:00"
+    },
+    {
+      "title": "Feature: Going Platinum: I Don't Really Know Why I Bothered with Sonic Frontiers",
+      "link": "https://www.pushsquare.com/features/going-platinum-i-dont-really-know-why-i-bothered-with-sonic-frontiers",
+      "summary": "But I did. Platinum Trophy #42: Sonic Frontiers Date Earned: 25th November 2022 Read the full article on pushsquare.com",
+      "image": "https://images.pushsquare.com/e4ffb744547af/small.jpg",
+      "source": "Push Square",
+      "lang": "en",
+      "cats": [
+        "playstation"
+      ],
+      "date": "2026-12-26T20:00:00+00:00"
+    },
     {
       "title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
       "link": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
@@ -2255,30 +2279,6 @@
         "xbox"
       ],
       "date": "2026-12-23T17:00:00+00:00"
-    },
-    {
-      "title": "Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years",
-      "link": "https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years",
-      "summary": "Way back around 2010, I was at a roundtable discussion with another six or seven lowly tech hacks and a certain Jensen Huang. Location? A glassy conference centre meeting room in San Francisco. Other details? Pretty…",
-      "image": "https://assetsio.gnwcdn.com/Huang-2.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source": "Rock Paper Shotgun",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-23T16:58:10+00:00"
-    },
-    {
-      "title": "Path of Exile 2 Patch Notes Published Early and Immediately Pulled, but It Seems Like They Fix One of the Game's Most Annoying Bugs",
-      "link": "https://www.ign.com/articles/path-of-exile-2-patch-notes-published-early-and-immediately-pulled-but-it-seems-like-they-fix-one-of-the-games-most-annoying-bugs",
-      "summary": "Path of Exile 2 is still riding an incredibly successful launch, but now that we're about two weeks into the new league, a new update is on the way. However, it seems the patch notes were accidentally published early.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/11/path-of-exile-2-review-blogroll-1797023942382.jpg",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [
-        "releases"
-      ],
-      "date": "2026-12-23T16:55:05+00:00"
     }
   ]
 }
