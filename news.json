@@ -1,6 +1,506 @@
 {
-  "updated": "2026-12-29T11:55:27.002188+00:00",
+  "updated": "2026-12-29T19:31:05.928509+00:00",
   "items": [
+    {
+      "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
+      "link": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+      "summary": "For the last week or so, Sony has been sending out emails to holders of PlayStation accounts informing them of an update to its privacy policy . It now contains language that allows Sony to \"use your personal…",
+      "image": "https://cdn.mos.cms.futurecdn.net/zfDroHSyun2GMVQEHkt7cB-1920-80.jpg",
+      "source": "PC Gamer",
+      "lang": "en",
+      "cats": [
+        "pc",
+        "playstation"
+      ],
+      "date": "2026-12-29T18:56:30+00:00"
+    },
+    {
+      "title": "GTA 6 just made me love Crimson Desert even more",
+      "link": "https://www.pcgamer.com/games/rpg/gta-6-just-made-me-love-crimson-desert-even-more/",
+      "summary": "Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day…",
+      "image": "https://cdn.mos.cms.futurecdn.net/JeYrGUYDincKMUPPpEMWCe-1920-80.jpg",
+      "source": "PC Gamer",
+      "lang": "en",
+      "cats": [
+        "pc"
+      ],
+      "date": "2026-12-29T18:00:00+00:00"
+    },
+    {
+      "title": "Xbox Unveils Lunar New Year Special Edition Controller",
+      "link": "https://www.purexbox.com/news/2026/12/xbox-unveils-lunar-new-year-special-edition-controller",
+      "summary": "Pre-orders start next week! Xbox announced the Lunar New Year Special Edition Xbox Wireless Controller today, rounding off its series of Breaker gamepads. The bold red controller features metallic gold accents and aims…",
+      "image": "https://images.purexbox.com/bd853f6418269/small.jpg",
+      "source": "Pure Xbox",
+      "lang": "en",
+      "cats": [
+        "xbox"
+      ],
+      "date": "2026-12-29T17:45:00+00:00"
+    },
+    {
+      "title": "Better Than Black Friday: The Audible Holiday Sale Now Gives You 4 Months of Paid Membership for $0.99/mo",
+      "link": "https://www.ign.com/articles/audible-holiday-sale-2026",
+      "summary": "Also get $20 in bonus Audible credit good for your next audiobook purchase.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/07/amazonaudible-1796687421540.jpg",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-29T17:25:00+00:00"
+    },
+    {
+      "title": "Edwin's most anticipated PC games for 2027",
+      "link": "https://www.rockpapershotgun.com/edwins-most-anticipated-pc-games-for-2027",
+      "summary": "Ugh, this nonsense again? I thought we'd established last year that anticipating things is bad for you. It only results in disappointment, wrinkles and gastric trouble. Still, seeing as I'm the only doofus around these…",
+      "image": "https://assetsio.gnwcdn.com/most-aniticipated-edwin.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source": "Rock Paper Shotgun",
+      "lang": "en",
+      "cats": [
+        "pc"
+      ],
+      "date": "2026-12-29T17:00:00+00:00"
+    },
+    {
+      "title": "Someone Built A Handheld Xbox Series S, And It's An Absolute Beast",
+      "link": "https://www.purexbox.com/news/2026/12/someone-built-a-handheld-xbox-series-s-and-its-an-absolute-beast",
+      "summary": "It features an AMOLED screen and internal battery. I'm still waiting on an official Xbox handheld from the boffins at Microsoft. None of these third-party handheld PCs either. I'm talking about a real Xbox console in…",
+      "image": "https://images.purexbox.com/0a44a1ac44084/small.jpg",
+      "source": "Pure Xbox",
+      "lang": "en",
+      "cats": [
+        "xbox"
+      ],
+      "date": "2026-12-29T17:00:00+00:00"
+    },
+    {
+      "title": "Marbles on Stream Dev Defiant in the Face of AI Backlash",
+      "link": "https://www.ign.com/articles/marbles-on-stream-dev-defiant-in-the-face-of-ai-backlash",
+      "summary": "A beloved indie game known as Marbles on Stream is getting slammed for using AI, but its creator is doubling down.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/29/marbles-on-stream-1798561064578.jpg",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-29T16:55:07+00:00"
+    },
+    {
+      "title": "Solo GTA VI lo supera en España y PS Store ha reventado su precio: de 80 euros a solo 31,99",
+      "link": "https://areajugones.sport.es/videojuegos/solo-gta-vi-lo-supera-en-espana-y-ps-store-ha-reventado-su-precio-de-80-euros-a-solo-3199/",
+      "summary": "Si echáis ahora mismo un vistazo a la clasificación de los diez videojuegos más populares de España en PS Store, seguramente no os sorprenderá demasiado encontraros con GTA VI en primera posición. Sin embargo, lo que…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/oferta-ps-store-1024x576.jpg",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [],
+      "date": "2026-12-29T16:50:16+00:00"
+    },
+    {
+      "title": "Today’s Top Deals: Apple Watch Series 12, Thrustmaster T248 X Racing Wheel, and MTG x Marvel Collector’s Commander Decks",
+      "link": "https://www.ign.com/articles/best-deals-for-december-29-2026",
+      "summary": "Check out other discounts on a gaming headset, a $100 PlayStation Gift Card, adjustable dumbbells, and more.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/29/untitled-design-23-1798560160419.png",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [
+        "playstation"
+      ],
+      "date": "2026-12-29T16:25:00+00:00"
+    },
+    {
+      "title": "2017 fue un año espectacular para los videojuegos: estas 15 joyas cumplen 10 años en 2027",
+      "link": "https://areajugones.sport.es/videojuegos/2017-fue-un-ano-espectacular-para-los-videojuegos-estas-15-joyas-cumplen-10-anos-en-2027/",
+      "summary": "La industria de los videojuegos tiene mucha historia en este punto, y dentro de esa historia hay años que dejaron especial huella en los jugadores. 2017 se alza entre muchos años por la inmensa cantidad de grandísimos…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/juegos-que-en-2027-cumplen-10-anos-1-1024x576.jpg",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [],
+      "date": "2026-12-29T16:07:45+00:00"
+    },
+    {
+      "title": "I've loved a few painfully expensive laptops this year, but the utterly endearing Framework 13 Pro still has hold of my heart",
+      "link": "https://www.pcgamer.com/hardware/gaming-laptops/ive-loved-a-few-painfully-expensive-laptops-this-year-but-the-utterly-endearing-framework-13-pro-still-has-hold-of-my-heart/",
+      "summary": "Personal pick Framework 13 Pro The brutal price and lacklustre screen are the only things I don't love about the Framework 13 Pro, but everything else about it has burrowed into my heart like some benevolent worm taking…",
+      "image": "https://cdn.mos.cms.futurecdn.net/dJS3r5FV5hiLk4ko48x79G-1920-80.jpg",
+      "source": "PC Gamer",
+      "lang": "en",
+      "cats": [
+        "pc"
+      ],
+      "date": "2026-12-29T16:00:00+00:00"
+    },
+    {
+      "title": "The RPS Selection Box: James' bonus games of the year 2026",
+      "link": "https://www.rockpapershotgun.com/the-rps-selection-box-james-bonus-games-of-the-year-2026",
+      "summary": "In a naked attempt by my colleagues to stop me contsantly bringing up Denshattack – hah, you've already failed - they've asked me to join in on sharing which of my Advent Calendar -voted games came up short. The…",
+      "image": "https://assetsio.gnwcdn.com/Selection-box-james.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source": "Rock Paper Shotgun",
+      "lang": "en",
+      "cats": [
+        "pc"
+      ],
+      "date": "2026-12-29T16:00:00+00:00"
+    },
+    {
+      "title": "Feature: Love Thy Timburr, Or How I Learned To Love All Pokémon In Pokopia",
+      "link": "https://www.nintendolife.com/features/love-thy-timburr-or-how-i-learned-to-love-all-pokemon-in-pokopia",
+      "summary": "From Conkledurr to Pawmo. You can probably judge a person by asking what their favourite Pokémon are. I could wax lyrical about Dragapult's cute chunky tail, or how Salazzle dazzled when she first crawled onto the…",
+      "image": "https://images.nintendolife.com/aaf07a6d49e03/small.jpg",
+      "source": "Nintendo Life",
+      "lang": "en",
+      "cats": [
+        "nintendo"
+      ],
+      "date": "2026-12-29T16:00:00+00:00"
+    },
+    {
+      "title": "Game of the Year: #4 - Star Wars: Galactic Racer Is One of PS5's Absolute Best Racing Games",
+      "link": "https://www.pushsquare.com/features/game-of-the-year-4-star-wars-galactic-racer-is-one-of-ps5s-absolute-best-racing-games",
+      "summary": "Search your feelings, you know it to be true. A long time ago in a galaxy far, far away, racing games used to be everywhere, and each one was unique and cool and exciting. Then, open world racing games stuffed with…",
+      "image": "https://images.pushsquare.com/c73e639ba7919/small.jpg",
+      "source": "Push Square",
+      "lang": "en",
+      "cats": [
+        "playstation"
+      ],
+      "date": "2026-12-29T16:00:00+00:00"
+    },
+    {
+      "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
+      "link": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
+      "summary": "The CEO of Marbles on Stream developer Pixel by Pixel Studios has insisted the studio won't stop using AI tools despite a backlash from players and streamers over the game's use of generative AI. Read more",
+      "image": "https://assetsio.gnwcdn.com/Marbles-on-Stream.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "source": "Eurogamer",
+      "lang": "en",
+      "cats": [
+        "pc"
+      ],
+      "date": "2026-12-29T15:52:10+00:00"
+    },
+    {
+      "title": "Un jugador de GTA VI ha conseguido viajar de Vice City al espacio y volver sin una sola pantalla de carga",
+      "link": "https://areajugones.sport.es/videojuegos/un-jugador-de-gta-vi-ha-conseguido-viajar-de-vice-city-al-espacio-y-volver-sin-una-sola-pantalla-de-carga/",
+      "summary": "Poco más de un mes ha necesitado la comunidad de jugadores de GTA VI para conseguir algo que difícilmente se le habría ocurrido a la propia Rockstar. Y es que un usuario ha creado un mod que le ha permitido viajar al…",
+      "image": "https://www.youtube.com/embed/5JNW3LGBmfI",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [],
+      "date": "2026-12-29T15:48:58+00:00"
+    },
+    {
+      "title": "Warhammer: 40,000: Dark Heresy Gets New Release Date After Month-Long Delay Confirmation",
+      "link": "https://www.ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation",
+      "summary": "Hotly anticipated cRPG Warhammer: 40,000: Dark Heresy suffers month-long delay.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/29/screenshot-2026-12-29-153501-1798558511816.png",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [
+        "releases"
+      ],
+      "date": "2026-12-29T15:38:59+00:00"
+    },
+    {
+      "title": "Anticipated Warhammer RPG Dark Heresy Retreats from January Release Date",
+      "link": "https://www.pushsquare.com/news/2026/12/anticipated-warhammer-rpg-dark-heresy-retreats-from-january-release-date",
+      "summary": "By the Emperor's will. Warhammer 40,000: Dark Heresy has been hit with a delay. The RPG, developed by the genre specialists at OwlCat Games, was previously set to release on the 28th January, but it's now been pushed…",
+      "image": "https://images.pushsquare.com/2f17191e84aa7/small.jpg",
+      "source": "Push Square",
+      "lang": "en",
+      "cats": [
+        "playstation",
+        "releases"
+      ],
+      "date": "2026-12-29T15:30:00+00:00"
+    },
+    {
+      "title": "'Make the Fighting Like GTA 6 and Def Jam Vendetta' — Soulja Boy Is Vibe Coding His Own Official AI Video Game",
+      "link": "https://www.ign.com/articles/soulja-boy-vibecode-livestream-rockstar",
+      "summary": "Days after getting out of jail, Soulja Boy has started vibe coding his own official AI video game — typing prompts that ask for elements lifted straight from GTA 6.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/29/gettyimages-2311110229-1798555332752.jpg",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-29T15:20:13+00:00"
+    },
+    {
+      "title": "99 Day One Games Have Launched On Xbox Game Pass In 2026",
+      "link": "https://www.purexbox.com/news/2026/12/99-day-one-games-have-launched-on-xbox-game-pass-in-2026",
+      "summary": "A massive boost from last year. Xbox Game Pass dropped its final batch of new additions a couple of weeks ago, so unless there's some super-secret shadow drop in the works, this is the rub of it this year. We went back…",
+      "image": "https://images.purexbox.com/aafe468e14300/small.jpg",
+      "source": "Pure Xbox",
+      "lang": "en",
+      "cats": [
+        "xbox",
+        "releases"
+      ],
+      "date": "2026-12-29T15:20:00+00:00"
+    },
+    {
+      "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
+      "link": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
+      "summary": "An actor who worked on GTA 6 is suing Rockstar Games , claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor. Read more",
+      "image": "https://assetsio.gnwcdn.com/GTA-6-Bricked-Up---Header.png?width=690&quality=85&format=jpg&auto=webp",
+      "source": "Eurogamer",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-29T15:14:20+00:00"
+    },
+    {
+      "title": "GTA 6 Is an Entirely Different World When You Explore It on Foot",
+      "link": "https://www.ign.com/articles/gta-6-is-an-entirely-different-world-when-you-explore-it-on-foot",
+      "summary": "The world of GTA 6 is amazing, but exploring Leonida and Vice City exclusively on foot reveals all the incredible details that you miss when driving at 100mph.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/18/gta-6-on-foot-1797610205345.jpg",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-29T15:00:00+00:00"
+    },
+    {
+      "title": "2026 was an all-timer year for classic games, including some that seemed totally dead",
+      "link": "https://www.pcgamer.com/games/2026-was-an-all-timer-year-for-classic-games-including-some-that-seemed-totally-dead/",
+      "summary": "We are awash in the new. As we speak, 46 trillion people are playing Grand Theft Auto 6 in the most criminal Christmas period since 1927 . Fewer—but still many—are playing Path Of Exile 2. Perhaps some are getting…",
+      "image": "https://cdn.mos.cms.futurecdn.net/52doqrMZSYLBcJKSYCCUSM-1920-80.jpg",
+      "source": "PC Gamer",
+      "lang": "en",
+      "cats": [
+        "pc"
+      ],
+      "date": "2026-12-29T15:00:00+00:00"
+    },
+    {
+      "title": "‘Harry Potter’ muestra a Quirrell sin turbante y recupera un detalle que la película cambió",
+      "link": "https://areajugones.sport.es/series/harry-potter-muestra-a-quirrell-sin-turbante-y-recupera-un-detalle-que-la-pelicula-cambio/",
+      "summary": "Ver a Quirrell con la cabeza descubierta resulta raro si tienes grabada su imagen en ‘La piedra filosofal’. En la película, Ian Hart ya llevaba aquel enorme turbante morado cuando Harry lo conoció en el Caldero…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/harry-potter-quirrel.webp",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [],
+      "date": "2026-12-29T14:33:52+00:00"
+    },
+    {
+      "title": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
+      "link": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
+      "summary": "Konami has confirmed it hopes to extend its Silent Hill revival with \"second and third waves\" of games. Read more",
+      "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-29-at-14.24.59.png?width=690&quality=85&format=jpg&auto=webp",
+      "source": "Eurogamer",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-29T14:30:30+00:00"
+    },
+    {
+      "title": "Guide: All 120fps PS5 Games",
+      "link": "https://www.pushsquare.com/guides/120fps-ps5-games",
+      "summary": "Gotta go fast. If you're looking for a list of all PS5 games running at 120fps (or 120Hz), then you've come to the right place. Frames-per-second is the metric attributed to the refresh rate of a given game, and it can…",
+      "image": "https://images.pushsquare.com/31a7a81119797/small.jpg",
+      "source": "Push Square",
+      "lang": "en",
+      "cats": [
+        "playstation"
+      ],
+      "date": "2026-12-29T14:30:00+00:00"
+    },
+    {
+      "title": "Chrono Trigger recibe una remasterización 31 años después, pero hay un requisito para jugarla que muy pocos podrán cumplir",
+      "link": "https://areajugones.sport.es/videojuegos/chrono-trigger-recibe-una-remasterizacion-31-anos-despues-pero-hay-un-requisito-para-jugarla-que-muy-pocos-podran-cumplir/",
+      "summary": "Chrono Trigger acaba de recibir una remasterización no oficial que permite disfrutar del clásico de Super Nintendo a 60 FPS, en formato ultrapanorámico y con más de 180 errores del juego original corregidos. Todo ello…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/chrono-trigger-remaster-1024x576.jpg",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [
+        "nintendo"
+      ],
+      "date": "2026-12-29T14:20:24+00:00"
+    },
+    {
+      "title": "The Biggest Anime Coming in 2027",
+      "link": "https://www.ign.com/articles/the-biggest-anime-coming-in-2027",
+      "summary": "New Mashle, a One Piece Remake, Delicious in Dungeon, and much more! These are the biggest anime coming in 2027.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/17/lookback-lookforward-anime-blogroll-1797468540601.jpg",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-29T14:00:00+00:00"
+    },
+    {
+      "title": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027",
+      "link": "https://www.pcgamer.com/hardware/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-once-more-using-my-prophetic-powers-to-manifest-a-banging-2027/",
+      "summary": "Two fateful years ago, I did something that turned the winds of fate: I made a wish for 2025. Multiple wishes, in fact . And a string of them came true: Valve announced all three products I wished for during the year.…",
+      "image": "https://cdn.mos.cms.futurecdn.net/vQ5Ey7aPB7EvPNAj3wLaBS-1920-80.png",
+      "source": "PC Gamer",
+      "lang": "en",
+      "cats": [
+        "pc"
+      ],
+      "date": "2026-12-29T14:00:00+00:00"
+    },
+    {
+      "title": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
+      "link": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
+      "summary": "Best VR headset 2026 Steam Frame The Steam Frame is a long-awaited successor to the very popular Valve Index. It does have a slightly different focus than the high-end headset, as the Frame is aiming for everyday ease…",
+      "image": "https://cdn.mos.cms.futurecdn.net/sQm2j4mxgdmFJDcFd94i3U-1920-80.png",
+      "source": "PC Gamer",
+      "lang": "en",
+      "cats": [
+        "pc"
+      ],
+      "date": "2026-12-29T14:00:00+00:00"
+    },
+    {
+      "title": "Video: Here Are Mai's Top 5 Switch 2 Games Of 2026",
+      "link": "https://www.nintendolife.com/news/2026/12/video-here-are-mais-top-5-switch-2-games-of-2026",
+      "summary": "A Mai-vellous year. The end of the year is here, and you know what that means? We're sharing our favourites of 2026. Alongside our overall Nintendo Life list, the lovely video folks like to carve out some time and…",
+      "image": "https://images.nintendolife.com/2aec27a16cc23/small.jpg",
+      "source": "Nintendo Life",
+      "lang": "en",
+      "cats": [
+        "nintendo"
+      ],
+      "date": "2026-12-29T14:00:00+00:00"
+    },
+    {
+      "title": "GTA 6 Andy Actor Says Rockstar Put Up Posters Warning the Cast Not to Take Pictures, but Someone Did Anyway",
+      "link": "https://www.ign.com/articles/gta-6-andy-actor-details-rockstars-strict-nda",
+      "summary": "Mallory Wu, who played Lucia’s longterm bestie, Andy, in GTA 6, has opened up about what the cast was and wasn't allowed to do, and in the process revealed that Rockstar had to send a reminder to the actors after…",
+      "image": "https://assets-prd.ignimgs.com/2026/12/29/andy-1798551341323.png",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-29T13:49:33+00:00"
+    },
+    {
+      "title": "Llevábamos 13 años esperando a GTA VI y a GTA V le ha bastado menos de un mes para volver a superarlo en Twitch",
+      "link": "https://areajugones.sport.es/videojuegos/llevabamos-13-anos-esperando-a-gta-vi-y-a-gta-v-le-ha-bastado-menos-de-un-mes-para-volver-a-superarlo-en-twitch/",
+      "summary": "Apenas 40 días después del lanzamiento de GTA VI, su antecesor ya ha conseguido superarlo en una de las plataformas de streaming más populares del mundo. GTA V ha registrado un 39% más de espectadores de media que GTA…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2024/06/gta-v-la-lio-con-estas-5-cosas-y-gta-vi-necesita-arreglarlas-1024x576.jpg",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [
+        "releases"
+      ],
+      "date": "2026-12-29T13:39:22+00:00"
+    },
+    {
+      "title": "Upcoming GTA 6 Patch Could Fix One of Fans' Biggest Complaints",
+      "link": "https://www.pushsquare.com/news/2026/12/upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaints",
+      "summary": "Back of the vignette. GTA 6 is universally beloved, but it’s not a perfect game by any stretch. One thing that’s frustrated fans since launch is its heavy use of vignetting, which darkens the image around its perimeter.…",
+      "image": "https://images.pushsquare.com/b9d7fac636f20/small.jpg",
+      "source": "Push Square",
+      "lang": "en",
+      "cats": [
+        "playstation",
+        "releases"
+      ],
+      "date": "2026-12-29T13:15:00+00:00"
+    },
+    {
+      "title": "PC Gamer survival sicko Christopher Livingston's top 10 games of the year",
+      "link": "https://www.pcgamer.com/games/pc-gamer-survival-dweeb-christopher-livingstons-top-10-games-of-the-year/",
+      "summary": "#10: Over the Hill Utterly lovely little co-op (or singleplayer!) off-roading game that does the best job I've seen in a while of being both chill and challenging. The driving, the scenery, and the free-range…",
+      "image": "https://cdn.mos.cms.futurecdn.net/DHoFddxz7m3fdEhSoU8537-1920-80.jpg",
+      "source": "PC Gamer",
+      "lang": "en",
+      "cats": [
+        "pc"
+      ],
+      "date": "2026-12-29T13:00:00+00:00"
+    },
+    {
+      "title": "JK Rowling defiende la interpretación de Paapa Essiedu en 'Harry Potter': \"Verán lo perfectamente que encarna a Snape\"",
+      "link": "https://areajugones.sport.es/series/jk-rowling-defiende-la-interpretacion-de-paapa-essiedu-en-harry-potter-veran-lo-perfectamente-que-encarna-a-snape/",
+      "summary": "'Harry Potter y la Piedra Filosofal' se ha estrenado con una amplia mayoría de críticas positivas. La nueva serie de HBO Max llegó a la plataforma de streaming el día de Navidad con dos episodios. Durante sus primeros…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/jk-rowling-defiende-la-interpretacion-de-paapa-essiedu-en-harry-potter-1024x576.png",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [],
+      "date": "2026-12-29T12:31:48+00:00"
+    },
+    {
+      "title": "UK Charts: Switch Sports Resort & Ocarina Of Time Top Nintendo's Christmas Week",
+      "link": "https://www.nintendolife.com/news/2026/12/uk-charts-switch-sports-resort-and-ocarina-of-time-top-nintendos-christmas-week",
+      "summary": "Behind GTA 6 and EA Sports FC. The UK Charts covering the Christmas week are here, and it's pretty similar to last week. The top two games remain the same as last week — Grand Theft Auto VI is going to be here for a…",
+      "image": "https://images.nintendolife.com/366e1af44a5c4/small.jpg",
+      "source": "Nintendo Life",
+      "lang": "en",
+      "cats": [
+        "nintendo"
+      ],
+      "date": "2026-12-29T12:30:00+00:00"
+    },
+    {
+      "title": "Cole Young Actor Suggests Mortal Kombat 3 News Is Coming Early 2027, Teases 'A Lot of New Characters'",
+      "link": "https://www.ign.com/articles/mortal-kombat-3-movie-script-finishes-reveal-2027",
+      "summary": "We may have just got our first confirmation that Mortal Kombat 3 is happening, following a debate around the performance of the second film earlier this year.",
+      "image": "https://assets-prd.ignimgs.com/2026/03/10/mortal-kombat-movie-1773158639741.png",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-29T12:29:54+00:00"
+    },
+    {
+      "title": "J. K. Rowling celebra la serie de ‘Harry Potter’ con una frase contundente: 'Esta vez lo hemos hecho bien'",
+      "link": "https://areajugones.sport.es/series/j-k-rowling-celebra-la-serie-de-harry-potter-con-una-frase-contundente-esta-vez-lo-hemos-hecho-bien/",
+      "summary": "J. K. Rowling ha celebrado el estreno de ‘Harry Potter’ en HBO Max con entusiasmo y una frase que cuesta pasar por alto. Después de ver los dos primeros episodios con su familia, la escritora contó en X que todos habían…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/jk-rowling-harry-potter-1024x576.jpg",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [],
+      "date": "2026-12-29T12:08:13+00:00"
+    },
+    {
+      "title": "Nintendo Switch 2 prepara un gran 2027: Pokémon, The Duskbloods y el posible regreso de Mario en 3D",
+      "link": "https://areajugones.sport.es/videojuegos/nintendo-switch-2-prepara-un-gran-2027-pokemon-the-duskbloods-y-el-posible-regreso-de-mario-en-3d/",
+      "summary": "Nintendo dejó claro desde el primer momento que Nintendo Switch 2 no iba a nacer sin vida; la plataforma japonesa le dedicó exclusivos desde el primer instante y esa es una tendencia que va a ir a más en 2027. Las…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/nintendo-switch-2-exclusivos-de-2027-1024x576.jpg",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [
+        "nintendo"
+      ],
+      "date": "2026-12-29T12:04:29+00:00"
+    },
+    {
+      "title": "PC Gamer Hardware Awards: The best gaming mouse of 2026 is... the Razer Viper V4 Pro",
+      "link": "https://www.pcgamer.com/hardware/gaming-mice/pc-gamer-hardware-awards-the-best-gaming-mouse-of-2026-is-the-razer-viper-v4-pro/",
+      "summary": "Best gaming mouse 2026 Razer Viper V4 Pro The Viper V4 Pro is perhaps a surprise pick for many this year, given there's nothing incredibly revolutionary in it like analogue clicks. But it's just such a well-built,…",
+      "image": "https://cdn.mos.cms.futurecdn.net/4qjbkPSeRAALzmWpRbFwB7-1920-80.png",
+      "source": "PC Gamer",
+      "lang": "en",
+      "cats": [
+        "pc"
+      ],
+      "date": "2026-12-29T12:00:00+00:00"
+    },
+    {
+      "title": "Opinion: Metroid Prime 4 Does This One Thing Better Than Any Other Nintendo Game",
+      "link": "https://www.nintendolife.com/features/opinion-metroid-prime-4-does-this-one-thing-better-than-any-other-nintendo-game",
+      "summary": "Remappy days. Over the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 . This article was originally published in January. Enjoy! The long-awaited…",
+      "image": "https://images.nintendolife.com/d62809ea0d92c/small.jpg",
+      "source": "Nintendo Life",
+      "lang": "en",
+      "cats": [
+        "nintendo"
+      ],
+      "date": "2026-12-29T12:00:00+00:00"
+    },
+    {
+      "title": "Rockstar Adds Highly Requested 'Vignette Removal' To GTA 6, But There's A Snag",
+      "link": "https://www.purexbox.com/news/2026/12/rockstar-adds-highly-requested-vignette-removal-to-gta-6-but-theres-a-snag",
+      "summary": "Datamine reveals it's there, but where? Rockstar Games looks set to add a filter toggle to remove that pesky vignette, finally letting GTA 6 players turn off those dark edges. According to dataminer Tex2 , a new \"Reduce…",
+      "image": "https://images.purexbox.com/04085b8856af0/small.jpg",
+      "source": "Pure Xbox",
+      "lang": "en",
+      "cats": [
+        "xbox"
+      ],
+      "date": "2026-12-29T12:00:00+00:00"
+    },
+    {
+      "title": "Cailee Spaeny Calls Elden Ring Movie 'Lynchian' and Compares the Game to a Hieronymous Bosch Painting",
+      "link": "https://www.ign.com/articles/cailee-spaeny-calls-elden-ring-movie-lynchian",
+      "summary": "Cailee Spaeny (Beef Season 2) recently spoke about her long-running working relationship with Alex Garland, the director behind the upcoming Elden Ring movie.",
+      "image": "https://assets-prd.ignimgs.com/2026/04/22/ss-943bf6fe62352757d9070c1d33e50b92fe8539f1-1920x1080-1776850266688.jpg",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-29T11:42:54+00:00"
+    },
     {
       "title": "Parece un clon de Genshin Impact, pero ha eliminado precisamente la parte que más odiaron los jugadores: el gachapón",
       "link": "https://areajugones.sport.es/videojuegos/parece-un-clon-de-genshin-impact-pero-ha-eliminado-precisamente-la-parte-que-mas-odiaron-los-jugadores-el-gachapon/",
@@ -10,6 +510,18 @@
       "lang": "es",
       "cats": [],
       "date": "2026-12-29T11:38:55+00:00"
+    },
+    {
+      "title": "Fresh Pokémon Winds and Waves Leak Sparks Debate About Combat System Despite Appearing to Come From a Years Old Build",
+      "link": "https://www.ign.com/articles/pokemon-winds-and-waves-gameplay-leak-controversy",
+      "summary": "Pokémon fans are reacting to fresh Winds and Waves leaks that were shared online over the holidays, although they revolve around an old build of the game.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/29/pokemonwindswaves-15-1798543760644.jpg",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [
+        "nintendo"
+      ],
+      "date": "2026-12-29T11:34:51+00:00"
     },
     {
       "title": "Si tienes PS Plus, no tengas prisa por comprar estos exclusivos de PS5: podrían llegar al servicio en 2027",
@@ -22,6 +534,16 @@
         "playstation"
       ],
       "date": "2026-12-29T11:19:44+00:00"
+    },
+    {
+      "title": "Astartes 2 Was the Most Anticipated Warhammer 40,000 Animation of All Time, So Why Did It Fall So Flat?",
+      "link": "https://www.ign.com/articles/astartes-2-was-the-most-anticipated-warhammer-40000-animation-of-all-time-so-why-did-it-fall-so-flat",
+      "summary": "Astartes 2 was the most anticipated Warhammer 40,000 animation of all time, so why did it fall so flat?",
+      "image": "https://assets-prd.ignimgs.com/2026/12/29/astartes-2-main-1798540930541.jpg",
+      "source": "IGN",
+      "lang": "en",
+      "cats": [],
+      "date": "2026-12-29T11:01:16+00:00"
     },
     {
       "title": "Game of the Year: Khayl's Top 5 PS5 Games of 2026",
@@ -387,16 +909,6 @@
         "playstation"
       ],
       "date": "2026-12-28T20:00:00+00:00"
-    },
-    {
-      "title": "Better Than Black Friday: The Audible Holiday Sale Now Gives You 4 Months of Paid Membership for $0.99/mo",
-      "link": "https://www.ign.com/articles/audible-holiday-sale-2026",
-      "summary": "Also get $20 in bonus Audible credit good for your next audiobook purchase.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/07/amazonaudible-1796687421540.jpg",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-28T19:45:00+00:00"
     },
     {
       "title": "Dexter Actor Michael C. Hall Says Season 4 Finale Would've Been a Perfect Ending for the Series",
@@ -1765,531 +2277,6 @@
         "playstation"
       ],
       "date": "2026-12-26T20:00:00+00:00"
-    },
-    {
-      "title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
-      "link": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
-      "summary": "If you've ever doubted the passion elicited by Jak & Daxter, Naughty Dog's missing link which connects Crash Bandicoot and Uncharted (and one of the best platformer series of the aughts), look no further than the…",
-      "image": "https://cdn.mos.cms.futurecdn.net/PEgvFJKn7TpFp7pZin7suR-1920-80.jpg",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-26T19:44:26+00:00"
-    },
-    {
-      "title": "Un Resident Evil de mundo abierto parece cada vez más posible, pero la idea choca con lo que Capcom quiere para la saga",
-      "link": "https://areajugones.sport.es/videojuegos/un-resident-evil-de-mundo-abierto-parece-cada-vez-mas-posible-pero-la-idea-choca-con-lo-que-capcom-quiere-para-la-saga/",
-      "summary": "Antes del lanzamiento de Resident Evil Requiem, aparecieron incesantes rumores que hablaban de la posibilidad de que el juego estuviera ambientado en un mundo abierto, el primero de la saga, al menos en algunas de sus…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/resident-evil-mundo-abierto-1024x576.jpg",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [
-        "releases"
-      ],
-      "date": "2026-12-26T19:00:00+00:00"
-    },
-    {
-      "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganronpa 2x2 footage and 'pursue further legal action' in the most serious cases",
-      "link": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
-      "summary": "Remember that Danganronpa 2: Goodbye Despair remaster that was announced last year ? Unlike most revivals of an old game, it's not exactly clear what players can expect from it, as there's an alternate story mode and a…",
-      "image": "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX-1920-80.png",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-26T18:29:55+00:00"
-    },
-    {
-      "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
-      "link": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
-      "summary": "Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day…",
-      "image": "https://cdn.mos.cms.futurecdn.net/sGAFEK9vNZoD6zuPFq78Q3-1920-80.jpg",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-26T18:00:00+00:00"
-    },
-    {
-      "title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
-      "link": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
-      "summary": "It really has been quite the year. In some ways it has rocketed past in lightning speed and in other ways it's felt like the longest 12 months of my life. And it has most definitely not been a wholly positive one,…",
-      "image": "https://cdn.mos.cms.futurecdn.net/3wJRyTdVGbKQDMRJg9UybR-1920-80.jpg",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-26T18:00:00+00:00"
-    },
-    {
-      "title": "Feature: Four Swords, Four Nights, For Glory - Finally Tackling Nintendo's Wildest Zelda Adventure As Intended",
-      "link": "https://www.nintendolife.com/features/four-swords-four-nights-for-glory-finally-tackling-nintendos-wildest-zelda-adventure-as-intended",
-      "summary": "The Adventure of Link cables. About this time last year, the Nintendo Life team unleashed their 2026 predictions into the world, and under ‘Switch Online Additions’ Gavin offered up the following: “I can see Zelda: Four…",
-      "image": "https://images.nintendolife.com/e575c660934a3/small.jpg",
-      "source": "Nintendo Life",
-      "lang": "en",
-      "cats": [
-        "nintendo"
-      ],
-      "date": "2026-12-26T18:00:00+00:00"
-    },
-    {
-      "title": "Esta curiosidad de Harry Potter en HBO la aleja de los libros y las películas: ¿cambio acertado o exceso de libertad creativa?",
-      "link": "https://areajugones.sport.es/series/esta-curiosidad-de-harry-potter-en-hbo-la-aleja-de-los-libros-y-las-peliculas-cambio-acertado-o-exceso-de-libertad-creativa/",
-      "summary": "Más tiempo para los personajes, descripciones fieles y una historia cocinada a fuego lento. Esto es lo que está prometiendo —y de momento entregando— HBO con la nueva serie de 'Harry Potter'. En sus dos primeros…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/serie-harry-potter-curiosidad-1024x576.jpg",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [],
-      "date": "2026-12-26T17:52:14+00:00"
-    },
-    {
-      "title": "What to Expect From Nintendo in 2027",
-      "link": "https://www.ign.com/articles/what-to-expect-from-nintendo-in-2027",
-      "summary": "From Metroid Ravenous and an open-world Kirby game, to The Duskbloods and the possibility of a new Mario Party, 2027 is going to be another big year for Nintendo.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/18/whattoexpect-nintendo-2027-blogroll-1797581383831.jpg",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [
-        "nintendo"
-      ],
-      "date": "2026-12-26T17:00:00+00:00"
-    },
-    {
-      "title": "PC Gamer FPS expert Morgan Park's top 10 games of the year",
-      "link": "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
-      "summary": "10. Doom: The Dark Ages Revelations An expansion so good that it singlehandedly justifies Doom: The Dark Ages as an idea. Revelations is a six-to-nine hour standalone campaign that strips our shield-wielding Slayer down…",
-      "image": "https://cdn.mos.cms.futurecdn.net/vPhTH2n3yakQq35jPZvJQS-1920-80.jpg",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-26T17:00:00+00:00"
-    },
-    {
-      "title": "¿Cuántas temporadas tendrá la serie de 'Harry Potter'? HBO no estrenará una al año y sus protagonistas crecerían demasiado",
-      "link": "https://areajugones.sport.es/series/cuantas-temporadas-tendra-la-serie-de-harry-potter-hbo-no-estrenara-una-al-ano-y-sus-protagonistas-crecerian-demasiado/",
-      "summary": "HBO ha superado la primera prueba de fuego con nota. La serie de 'Harry Potter', su mayor apuesta del año con un presupuesto de 200 millones de dólares solo para la primera temporada, está acallando críticas previas y…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/serie-harry-potter-1024x576.jpg",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [],
-      "date": "2026-12-26T16:45:17+00:00"
-    },
-    {
-      "title": "Luka Dončić (27 años), estrella de la NBA, explica por qué todavía no ha jugado a GTA VI: \"Prefiero jugar al golf, salir y tomar el sol\"",
-      "link": "https://areajugones.sport.es/videojuegos/luka-doncic-27-anos-estrella-de-la-nba-explica-por-que-todavia-no-ha-jugado-a-gta-vi-prefiero-jugar-al-golf-salir-y-tomar-el-sol/",
-      "summary": "Dentro del mundo de la NBA, Luka Dončić es uno de los jugadores más aficionados al mundo de los videojuegos, por eso sorprende que todavía no haya jugado a GTA VI, el que puede considerarse como el lanzamiento más…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/donkic-gta-vi-1024x576.jpg",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [
-        "releases"
-      ],
-      "date": "2026-12-26T16:31:36+00:00"
-    },
-    {
-      "title": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
-      "link": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
-      "summary": "If being raised on '90s-era fantasy novels taught me anything, it's that a bit of monarchy never hurt anyone so long as you have a Good King instead of an Evil King. Lucky for us cozy gaming peasantry that we have such…",
-      "image": "https://cdn.mos.cms.futurecdn.net/WCJ7ZqY3vFxvUrRA854eFk-1920-80.jpg",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-26T16:00:00+00:00"
-    },
-    {
-      "title": "The Razer Wolverine V4 Pro is the best thing I've tested in 2026, improving on the old model while adding a hefty sprinkle of customisation to the pot",
-      "link": "https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot/",
-      "summary": "Gear of the year Razer Wolverine V4 Pro With a $200 MSRP, the Wolverine V4 Pro is an expensive gaming controller. However, when it comes to its gaming responses, build quality, customisation, and switch feel, there's…",
-      "image": "https://cdn.mos.cms.futurecdn.net/6Ao6hTH5MMdarDiU8WWj5o-1920-80.jpg",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-26T16:00:00+00:00"
-    },
-    {
-      "title": "The RPS Selection Box: Callum's bonus games of the year 2026",
-      "link": "https://www.rockpapershotgun.com/the-rps-selection-box-callum-bonus-games-of-the-year-2026",
-      "summary": "And so we reach the end of another year. I must say, it's not been my best in terms of gaming efficiency. I played all sorts for guides, and found myself finishing very little of what I'd pick up. Largely because I…",
-      "image": "https://assetsio.gnwcdn.com/selection-box-callum.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source": "Rock Paper Shotgun",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-26T16:00:00+00:00"
-    },
-    {
-      "title": "Game of the Year: #7 - Phantom Blade Zero Is Intense, Flashy, and Incredible",
-      "link": "https://www.pushsquare.com/features/game-of-the-year-7-phantom-blade-zero-is-intense-flashy-and-incredible",
-      "summary": "S-Game debuts with an S rank. Phantom Blade Zero is the first game S-Game released in the West, so to go from unknown newcomer to Game of the Year contender within just one release is a highly commendable feat in…",
-      "image": "https://images.pushsquare.com/35ef2b2939cdb/small.jpg",
-      "source": "Push Square",
-      "lang": "en",
-      "cats": [
-        "playstation"
-      ],
-      "date": "2026-12-26T16:00:00+00:00"
-    },
-    {
-      "title": "Talking Point: Which Xbox Games Have You Managed To Finish In 2026?",
-      "link": "https://www.purexbox.com/features/talking-point-which-xbox-games-have-you-managed-to-finish-in-2026",
-      "summary": "Reaching the credits. So, with Christmas out the way and just a few days left of 2026 to go, we thought this would be a good opportunity to ask about the games you've played this year - and more specifically the games…",
-      "image": "https://images.purexbox.com/3c75fd092770d/small.jpg",
-      "source": "Pure Xbox",
-      "lang": "en",
-      "cats": [
-        "xbox"
-      ],
-      "date": "2026-12-26T16:00:00+00:00"
-    },
-    {
-      "title": "Si has estrenado una PS5 estas Navidades, hay algo que debes saber antes de pagar por PS Plus",
-      "link": "https://areajugones.sport.es/videojuegos/si-has-estrenado-una-ps5-estas-navidades-hay-algo-que-debes-saber-antes-de-pagar-por-ps-plus/",
-      "summary": "Si acabas de estrenar tu PS5 es probable que estés interesado en el servicio PS Plus, la suscripción por excelencia de PlayStation que lleva presente junto a sus consolas desde hace varias generaciones. Se trata de una…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2023/04/ps-plus-ps5-1024x576.jpg",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [
-        "playstation"
-      ],
-      "date": "2026-12-26T15:35:03+00:00"
-    },
-    {
-      "title": "Remember when copy protection was fun?",
-      "link": "https://www.pcgamer.com/gaming-industry/remember-when-copy-protection-was-fun/",
-      "summary": "Weird Weekend Weird Weekend is our regular Saturday column where we celebrate PC gaming oddities: peculiar games, strange bits of trivia, forgotten history. Pop back every weekend to find out what Jeremy, Josh, Rick and…",
-      "image": "https://cdn.mos.cms.futurecdn.net/6suomP9f4tNFapJgNMLM6R-1920-80.jpg",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-26T15:00:00+00:00"
-    },
-    {
-      "title": "Feature: Nintendo Life's Alternative Game Awards 2026",
-      "link": "https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026",
-      "summary": "Odds and nods. It's time for Nintendo Life's round-up of scrappy, underdog awards for Switch video games of 2026. We've slimmed things down this year, so if you're stuffed to the brim with mince pies and assorted…",
-      "image": "https://images.nintendolife.com/5394b86b5c843/small.jpg",
-      "source": "Nintendo Life",
-      "lang": "en",
-      "cats": [
-        "nintendo"
-      ],
-      "date": "2026-12-26T15:00:00+00:00"
-    },
-    {
-      "title": "8 detalles ocultos de la serie de ‘Harry Potter’ que quizá pasaste por alto",
-      "link": "https://areajugones.sport.es/series/8-detalles-ocultos-de-la-serie-de-harry-potter-que-quiza-pasaste-por-alto/",
-      "summary": "Una rata sin un dedo, dos nutrias en la pared y una cifra que lleva directa al peor verano de Dumbledore. Los dos primeros episodios de la serie de ‘Harry Potter’ en HBO Max esconden detalles que es muy fácil pasar por…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/harry-potter-serie-8-guinos-1024x576.webp",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [],
-      "date": "2026-12-26T14:51:33+00:00"
-    },
-    {
-      "title": "Guide: Pokémon Pokopia Delibird's Gift Swap Event Guide, From White & Red Gift Boxes To New Year's Party",
-      "link": "https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide",
-      "summary": "A two-part limited-time event for the Holiday season. The Delibird's Gift Swap event runs from 11th December 2026 to 10th January 202 7 , bringing some festive flare to Pokopia. And it's a two-parter. Just like previous…",
-      "image": "https://images.nintendolife.com/dc2745e1b0a27/small.jpg",
-      "source": "Nintendo Life",
-      "lang": "en",
-      "cats": [
-        "nintendo"
-      ],
-      "date": "2026-12-26T14:35:00+00:00"
-    },
-    {
-      "title": "Guide: Xbox Game Pass: All Games Coming Soon In January 2027",
-      "link": "https://www.purexbox.com/guides/xbox-game-pass-all-games-coming-soon-in-january-2027",
-      "summary": "All the confirmed reveals so far. Looking for a complete list of games coming to Xbox Game Pass in January 2027? It can be pretty difficult to keep track of all the comings and goings in the world of Xbox Game Pass…",
-      "image": "https://images.purexbox.com/09fa2af3d41cd/small.jpg",
-      "source": "Pure Xbox",
-      "lang": "en",
-      "cats": [
-        "xbox"
-      ],
-      "date": "2026-12-26T14:30:00+00:00"
-    },
-    {
-      "title": "The New Jason Movie Can’t Use Crystal Lake, But Can It Still Deliver the Friday the 13th Goods?",
-      "link": "https://www.ign.com/articles/the-new-jason-movie-cant-use-crystal-lake-but-can-it-still-deliver-the-friday-the-13th-goods",
-      "summary": "The new Jason movie can’t use Crystal Lake, but can it still deliver the Friday the 13th goods in 2027?",
-      "image": "https://assets-prd.ignimgs.com/2026/12/21/lookback-lookforward-jason-blogroll-1797885477725.jpg",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-26T14:00:00+00:00"
-    },
-    {
-      "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus",
-      "link": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/",
-      "summary": "Best CPU of 2026 Intel Core Ultra 7 270K Plus In a world where AMD has been utterly dominant in the CPU market for the past few generations it's a surprise to see new Intel chips actually shaking things up. The Core…",
-      "image": "https://cdn.mos.cms.futurecdn.net/c3m2Y3F67GkjA3BBWtchAX-1920-80.png",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-26T14:00:00+00:00"
-    },
-    {
-      "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
-      "link": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
-      "summary": "Over a decade ago, Valve released its first go at the Steam Machine, little Linux boxes made by third parties that precisely nobody bought. But Valve learnt its lesson and earlier this year released new, first-party…",
-      "image": "https://cdn.mos.cms.futurecdn.net/XaX7DkdMjjXCtTcP8dKPjC-1920-80.jpg",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-26T14:00:00+00:00"
-    },
-    {
-      "title": "These 3+ PS5 Games Will Be Delisted or Disabled in January & February 2027",
-      "link": "https://www.pushsquare.com/news/2026/12/these-3plus-ps5-games-will-be-delisted-or-disabled-in-january-and-february-2027",
-      "summary": "We hardly knew ye. As Sony’s deadline for physical games gets agonisingly close, these articles about delisted games are only going to grow in importance. I’ve made it my mission to collate every upcoming PS5 game…",
-      "image": "https://images.pushsquare.com/28a871bede8a8/small.jpg",
-      "source": "Push Square",
-      "lang": "en",
-      "cats": [
-        "playstation"
-      ],
-      "date": "2026-12-26T14:00:00+00:00"
-    },
-    {
-      "title": "Yoshinori Kitase, productor de Final Fantasy X, desvela su mayor cambio a última hora: \"Apenas unos meses antes de terminarlo, tomamos la gran decisión\"",
-      "link": "https://areajugones.sport.es/videojuegos/yoshinori-kitase-productor-de-final-fantasy-x-desvela-su-mayor-cambio-a-ultima-hora-apenas-unos-meses-antes-de-terminarlo-tomamos-la-gran-decision/",
-      "summary": "Final Fantasy X es uno de los juegos más recordados de la franquicia, y fue el estreno de la saga en PS2 tras arrasar con las entregas anteriores en la primera PlayStation. Sin embargo, el productor del juego, Yoshinori…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/final-fantasy-x-kitase-1024x576.jpg",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [
-        "playstation"
-      ],
-      "date": "2026-12-26T13:12:54+00:00"
-    },
-    {
-      "title": "The 50 best games of 2026, ranked: 30-21",
-      "link": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
-      "summary": "Hello! It's that time of year again, although this time we're doing things slightly differently. Here on this page we'll be counting down our 50 best games of 2026 as ever, but rather than publishing them in one big go,…",
-      "image": "https://assetsio.gnwcdn.com/EG26_EOY_Header_30-21.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source": "Eurogamer",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-26T13:00:00+00:00"
-    },
-    {
-      "title": "Feature: The Bittersweet Business Of Recalling Pokémania",
-      "link": "https://www.nintendolife.com/features/the-bittersweet-business-of-recalling-pokemania",
-      "summary": "Trying to find Pallet Town. 2026 marked three decades of Pocket Monsters. To cap off our Pokémon 30th anniversary coverage for the year, Nile takes us back to the very beginning... When I think back to growing up with…",
-      "image": "https://images.nintendolife.com/80bd8242ea231/small.jpg",
-      "source": "Nintendo Life",
-      "lang": "en",
-      "cats": [
-        "nintendo"
-      ],
-      "date": "2026-12-26T13:00:00+00:00"
-    },
-    {
-      "title": "These Six Games Are Coming To Xbox Next Week (December 28-31)",
-      "link": "https://www.purexbox.com/news/2026/12/these-six-games-are-coming-to-xbox-next-week-december-28-31",
-      "summary": "The final new releases of 2026. Welcome to your Xbox games roundup for December 28-31 ! It's obviously very quiet for new Xbox releases over the final few days of the year, but we do still have a few games bravely…",
-      "image": "https://images.purexbox.com/5cf13d3686ce2/small.jpg",
-      "source": "Pure Xbox",
-      "lang": "en",
-      "cats": [
-        "xbox"
-      ],
-      "date": "2026-12-26T13:00:00+00:00"
-    },
-    {
-      "title": "PlayStation en 2026: un año que pasará a la historia por las razones equivocadas",
-      "link": "https://areajugones.sport.es/videojuegos/playstation-en-2026-un-ano-que-pasara-a-la-historia-por-las-razones-equivocadas/",
-      "summary": "Estamos a punto de finalizar el año y ha llegado el momento de pasar a examen de fin de curso a PlayStation, spoiler: SUSPENSO. 2026 para Sony ha sido un año ... un año, dejémoslo ahí. Cierres, despidos, noticias que…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/playstation-2026-1024x576.jpg",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [
-        "playstation"
-      ],
-      "date": "2026-12-26T12:24:41+00:00"
-    },
-    {
-      "title": "Best deals on gaming laptops",
-      "link": "https://www.pcgamer.com/gaming-laptop-deals/",
-      "summary": "As we reach the end of 2026, the RAMpocalypse continues to force prices of all kinds of tech ever higher. But we've still been scouring the online shelves looking for gaming laptop deals that we would stand by—and there…",
-      "image": "https://cdn.mos.cms.futurecdn.net/g9z5AxmPWDfZuwquynZPyP-1920-80.jpg",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-26T12:15:06+00:00"
-    },
-    {
-      "title": "PC Gamer Hardware Awards: The best gaming handheld of 2026 is... the Acer Predator Atlas 8",
-      "link": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/",
-      "summary": "Acer Predator Atlas 8 Okay, it may have a bit of a squishy D-pad, and storage is low in American models, but this is the cheapest way to get the Intel G3 Extreme chip, and what a chip it is. You're getting top…",
-      "image": "https://cdn.mos.cms.futurecdn.net/C4BqWzfaTnVArUSgDPbwD3-1920-80.png",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-26T12:00:00+00:00"
-    },
-    {
-      "title": "The RPS 100: Reader Edition (2026) - your favourite games of all time",
-      "link": "https://www.rockpapershotgun.com/the-rps-100-reader-edition-2025-your-favourite-games-of-all-time-1",
-      "summary": "Welcome to the fourth RPS 100: Reader Edition. Coming hot on the tails of our staff rundown of the best PC games of all time , this is your opportunity to tell us what we got wrong, what we missed out, and why…",
-      "image": "https://assetsio.gnwcdn.com/RPS-100-Readers_Edition_Render_AW.png?width=690&quality=85&format=jpg&auto=webp",
-      "source": "Rock Paper Shotgun",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-26T12:00:00+00:00"
-    },
-    {
-      "title": "Feature: What Are You Playing This Weekend? (December 26-27)",
-      "link": "https://www.purexbox.com/features/what-are-you-playing-this-weekend-december-26-27",
-      "summary": "Any new Christmas presents of the Xbox variety? Christmas is over, and now it's time for the weekend! We're taking things very slowly here at Pure Xbox for the next few days, and using this opportunity to dig into our…",
-      "image": "https://images.purexbox.com/18cdb52124467/small.jpg",
-      "source": "Pure Xbox",
-      "lang": "en",
-      "cats": [
-        "xbox"
-      ],
-      "date": "2026-12-26T12:00:00+00:00"
-    },
-    {
-      "title": "Game of the Year: Jenny's Top 5 PS5 Games of 2026",
-      "link": "https://www.pushsquare.com/features/game-of-the-year-jennys-top-5-ps5-games-of-2026",
-      "summary": "Resonating. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of reviewer Jenny Jones . 5. Final Fantasy Resonance…",
-      "image": "https://images.pushsquare.com/0d69389d09a7d/small.jpg",
-      "source": "Push Square",
-      "lang": "en",
-      "cats": [
-        "playstation"
-      ],
-      "date": "2026-12-26T11:00:00+00:00"
-    },
-    {
-      "title": "GTA VI esconde una casa decorada por Navidad, pero su descubrimiento desmonta una de las grandes teorías de los jugadores",
-      "link": "https://areajugones.sport.es/videojuegos/gta-vi-esconde-una-casa-decorada-por-navidad-pero-su-descubrimiento-desmonta-una-de-las-grandes-teorias-de-los-jugadores/",
-      "summary": "El mapa de GTA VI esconde multitud de secretos, y muchos de ellos todavía no han sido descubiertos. Probablemente estemos durante los próximos años hablando de lo que se esconde dentro de él. Y esto también involucra a…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/gta-vi-navidad-1024x576.jpg",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [],
-      "date": "2026-12-26T10:40:20+00:00"
-    },
-    {
-      "title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
-      "link": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
-      "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from across the last 12 months. Today, Marie recalls her introduction to The…",
-      "image": "https://assetsio.gnwcdn.com/best-of-2026-header-ocarina.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source": "Eurogamer",
-      "lang": "en",
-      "cats": [
-        "nintendo"
-      ],
-      "date": "2026-12-26T10:00:00+00:00"
-    },
-    {
-      "title": "The second RPS Christmas Cracker 2026",
-      "link": "https://www.rockpapershotgun.com/the-second-rps-christmas-cracker-2026",
-      "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas…",
-      "image": "https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source": "Rock Paper Shotgun",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-26T10:00:00+00:00"
-    },
-    {
-      "title": "Talking Point: What Are You Playing This Weekend? (26th December)",
-      "link": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-26th-december",
-      "summary": "The boxiest of boxing days. Hello friends, hope you all had a pleasant, restful Christmas – however you celebrate! It's been a bit of a quiet one here, but Nintendo did surprise us with the first trailer for The Legend…",
-      "image": "https://images.nintendolife.com/96bd604289449/small.jpg",
-      "source": "Nintendo Life",
-      "lang": "en",
-      "cats": [
-        "nintendo",
-        "releases"
-      ],
-      "date": "2026-12-26T10:00:00+00:00"
-    },
-    {
-      "title": "Ha pasado más de un mes desde el lanzamiento de GTA VI, pero estos 5 misterios siguen sin resolverse",
-      "link": "https://areajugones.sport.es/videojuegos/ha-pasado-mas-de-un-mes-desde-el-lanzamiento-de-gta-vi-pero-estos-5-misterios-siguen-sin-resolverse/",
-      "summary": "GTA VI no solo te da la oportunidad de realizar grandes golpes a joyerías, bancos y demás, también cuenta en su mundo con una serie de extraños misterios que, más de un mes después de su lanzamiento, siguen sin…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/gta-vi-misterios-sin-resolver-1024x576.jpg",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [
-        "releases"
-      ],
-      "date": "2026-12-26T09:43:53+00:00"
-    },
-    {
-      "title": "PS Store tiene cientos de juegos por menos de 5 euros: estos son los 25 mejores chollos para PS4 y PS5",
-      "link": "https://areajugones.sport.es/videojuegos/ps-store-tiene-cientos-de-juegos-por-menos-de-5-euros-estos-son-los-25-mejores-chollos-para-ps4-y-ps5/",
-      "summary": "PlayStation se ha empeñado en que pasemos unas fiestas navideñas por muy poco dinero, al menos en lo que respecta a los videojuegos. Así lo ha demostrado con sus últimas rebajas de enero, que dejan a cientos de juegos…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/ps-store-control-1024x576.jpg",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [
-        "playstation"
-      ],
-      "date": "2026-12-26T09:41:25+00:00"
-    },
-    {
-      "title": "Qué busca Dumbledore en Gringotts si Hagrid ya había retirado el paquete en ‘Harry Potter’",
-      "link": "https://areajugones.sport.es/series/que-busca-dumbledore-en-gringotts-si-hagrid-ya-habia-retirado-el-paquete-en-harry-potter/",
-      "summary": "Alguien entra de noche, la cámara está vacía y una empleada no aparece. El director de Hogwarts quiere un nombre. Dumbledore investiga quién ha entrado en Gringotts para robar un objeto suyo. Lo tenía guardado en la…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/harry-potter-capitulo-2-1024x576.webp",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [],
-      "date": "2026-12-26T08:38:56+00:00"
-    },
-    {
-      "title": "La nueva serie de Harry Potter recupera a un personaje que las películas ignoraron, pero Hogwarts Legacy ya le había hecho justicia",
-      "link": "https://areajugones.sport.es/videojuegos/la-nueva-serie-de-harry-potter-recupera-a-un-personaje-que-las-peliculas-ignoraron-pero-hogwarts-legacy-ya-le-habia-hecho-justicia/",
-      "summary": "Chris Columbus, director de las dos primeras películas de Harry Potter, dijo que recortar al personaje de Peeves de sus películas fue uno de sus mayores errores. El personaje, que sí está presente en los siete libros,…",
-      "image": "https://areajugones.sport.es/wp-content/uploads/2026/12/harry-potter-hogwarts-legacy-1024x576.jpg",
-      "source": "Areajugones",
-      "lang": "es",
-      "cats": [],
-      "date": "2026-12-26T08:25:13+00:00"
-    },
-    {
-      "title": "What are we all playing this weekend?",
-      "link": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414",
-      "summary": "Will the weather hold as a cold crisp day suitable for a long woodland walk followed by cups of tea and lashings of leftovers or will it be a downpour that forces a day of indoor activities, such as puzzles and lashings…",
-      "image": "https://assetsio.gnwcdn.com/weekend-ice-lake.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "source": "Rock Paper Shotgun",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-26T08:00:00+00:00"
     }
   ]
 }
