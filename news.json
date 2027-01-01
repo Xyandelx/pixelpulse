@@ -1,6 +1,40 @@
 {
-  "updated": "2027-01-01T01:05:55.287656+00:00",
+  "updated": "2027-01-01T09:08:43.442132+00:00",
   "items": [
+    {
+      "title": "Neil Druckmann, director de The Last of Us 2, comparte una nueva imagen de Intergalactic: The Heretic Prophet que invita a ilusionarse con 2027",
+      "link": "https://areajugones.sport.es/videojuegos/neil-druckmann-director-de-the-last-of-us-2-comparte-una-nueva-imagen-de-intergalactic-the-heretic-prophet-que-invita-a-ilusionarse-con-2027/",
+      "summary": "Una nueva imagen publicada en la cuenta personal de Instagram de Neil Druckmann, uno de los máximos responsables creativos de Naughty Dog, parece sugerir que su próximo y esperado juego, Intergalactic: The Heretic…",
+      "image": "https://areajugones.sport.es/wp-content/uploads/2027/01/intergalactic-2027-1024x576.jpg",
+      "source": "Areajugones",
+      "lang": "es",
+      "cats": [],
+      "date": "2027-01-01T09:04:51+00:00"
+    },
+    {
+      "title": "Editorial: Happy 2027 From Team Nintendo Life",
+      "link": "https://www.nintendolife.com/features/editorial-happy-2027-from-team-nintendo-life",
+      "summary": "New year, new cheer. Welcome, one and all, to 2027AD! We're one year closer to flying cars and those little pizzas you hydrate up to full size. Congratulations! On this January 1st, as we look forward to another packed…",
+      "image": "https://images.nintendolife.com/cdc7e7cda5815/small.jpg",
+      "source": "Nintendo Life",
+      "lang": "en",
+      "cats": [
+        "nintendo"
+      ],
+      "date": "2027-01-01T09:00:00+00:00"
+    },
+    {
+      "title": "Happy New Year!",
+      "link": "https://www.purexbox.com/news/2027/01/happy-new-year",
+      "summary": "The year of Fable, Clockwork Revolution & more... Happy New Year! 2027 has officially begun, which means we're now entering the 26th year of Xbox's existence, following what can only be described as one of the most…",
+      "image": "https://images.purexbox.com/b957ca305eec8/small.jpg",
+      "source": "Pure Xbox",
+      "lang": "en",
+      "cats": [
+        "xbox"
+      ],
+      "date": "2027-01-01T05:00:00+00:00"
+    },
     {
       "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
       "link": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
@@ -2198,40 +2232,6 @@
         "nintendo"
       ],
       "date": "2026-12-29T14:20:24+00:00"
-    },
-    {
-      "title": "The Biggest Anime Coming in 2027",
-      "link": "https://www.ign.com/articles/the-biggest-anime-coming-in-2027",
-      "summary": "New Mashle, a One Piece Remake, Delicious in Dungeon, and much more! These are the biggest anime coming in 2027.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/17/lookback-lookforward-anime-blogroll-1797468540601.jpg",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-29T14:00:00+00:00"
-    },
-    {
-      "title": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027",
-      "link": "https://www.pcgamer.com/hardware/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-once-more-using-my-prophetic-powers-to-manifest-a-banging-2027/",
-      "summary": "Two fateful years ago, I did something that turned the winds of fate: I made a wish for 2025. Multiple wishes, in fact . And a string of them came true: Valve announced all three products I wished for during the year.…",
-      "image": "https://cdn.mos.cms.futurecdn.net/vQ5Ey7aPB7EvPNAj3wLaBS-1920-80.png",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-29T14:00:00+00:00"
-    },
-    {
-      "title": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
-      "link": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
-      "summary": "Best VR headset 2026 Steam Frame The Steam Frame is a long-awaited successor to the very popular Valve Index. It does have a slightly different focus than the high-end headset, as the Frame is aiming for everyday ease…",
-      "image": "https://cdn.mos.cms.futurecdn.net/sQm2j4mxgdmFJDcFd94i3U-1920-80.png",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-29T14:00:00+00:00"
     }
   ]
 }
