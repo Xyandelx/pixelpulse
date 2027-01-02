@@ -1,6 +1,54 @@
 {
-  "updated": "2027-01-01T23:07:10.615646+00:00",
+  "updated": "2027-01-02T04:27:25.261951+00:00",
   "items": [
+    {
+      "title": "Video: Melty Blood: Twi-Lumina Official Opening Animation Unveiled",
+      "link": "https://www.nintendolife.com/news/2027/01/video-melty-blood-twi-lumina-official-opening-animation-unveiled",
+      "summary": "Fighting back this April. The upcoming 2D fighter Melty Blood: Twi-Lumina is on its way to the Switch 1 & 2 this April, and to prepare fans for the next battle, the official opening animation has now been revealed. As…",
+      "image": "https://images.nintendolife.com/74b70d2cb9d49/small.jpg",
+      "source": "Nintendo Life",
+      "lang": "en",
+      "cats": [
+        "nintendo"
+      ],
+      "date": "2027-01-02T02:00:00+00:00"
+    },
+    {
+      "title": "Switch 1 & 2 F2P 'The New Denpa Men' Is Getting An Offline Version",
+      "link": "https://www.nintendolife.com/news/2027/01/switch-1-and-2-f2p-the-new-denpa-men-is-getting-an-offline-version",
+      "summary": "Services ended last month. Last year, the free-to-play title The New Denpa Men got a Switch 2 version, and this was followed by the news in December that its online service would be ending. Now, in another update,…",
+      "image": "https://images.nintendolife.com/3b784f0dc53d7/small.jpg",
+      "source": "Nintendo Life",
+      "lang": "en",
+      "cats": [
+        "nintendo"
+      ],
+      "date": "2027-01-02T01:00:00+00:00"
+    },
+    {
+      "title": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked",
+      "link": "https://www.nintendolife.com/news/2027/01/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
+      "summary": "Update: Three more sets listed. : LEGO and The Pokémon Company have already confirmed more \"Smart Play\" Pokémon sets will be arriving in 2027, and to add to this, it looks like another one might have been leaked. Read…",
+      "image": "https://images.nintendolife.com/ed2459be60087/small.jpg",
+      "source": "Nintendo Life",
+      "lang": "en",
+      "cats": [
+        "nintendo"
+      ],
+      "date": "2027-01-02T00:00:00+00:00"
+    },
+    {
+      "title": "Talking Point: What Are You Playing This Weekend? - Issue 665",
+      "link": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-665",
+      "summary": "The first of 2027. Welcome to the first WAYP of 2027! This series has been running weekly for over 10 years now, so we’d be crazy to stop at this point. Graham Banas I think it's time to finish off 007 First Light .…",
+      "image": "https://images.pushsquare.com/ca39f29dfd489/small.jpg",
+      "source": "Push Square",
+      "lang": "en",
+      "cats": [
+        "playstation"
+      ],
+      "date": "2027-01-02T00:00:00+00:00"
+    },
     {
       "title": "Game of the Year: 20 Most Anticipated PS5 Games of 2027",
       "link": "https://www.pushsquare.com/features/game-of-the-year-20-most-anticipated-ps5-games-of-2027",
@@ -2201,51 +2249,6 @@
       "lang": "en",
       "cats": [],
       "date": "2026-12-29T19:00:00+00:00"
-    },
-    {
-      "title": "Score $100 Off the Apple Watch Series 12 Ahead of the New Year",
-      "link": "https://www.ign.com/articles/apple-watch-deal-december-2026",
-      "summary": "Stay on track with your 2027 resolutions using Apple’s latest smartwatch.",
-      "image": "https://assets-prd.ignimgs.com/2026/11/23/applewatch12brown-1795470997597.jpg",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-29T19:00:00+00:00"
-    },
-    {
-      "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
-      "link": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
-      "summary": "For the last week or so, Sony has been sending out emails to holders of PlayStation accounts informing them of an update to its privacy policy . It now contains language that allows Sony to \"use your personal…",
-      "image": "https://cdn.mos.cms.futurecdn.net/zfDroHSyun2GMVQEHkt7cB-1920-80.jpg",
-      "source": "PC Gamer",
-      "lang": "en",
-      "cats": [
-        "pc",
-        "playstation"
-      ],
-      "date": "2026-12-29T18:56:30+00:00"
-    },
-    {
-      "title": "The HyperX OMEN AMD Ryzen 9 8940HX RTX 5070 Gaming Laptop Drops to $1,450 After a $940 Discount",
-      "link": "https://www.ign.com/articles/hp-hyperx-omen-rtx-5070-gaming-laptop-deal-december-2026",
-      "summary": "More powerful than the Steam Machine.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/29/hyperxomen15-1798567921251.jpg",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [
-        "pc"
-      ],
-      "date": "2026-12-29T18:55:00+00:00"
-    },
-    {
-      "title": "Lock in Fast Wireless Internet for Five Years With Xfinity’s Holiday Discounts",
-      "link": "https://www.ign.com/articles/xfinity-holiday-sale-2026",
-      "summary": "Exra perks include up to $200 prepaid card and two years of Peacock Premium.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/14/xfinitywifi-1797291047704.jpg",
-      "source": "IGN",
-      "lang": "en",
-      "cats": [],
-      "date": "2026-12-29T18:50:00+00:00"
     }
   ]
 }
